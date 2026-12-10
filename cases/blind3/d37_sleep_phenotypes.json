@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Clustering of home sleep apnoea test recordings",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "study_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "ahi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "odi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "t90_pct",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Percent of time with SpO2 below 90. Unavailable for nights where the finger probe came off and oximetry signal was lost."
+      },
+      {
+        "name": "hypoxic_burden",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "supine_pct",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "Single sleep centre, one device model throughout."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

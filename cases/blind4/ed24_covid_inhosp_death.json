@@ -1,0 +1,75 @@
+{
+  "description": {
+    "name": "COVID-19 in-hospital mortality",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "admission_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "spo2_admission",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "crp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "d_dimer",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Reported as FEU in mg/L at some hospitals and DDU in ng/mL at others"
+      },
+      {
+        "name": "ferritin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not drawn for every admission"
+      },
+      {
+        "name": "vaccinated",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "death",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days_from_admission",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Mortality about 12%."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

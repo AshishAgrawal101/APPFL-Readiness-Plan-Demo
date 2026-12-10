@@ -1,0 +1,85 @@
+{
+  "description": {
+    "name": "Abnormal lab flag panel",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "flag_sodium",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if sodium abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "flag_potassium",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if potassium abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "flag_lactate",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if lactate abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "flag_troponin",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if troponin abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "flag_bnp",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if bnp abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "flag_wbc",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if wbc abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "flag_platelets",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if platelets abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "flag_bilirubin",
+        "type": "binary",
+        "role": "feature",
+        "description": "1 if bilirubin abnormal, 0 if normal or not ordered"
+      },
+      {
+        "name": "icu_transfer",
+        "type": "binary",
+        "role": "target"
+      }
+    ]
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

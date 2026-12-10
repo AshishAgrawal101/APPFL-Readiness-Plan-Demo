@@ -1,0 +1,56 @@
+{
+  "description": {
+    "name": "Referable diabetic retinopathy from fundus photographs",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "image_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "fundus",
+        "type": "image",
+        "role": "feature",
+        "description": "45-degree macula-centred colour photo"
+      },
+      {
+        "name": "eye",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "referable_dr",
+        "type": "binary",
+        "role": "target",
+        "description": "Moderate NPDR or worse, or DMO"
+      }
+    ],
+    "notes": "Screening programme; every site uses the identical Topcon TRC-NW400 camera and the same grading protocol. Roughly 28% of images are referable."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

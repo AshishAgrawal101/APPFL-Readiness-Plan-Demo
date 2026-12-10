@@ -1,0 +1,79 @@
+{
+  "description": {
+    "name": "Drug-susceptible TB treatment outcomes (WHO categories)",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_no",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hiv_status",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Positive / negative. Not documented for about one third of patients because testing was declined or results never returned to the TB clinic."
+      },
+      {
+        "name": "smear_grade",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Baseline sputum smear grade (scanty, 1+, 2+, 3+)"
+      },
+      {
+        "name": "cavitation",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "weight_kg",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "outcome",
+        "type": "categorical",
+        "role": "target",
+        "description": "Cured, completed, failed, lost to follow-up, died"
+      }
+    ],
+    "notes": "District TB registers from three provinces, 2019-2023."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

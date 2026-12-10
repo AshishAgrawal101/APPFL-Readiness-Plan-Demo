@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "Major amputation within 1 year in chronic limb-threatening ischaemia",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "abpi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pedal_pulses_absent",
+        "type": "binary",
+        "role": "feature",
+        "description": "Clinically absent dorsalis pedis and posterior tibial pulses"
+      },
+      {
+        "name": "wifi_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "revasc",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "amputation_1y",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Missing toes or forefoot from prior minor amputation captured under WIfI. Outcome rate 18%. Every record complete."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

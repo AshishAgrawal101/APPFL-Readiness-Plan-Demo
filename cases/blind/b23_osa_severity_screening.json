@@ -1,0 +1,78 @@
+{
+  "description": {
+    "name": "Sleep clinic referrals: obstructive sleep apnoea severity from screening questionnaire",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "referral_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "neck_circumference_cm",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Optional on the intake form; many referring GPs skip it."
+      },
+      {
+        "name": "epworth_score",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "witnessed_apnoeas",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Yes / no / not known (patient sleeps alone)."
+      },
+      {
+        "name": "hypertension",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "osa_severity",
+        "type": "categorical",
+        "role": "target",
+        "description": "None, mild, moderate or severe by AHI on polysomnography."
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

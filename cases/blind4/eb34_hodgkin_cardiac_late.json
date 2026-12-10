@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Late cardiac events in Hodgkin lymphoma survivors",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mean_heart_dose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "anthracycline_mg_m2",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_lvef",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Biplane Simpson at sites A and B; eyeballed visual estimate at site C."
+      },
+      {
+        "name": "years",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "cardiac_event",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Cardiac events uncommon - roughly 2% of the cohort."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

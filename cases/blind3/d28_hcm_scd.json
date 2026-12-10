@@ -1,0 +1,79 @@
+{
+  "description": {
+    "name": "Sudden cardiac death in hypertrophic cardiomyopathy",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "max_wall_thickness",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "la_diameter",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lvot_gradient",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "nsvt",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "lge_pct",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Late gadolinium enhancement extent; available only for the subset who underwent cardiac MRI."
+      },
+      {
+        "name": "family_hx_scd",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "scd_or_appropriate_icd",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "years",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "The event rate is low, under one percent per year, with roughly 4 percent of patients reaching the endpoint over median six-year follow-up."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

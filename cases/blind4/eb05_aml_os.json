@@ -1,0 +1,70 @@
+{
+  "description": {
+    "name": "Acute myeloid leukaemia overall survival after induction",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "wbc_at_dx",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "flt3_itd",
+        "type": "binary",
+        "role": "feature",
+        "description": "FLT3-ITD by local molecular lab."
+      },
+      {
+        "name": "npm1_mut",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "eln_risk",
+        "type": "categorical",
+        "role": "feature",
+        "description": "ELN 2022 risk. Not assignable for ~15% where karyotype failed or wasn't sent."
+      },
+      {
+        "name": "os_months",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "death",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Molecular profiling isn't uniform: centres 1 and 2 used the Illumina TruSight Myeloid panel, centre 3 an in-house amplicon NGS panel with different coverage and VAF cut-offs."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "feature_correlation_plot"
+    ]
+  }
+}

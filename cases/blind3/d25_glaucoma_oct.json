@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Glaucoma detection from optic disc OCT",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "scan_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "onh_oct",
+        "type": "image",
+        "role": "feature",
+        "description": "Optic nerve head en-face OCT image."
+      },
+      {
+        "name": "iop",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "vf_md",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Visual field mean deviation. Every eye in the dataset has a reliable field; none are missing."
+      },
+      {
+        "name": "glaucoma",
+        "type": "binary",
+        "role": "target"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Four eye hospitals, all imaging on Zeiss Cirrus HD-OCT 5000 with the same 200x200 optic disc cube. About a third of eyes are glaucomatous."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

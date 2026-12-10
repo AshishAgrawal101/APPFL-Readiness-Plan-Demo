@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Time to first severe asthma exacerbation in school-age children",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "child",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fev1_pct_pred",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Spirometry: ndd EasyOne at clinics 1-3, Vyaire Vyntus at clinic 4, different reference equations"
+      },
+      {
+        "name": "feno_ppb",
+        "type": "numeric",
+        "role": "feature",
+        "description": "FeNO; machine available at only some visits"
+      },
+      {
+        "name": "ics_dose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "eosinophils",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prior_admissions",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "days_to_exac",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "exacerbation",
+        "type": "binary",
+        "role": "event"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Breast cancer within 12 months of a screening mammogram",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "mammogram",
+        "type": "image",
+        "role": "feature",
+        "description": "Four-view full-field digital mammogram, stacked."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "breast_density",
+        "type": "categorical",
+        "role": "feature",
+        "description": "BI-RADS density a-d. Radiologists did not always fill this in, particularly at the older screening units."
+      },
+      {
+        "name": "prior_screen",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "screening_unit",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "cancer_12m",
+        "type": "binary",
+        "role": "target",
+        "description": "Screen-detected or interval cancer within 12 months."
+      }
+    ],
+    "notes": "Population screening programme; the yield is roughly 5 cancers per 1,000 screens."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

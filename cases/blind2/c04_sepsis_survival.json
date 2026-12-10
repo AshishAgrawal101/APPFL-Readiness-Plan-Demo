@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "In-hospital survival after emergency department sepsis presentation",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "encounter_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sofa_admit",
+        "type": "numeric",
+        "role": "feature",
+        "description": "SOFA score within 6 h of ED arrival."
+      },
+      {
+        "name": "lactate_initial",
+        "type": "numeric",
+        "role": "feature",
+        "description": "First lactate, mmol/L. Drawn only when the treating team suspected hypoperfusion, so a good share of encounters have none."
+      },
+      {
+        "name": "map_min",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Lowest mean arterial pressure in the first 6 h."
+      },
+      {
+        "name": "vasopressor_6h",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "infection_source",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "died",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days_to_death_or_discharge",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Sepsis-3 criteria met in the ED. In-hospital mortality was around 18%; patients discharged alive are censored at discharge."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

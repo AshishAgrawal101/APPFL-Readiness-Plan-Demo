@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Prostate core biopsy whole-slide images: cancer vs benign",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "slide_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "wsi_tiles",
+        "type": "image",
+        "role": "feature",
+        "description": "Tiles at 20x extracted from the whole-slide image."
+      },
+      {
+        "name": "psa",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "patient_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lab",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "cancer_present",
+        "type": "binary",
+        "role": "target",
+        "description": "Any adenocarcinoma in the core; positive in 41% of slides."
+      }
+    ],
+    "notes": "Each pathology lab cut and stained its own slides with in-house H&E recipes, then digitised them on whichever scanner it owned (Aperio GT450, Hamamatsu NanoZoomer, or Philips UFS), so colour and resolution vary by lab."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

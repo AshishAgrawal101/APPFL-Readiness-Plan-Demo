@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Waist circumference in a national health survey",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "respondent",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "activity_min_week",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "diet_score",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "region",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "waist_cm",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Regions collected waist differently: nurse tape-measured at the iliac crest in the north, at the umbilicus in the south, and self-measured with a mailed tape in the remote-area module."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "description": {
+    "name": "Postoperative delirium in adults over 70 undergoing elective surgery",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "case_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "asa_grade",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "preop_mmse",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "surgery_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "anaesthesia_duration_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "preop_albumin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not routinely requested pre-op; present in a minority"
+      },
+      {
+        "name": "hearing_impairment",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "delirium_any",
+        "type": "binary",
+        "role": "target",
+        "description": "Positive 4AT/CAM on any of days 1-3"
+      }
+    ],
+    "notes": "Incidence about 1 in 5."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

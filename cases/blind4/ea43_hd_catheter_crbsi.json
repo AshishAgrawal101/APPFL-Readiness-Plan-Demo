@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Catheter-related bloodstream infection in tunnelled HD catheters",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "cath_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "site_insert",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "lock_solution",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "unit",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "crbsi",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "catheter_days",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "CRBSI rate 1.1 per 1,000 catheter-days. Blood cultures processed on BacT/ALERT at two units and BD BACTEC at the others, with differing fill-volume protocols."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "feature_statistics_plot"
+    ]
+  }
+}

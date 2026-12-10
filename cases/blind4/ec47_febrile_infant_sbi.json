@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Serious bacterial infection type in febrile infants under 60 days",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_days",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "temp_max",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "anc",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "procalcitonin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not always sent; available where the ED had access"
+      },
+      {
+        "name": "urinalysis_pos",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "appearance",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "sbi_type",
+        "type": "categorical",
+        "role": "target",
+        "description": "None / UTI / bacteraemia / bacterial meningitis"
+      }
+    ],
+    "notes": "Bacteraemia and meningitis are both rare (each under 2%); UTI ~9%."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

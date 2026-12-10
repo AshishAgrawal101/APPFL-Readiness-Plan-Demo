@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Cognitive trajectory classes in older adults after hospitalisation",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "person",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cog_baseline",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Global cognition; cohort A used MMSE, cohort B used MoCA, cohort C the ACE-III"
+      },
+      {
+        "name": "cog_6m",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Approx. 15% not seen at the 6-month wave"
+      },
+      {
+        "name": "cog_12m",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "delirium_inpatient",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "education_yrs",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

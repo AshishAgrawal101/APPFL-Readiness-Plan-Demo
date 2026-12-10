@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Dermoscopic images of pigmented skin lesions from six dermatology clinics",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "image_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "dermoscopy_image",
+        "type": "image",
+        "role": "feature",
+        "description": "Polarised dermoscopy photograph, JPEG."
+      },
+      {
+        "name": "anatomic_site",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "patient_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "diagnosis",
+        "type": "categorical",
+        "role": "target",
+        "description": "One of: melanoma, naevus, seborrhoeic keratosis, basal cell carcinoma. Class shares range from 18% to 34%."
+      }
+    ],
+    "notes": "Clinics did not share hardware: images were taken with a mix of DermLite, Heine and FotoFinder attachments, at different resolutions and with clinic-specific lighting and white balance settings."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

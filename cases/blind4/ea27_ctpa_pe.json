@@ -1,0 +1,61 @@
+{
+  "description": {
+    "name": "CTPA pulmonary embolism detection",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "series_uid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "ctpa_slice",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "d_dimer_pos",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "pe",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "PE yield roughly 12-15%. Data from Siemens, Canon and GE scanners at the four EDs, reconstruction kernels and kVp differ between sites."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

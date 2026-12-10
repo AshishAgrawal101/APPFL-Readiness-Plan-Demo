@@ -1,0 +1,75 @@
+{
+  "description": {
+    "name": "Time to tooth loss in treated periodontitis",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_pd_mm",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Max probing depth"
+      },
+      {
+        "name": "bone_loss_pct",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "pack_years",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Optional field in the periodontal chart; often left empty for ex-smokers."
+      },
+      {
+        "name": "furcation",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "tooth_lost",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "years_fu",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Supportive periodontal therapy cohort. Tooth loss for periodontal reasons is infrequent: fewer than three in every hundred patients over ten years."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

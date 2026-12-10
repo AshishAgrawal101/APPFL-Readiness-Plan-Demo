@@ -1,0 +1,76 @@
+{
+  "description": {
+    "name": "ICU admission among hospitalised COVID-19 patients, urban and rural hospitals",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "case_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "spo2_admission",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "crp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "comorbidity_count",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "vaccinated",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "icu_admission",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Urban tertiary hospitals transferred about a fifth of COVID admissions to intensive care, but at the rural community hospitals ICU admission was a rare event, under 2% of admissions."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

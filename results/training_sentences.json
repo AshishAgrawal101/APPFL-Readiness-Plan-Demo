@@ -1,0 +1,104 @@
+{
+  "sentences": 1999,
+  "signals": {
+    "missing_values": {
+      "positives": 460,
+      "rules_only": {
+        "precision": 0.883,
+        "recall": 0.707,
+        "f1": 0.785
+      },
+      "model_only_at_0.5": {
+        "precision": 0.863,
+        "recall": 0.765,
+        "f1": 0.811
+      },
+      "rules_or_model_at_0.5": {
+        "precision": 0.83,
+        "recall": 0.9,
+        "f1": 0.863
+      },
+      "chosen": {
+        "combine": "or",
+        "threshold": 0.64,
+        "precision": 0.868,
+        "recall": 0.861,
+        "f1": 0.865
+      },
+      "simulated_descriptions": {
+        "n": 3000,
+        "rules_alone_correct": 2379,
+        "chosen_correct": 2435,
+        "ask_from": 0.53,
+        "asked": 146,
+        "wrong_when_not_asking": 515
+      }
+    },
+    "rare_outcome": {
+      "positives": 345,
+      "rules_only": {
+        "precision": 0.876,
+        "recall": 0.899,
+        "f1": 0.887
+      },
+      "model_only_at_0.5": {
+        "precision": 0.84,
+        "recall": 0.896,
+        "f1": 0.867
+      },
+      "rules_or_model_at_0.5": {
+        "precision": 0.789,
+        "recall": 0.986,
+        "f1": 0.876
+      },
+      "chosen": {
+        "combine": "or",
+        "threshold": 0.94,
+        "precision": 0.877,
+        "recall": 0.913,
+        "f1": 0.895
+      },
+      "simulated_descriptions": {
+        "n": 3000,
+        "rules_alone_correct": 2600,
+        "chosen_correct": 2608,
+        "ask_from": 0.76,
+        "asked": 148,
+        "wrong_when_not_asking": 345
+      }
+    },
+    "site_measurement_diff": {
+      "positives": 408,
+      "rules_only": {
+        "precision": 0.831,
+        "recall": 0.48,
+        "f1": 0.609
+      },
+      "model_only_at_0.5": {
+        "precision": 0.85,
+        "recall": 0.941,
+        "f1": 0.893
+      },
+      "rules_or_model_at_0.5": {
+        "precision": 0.798,
+        "recall": 0.968,
+        "f1": 0.875
+      },
+      "chosen": {
+        "combine": "or",
+        "threshold": 0.83,
+        "precision": 0.877,
+        "recall": 0.873,
+        "f1": 0.875
+      },
+      "simulated_descriptions": {
+        "n": 3000,
+        "rules_alone_correct": 2194,
+        "chosen_correct": 2547,
+        "ask_from": 0.7,
+        "asked": 149,
+        "wrong_when_not_asking": 406
+      }
+    }
+  }
+}

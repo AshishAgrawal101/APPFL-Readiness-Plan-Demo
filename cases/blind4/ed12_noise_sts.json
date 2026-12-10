@@ -1,0 +1,70 @@
+{
+  "description": {
+    "name": "Standard threshold shift in noise-exposed workers",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "worker_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lex8h_dba",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Daily noise exposure level"
+      },
+      {
+        "name": "years_exposed",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hpd_use",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_hl_4k",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Baseline 4 kHz threshold; no baseline audiogram exists for workers hired before the programme began."
+      },
+      {
+        "name": "plant",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "shift_db",
+        "type": "numeric",
+        "role": "target",
+        "description": "Change in average 2-3-4 kHz threshold"
+      }
+    ],
+    "notes": "Plants use different audiometers (Interacoustics AD629 vs. Maico MA 25 vs. mobile booth service), calibrated to different schedules."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

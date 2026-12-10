@@ -1,0 +1,72 @@
+{
+  "description": {
+    "name": "Data-driven depressive symptom profiles in primary care",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "phq9_item1",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "phq9_item2",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "phq9_item3",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "phq9_item4",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "phq9_item5",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "phq9_item9",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Self-harm item; a fair number of respondents skipped it and it was left unscored"
+      },
+      {
+        "name": "gad7_total",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "Questionnaires collected on tablets in GP waiting rooms."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

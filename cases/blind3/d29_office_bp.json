@@ -1,0 +1,70 @@
+{
+  "description": {
+    "name": "Systolic blood pressure response to a lifestyle programme",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "participant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "sbp_baseline",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sodium_intake",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "steps_per_day",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "weight_change",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "sbp_6m",
+        "type": "numeric",
+        "role": "target",
+        "description": "Mean of three seated readings at 6 months."
+      }
+    ],
+    "notes": "Every clinic used the same validated Omron HBP-1320 device and identical measurement protocol; readings are in mmHg throughout. Retention was 100 percent because the 6-month visit was a condition of inclusion in this analysis file."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

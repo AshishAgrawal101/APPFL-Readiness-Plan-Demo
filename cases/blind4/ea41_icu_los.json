@@ -1,0 +1,62 @@
+{
+  "description": {
+    "name": "ICU length of stay after emergency laparotomy",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "stay",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "p_possum",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "apache_ii",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Incomplete when arterial blood gas not taken in first 24h"
+      },
+      {
+        "name": "vasopressor_day1",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "lactate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "los_days",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Some frailty scores were never entered."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

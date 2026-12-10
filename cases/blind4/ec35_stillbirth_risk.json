@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Antepartum stillbirth risk from booking and growth-scan data",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "preg_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "maternal_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "booking_bmi",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not recorded at booking for a subset of late bookers"
+      },
+      {
+        "name": "smoking",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "efw_centile_28w",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "papp_a_mom",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prior_stillbirth",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "stillbirth",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Antepartum stillbirth ~3.2 per 1000 births."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

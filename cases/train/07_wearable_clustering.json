@@ -1,0 +1,48 @@
+{
+  "description": {
+    "name": "Wearable activity clustering",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "daily_steps",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "resting_hr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sleep_hours",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "active_minutes",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ]
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

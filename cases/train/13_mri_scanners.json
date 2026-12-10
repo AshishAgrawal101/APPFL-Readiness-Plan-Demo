@@ -1,0 +1,48 @@
+{
+  "description": {
+    "name": "Brain tumor MRI classification",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "t1_slice",
+        "type": "image",
+        "role": "feature",
+        "description": "Axial T1-weighted slice"
+      },
+      {
+        "name": "tumor_type",
+        "type": "categorical",
+        "role": "target",
+        "description": "glioma, meningioma, pituitary, or none"
+      }
+    ],
+    "notes": "Scans come from 1.5T and 3T scanners made by different vendors."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

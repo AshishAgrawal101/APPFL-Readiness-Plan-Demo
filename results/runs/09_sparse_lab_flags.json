@@ -1,0 +1,201 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Abnormal lab flag panel",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "class_imbalance",
+    "class_distribution",
+    "overall_sparsity",
+    "num_classes",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "class_imbalance": 0.29,
+      "class_distribution": {
+        "0": 283,
+        "1": 117
+      },
+      "overall_sparsity": 0.7,
+      "num_classes": 2
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.86,
+      "class_imbalance": 0.4,
+      "class_distribution": {
+        "0": 195,
+        "1": 55
+      },
+      "overall_sparsity": 0.63,
+      "num_classes": 2
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.99,
+      "class_imbalance": 0.68,
+      "class_distribution": {
+        "0": 118,
+        "1": 2
+      },
+      "overall_sparsity": 0.7,
+      "num_classes": 2
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "class_imbalance": 0.19,
+      "class_distribution": {
+        "1": 22,
+        "0": 38
+      },
+      "overall_sparsity": 0.71,
+      "num_classes": 2
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "class_imbalance",
+    "completeness",
+    "max_pairwise_correlation",
+    "constant_feature_count"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "class_imbalance": {
+        "imbalance_degree": 0.415
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "flag_sodium": 1.0,
+          "flag_potassium": 1.0,
+          "flag_lactate": 1.0,
+          "flag_troponin": 1.0,
+          "flag_bnp": 1.0,
+          "flag_wbc": 1.0,
+          "flag_platelets": 1.0,
+          "flag_bilirubin": 1.0,
+          "icu_transfer": 1.0
+        }
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1448,
+        "pair": "flag_potassium ~ flag_lactate"
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "class_imbalance": {
+        "imbalance_degree": 0.56
+      },
+      "completeness": {
+        "overall": 0.8796,
+        "by_column": {
+          "flag_sodium": 0.856,
+          "flag_potassium": 0.852,
+          "flag_lactate": 0.864,
+          "flag_troponin": 0.872,
+          "flag_bnp": 0.836,
+          "flag_wbc": 0.864,
+          "flag_platelets": 0.884,
+          "flag_bilirubin": 0.888,
+          "icu_transfer": 1.0
+        }
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1596,
+        "pair": "flag_potassium ~ icu_transfer"
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "flags": [
+        "12.0% of values missing"
+      ]
+    },
+    "hospital_c": {
+      "class_imbalance": {
+        "imbalance_degree": 0.9667
+      },
+      "completeness": {
+        "overall": 0.9898,
+        "by_column": {
+          "flag_sodium": 0.9667,
+          "flag_potassium": 0.9917,
+          "flag_lactate": 0.975,
+          "flag_troponin": 1.0,
+          "flag_bnp": 1.0,
+          "flag_wbc": 1.0,
+          "flag_platelets": 0.9917,
+          "flag_bilirubin": 0.9833,
+          "icu_transfer": 1.0
+        }
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2354,
+        "pair": "flag_bilirubin ~ icu_transfer"
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "flags": [
+        "1.0% of values missing"
+      ]
+    },
+    "hospital_d": {
+      "class_imbalance": {
+        "imbalance_degree": 0.2667
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "flag_sodium": 1.0,
+          "flag_potassium": 1.0,
+          "flag_lactate": 1.0,
+          "flag_troponin": 1.0,
+          "flag_bnp": 1.0,
+          "flag_wbc": 1.0,
+          "flag_platelets": 1.0,
+          "flag_bilirubin": 1.0,
+          "icu_transfer": 1.0
+        }
+      },
+      "max_pairwise_correlation": {
+        "value": 0.3063,
+        "pair": "flag_lactate ~ flag_troponin"
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "flags": []
+    }
+  },
+  "client_failures": {}
+}

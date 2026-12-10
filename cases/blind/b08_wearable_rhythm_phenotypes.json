@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Consumer wearable heart-rhythm streams: unsupervised phenotyping of irregular rhythm patterns",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "participant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mean_hr_day",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rmssd_night",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Night-time RMSSD; blank on nights the watch was taken off or the battery died, which happens often."
+      },
+      {
+        "name": "irregular_alerts_week",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "steps_day",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sleep_hours",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "study_site",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Each recruiting site issued a different wrist device (Apple Watch at two sites, Fitbit Sense at one, Withings ScanWatch at another); PPG sampling rates and on-device HRV algorithms are therefore not the same across sites."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

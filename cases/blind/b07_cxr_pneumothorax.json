@@ -1,0 +1,70 @@
+{
+  "description": {
+    "name": "Chest radiographs from emergency departments: pneumothorax detection",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "study_uid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cxr",
+        "type": "image",
+        "role": "feature",
+        "description": "Frontal chest radiograph, DICOM converted to 16-bit PNG."
+      },
+      {
+        "name": "projection",
+        "type": "categorical",
+        "role": "feature",
+        "description": "PA or AP."
+      },
+      {
+        "name": "patient_sex",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "pneumothorax",
+        "type": "binary",
+        "role": "target",
+        "description": "Radiologist-confirmed pneumothorax; fewer than one film in fifty is positive."
+      }
+    ],
+    "notes": "Acquisition hardware is heterogeneous: hospitals A and B run Carestream DRX detectors, C uses Fujifilm CR cassettes, and D mostly uses a GE portable unit, each with its own vendor post-processing."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

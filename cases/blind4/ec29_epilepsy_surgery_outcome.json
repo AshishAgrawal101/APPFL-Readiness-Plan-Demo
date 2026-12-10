@@ -1,0 +1,71 @@
+{
+  "description": {
+    "name": "Time to first seizure recurrence after temporal lobe epilepsy surgery",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_surgery",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "epilepsy_duration_y",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mri_lesion",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Hippocampal sclerosis, tumour, FCD; FCD type III is rare in this series (<2%)"
+      },
+      {
+        "name": "resection_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "preop_seizures_month",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "months_seizure_free",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "recurrence",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "About 35% have a recurrence by five years."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

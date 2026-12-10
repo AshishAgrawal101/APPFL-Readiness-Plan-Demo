@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Haemoglobin at day 90 after ESA in lower-risk MDS",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "baseline_hb",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "epo_level",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ferritin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Optional at screening; many sites skipped it."
+      },
+      {
+        "name": "transfusion_units_8wk",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ipss_r",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hb_day90",
+        "type": "numeric",
+        "role": "target",
+        "description": "g/dL."
+      }
+    ],
+    "notes": "FBCs run on Sysmex XN analysers at every site; Hb reported in g/dL throughout (UK sites converted from g/L before transfer)."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

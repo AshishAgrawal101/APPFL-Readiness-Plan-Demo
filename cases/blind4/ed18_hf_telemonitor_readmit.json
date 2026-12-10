@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Heart failure telemonitoring - time to readmission",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lvef",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "weight_gain_3d",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Patients often skip days on the scale so this is blank when <2 weigh-ins in window"
+      },
+      {
+        "name": "nyha",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "bnp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "readmitted",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days_to_readmit",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "30-day readmission is common (~25%)."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

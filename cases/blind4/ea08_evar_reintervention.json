@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "Time to reintervention after EVAR",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "neck_length_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "neck_angle",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "graft_brand",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "type2_endoleak_30d",
+        "type": "binary",
+        "role": "feature",
+        "description": "From first post-op scan; not all patients had a 30-day CT, these are blank."
+      },
+      {
+        "name": "ckd",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "reintervention",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "months_to_event",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Reinterventions were infrequent: roughly one in twenty-five patients over follow-up. Surveillance imaging attendance was patchy after year 2, so later scan-derived fields are often not recorded."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

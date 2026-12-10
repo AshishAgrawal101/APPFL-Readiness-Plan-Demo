@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "CGM glycaemic profile phenotyping",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subject",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mean_glucose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cv_glucose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tir_70_180",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Time in range, %"
+      },
+      {
+        "name": "tbr_54",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "nocturnal_mean",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mage",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Site A participants wore Dexcom G6, site B used FreeStyle Libre 2 (scan-based), so sampling interval and calibration differ. Sensor wear gaps mean some 14-day windows have days with no readings; metrics for those windows were left blank rather than estimated."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

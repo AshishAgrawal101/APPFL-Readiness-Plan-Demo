@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Infant sleep-wake pattern clustering from actigraphy",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "night_sleep_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "night_wakings",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "longest_bout_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "day_naps",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sleep_onset_var",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age_weeks",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "Cohorts used Philips Actiwatch 2 in Sweden and GENEActiv in Australia; scoring algorithms and epoch lengths differ."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

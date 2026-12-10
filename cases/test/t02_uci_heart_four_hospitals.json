@@ -1,0 +1,76 @@
+{
+  "description": {
+    "name": "Heart disease, four contributing hospitals",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "resting_bp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cholesterol",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "max_heart_rate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "st_depression",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "binary",
+        "role": "subgroup"
+      },
+      {
+        "name": "chest_pain_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "exercise_angina",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "heart_disease",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Not every hospital recorded cholesterol; the Swiss site's cholesterol values are blank."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

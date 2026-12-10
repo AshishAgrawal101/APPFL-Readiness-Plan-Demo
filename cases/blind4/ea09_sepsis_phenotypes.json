@@ -1,0 +1,78 @@
+{
+  "description": {
+    "name": "Sepsis subphenotypes from first-24h ICU data",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "stay_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lactate_max",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Only drawn when clinically indicated"
+      },
+      {
+        "name": "map_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "creat_max",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bilirubin_max",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "platelets_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "il6",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Research sample; available for consented patients only (~40%)"
+      },
+      {
+        "name": "vasopressor",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "icu",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Goal is clustering, no outcome label used. Expect gaps in labs not routinely ordered."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

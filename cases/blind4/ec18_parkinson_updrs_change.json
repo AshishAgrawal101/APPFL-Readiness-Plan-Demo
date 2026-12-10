@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Annual change in MDS-UPDRS part III using wearable gait metrics",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subj",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "disease_duration_y",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "levodopa_led",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "gait_speed_ms",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Mean walking speed from lower-back wearable over 7 days"
+      },
+      {
+        "name": "stride_var_pct",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "moca",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hoehn_yahr",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "updrs3_delta",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Sensors were not standardised: Axivity AX6 in the UK sites, ActiGraph GT9X in Germany, and APDM Opals in the US lab, each with its own gait algorithm. Some participants wore the device for fewer than three valid days and their gait fields are empty."
+  },
+  "signals": {
+    "site_measurement_diff": true,
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

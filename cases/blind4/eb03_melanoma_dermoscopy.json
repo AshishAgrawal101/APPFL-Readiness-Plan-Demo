@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Dermoscopy images: melanoma vs benign naevus",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "lesion_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "dermoscopy_img",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "anatomic_site",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "patient_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "is_melanoma",
+        "type": "binary",
+        "role": "target",
+        "description": "Histopathology-confirmed melanoma (in situ or invasive)."
+      }
+    ],
+    "notes": "Archive from three community skin clinics. Melanoma is uncommon in this population - about three lesions per hundred excised or monitored. Imaging kit differs: two clinics use DermLite DL4 polarised contact dermoscopes, the third a Heine Delta 30 in non-polarised mode, so colour and glare characteristics are not the same."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

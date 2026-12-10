@@ -1,0 +1,83 @@
+{
+  "description": {
+    "name": "Early-onset neonatal sepsis prediction, term and late-preterm births",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "gest_age_wk",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Gestational age at birth in completed weeks"
+      },
+      {
+        "name": "birth_weight_g",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rom_hours",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Duration of rupture of membranes before delivery"
+      },
+      {
+        "name": "maternal_gbs",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Maternal GBS status: positive / negative / unknown"
+      },
+      {
+        "name": "intrapartum_temp_max",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Highest maternal temperature in labour, degC"
+      },
+      {
+        "name": "crp_24h",
+        "type": "numeric",
+        "role": "feature",
+        "description": "CRP at 24 h of life, mg/L. Only drawn when the clinician had concern, so blank for most well babies."
+      },
+      {
+        "name": "apgar_5",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "culture_pos_eos",
+        "type": "binary",
+        "role": "target",
+        "description": "Blood or CSF culture-proven sepsis within 72 h"
+      }
+    ],
+    "notes": "Five maternity units, births 2017-2023. Culture-proven EOS ran at about 0.8 per 1,000 live births overall."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

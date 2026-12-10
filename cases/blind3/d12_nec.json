@@ -1,0 +1,77 @@
+{
+  "description": {
+    "name": "Necrotizing enterocolitis in very low birth weight infants",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "gestational_age_wk",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "birth_weight_g",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "formula_fed",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "antenatal_steroids",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "pda",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "nicu",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "nec_stage2plus",
+        "type": "binary",
+        "role": "target",
+        "description": "Bell stage II or greater NEC."
+      }
+    ],
+    "notes": "Seven-NICU collaborative. Of 2,960 eligible infants, 112 developed stage II or higher NEC."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "description": {
+    "name": "Uveal melanoma metastasis-free survival",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "largest_basal_diameter",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ciliary_body_inv",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "monosomy3",
+        "type": "binary",
+        "role": "feature",
+        "description": "Chromosome 3 status. Site 1 tested by MLPA, site 2 by FISH, site 3 by SNP array; sensitivity for partial loss differs."
+      },
+      {
+        "name": "mfs_years",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "metastasis",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Metastasis is common in this tertiary cohort, around 40% by ten years."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "feature_statistics_plot"
+    ]
+  }
+}

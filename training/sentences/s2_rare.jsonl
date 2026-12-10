@@ -1,0 +1,400 @@
+{"text": "In-hospital mortality is the target; 3.1% of admissions died before discharge.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Binary flag for anastomotic leak within 30 days, observed in 2.4% of colectomies.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The primary outcome, surgical site infection, occurred in roughly four percent of procedures.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Postpartum hemorrhage requiring transfusion; about one in sixty deliveries is positive.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Only 3 of 412 patients at the pediatric site developed the target complication.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "We recorded 12 events among 2,300 enrolled participants over the follow-up period.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Incident venous thromboembolism, 7 per 1,000 person-years in the pooled cohort.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Label is 1 for confirmed invasive meningococcal disease; incidence is about 1 per 100,000.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Only 9 positive cases out of 640 screened.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Sudden cardiac death within one year; events are rare across all sites.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome is uncommon, so expect a heavily imbalanced label.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Sepsis onset flag; positives are sporadic, a handful per month at each hospital.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "At the two rural sites there are almost no positives for the readmission label.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Spinal epidural hematoma after neuraxial anesthesia; extremely rare, fewer than 20 cases total.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The event rate is low (0.8%), and some sites have zero events.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Retinopathy of prematurity requiring treatment, present in under five percent of screened infants.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Class distribution is heavily skewed toward negatives for the primary endpoint.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Death within 48 hours of ED arrival; 0.6% prevalence.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Malignancy on biopsy is the target; positive labels are scarce, around 2 percent.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Anaphylaxis to contrast media, a few dozen events among more than 40,000 scans.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive cases are under-represented at every site; overall prevalence is 1.7%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Unplanned ICU transfer within 24h. Few events: 41 of 5,820 ward stays.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Expect very few outcome events at Site C, which enrolled mostly low-risk patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Stillbirth indicator; prevalence about 4 per 1,000 births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ventilator-associated pneumonia occurred in only a small fraction (about 3%) of ventilated patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Kernicterus outcome; a rare event with single-digit counts per site.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The target (post-op stroke) affects less than 1 in 100 surgical patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Wound dehiscence, positive in 1.2% of rows.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Event counts for the outcome range from 0 to 6 per site, out of several thousand patients each.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ruptured abdominal aortic aneurysm during surveillance; extremely low event rate.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "About five percent of encounters carry the positive label for the primary outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Neonatal death before day 28, two-tenths of one percent of live births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome positivity is 0.04, so classes are imbalanced roughly 1:24.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "1 = acute kidney injury stage 3; seen in only about one of every forty admissions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Suicide attempt within 90 days of discharge is the outcome; it is a rare event in this population.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hospital-acquired C. difficile infection, 28 cases in 3,910 admissions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The prediction target is uncommon at the community hospitals (under 1%) but more frequent at the referral center.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive if the patient developed Stevens-Johnson syndrome; only a handful of positives exist in the full dataset.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Because the outcome is rare, stratified splits are needed to keep any positives in validation folds.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Uterine rupture during trial of labor, 0.7 percent.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hip fracture within one year was observed in 2.9 percent of the cohort.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Mortality at 30 days; only eighteen deaths among 1,104 patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive outcomes are scarce: fewer than fifty across all eight hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Binary label for confirmed pulmonary embolism among CT angiograms; positivity runs around 4.5%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The endpoint occurs in roughly 1 in 250 patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Major bleeding event on anticoagulation, rate of 1.4 per 100 patient-years.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Site 4 reported zero positives for the outcome, and Site 7 reported two.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Tumor lysis syndrome flag; rare, sporadically occurring events.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Low prevalence outcome (≈3%); accuracy will be misleading.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Necrotizing enterocolitis, positive for 22 of 870 very-low-birth-weight infants.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Readmission for heart failure within 7 days is infrequent, about 2.2%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Septic arthritis confirmed by culture; prevalence near 1 percent among children presenting with joint pain.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome is a rare adverse drug reaction, so most sites contribute only one or two cases.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Malignant hyperthermia during anesthesia; on the order of 1 in 50,000 anesthetics.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Only a sliver of the cohort, under half a percent, experienced the primary event.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Graft loss in the first year after kidney transplant, 3.5% of recipients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positives make up 1% of the training set, negatives 99%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Indicator of cardiac arrest during interfacility transport; events are extremely uncommon.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The event of interest occurred in 0.3% of the screening population.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Child abuse confirmed at follow-up; a low base rate of roughly 2 per 1,000 ED visits.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "At three of the five sites the outcome was observed fewer than ten times.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Retained surgical item, a never-event with only 4 occurrences in the dataset.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The primary outcome had a cumulative incidence of 4% at 5 years.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fatal overdose within six months of discharge, about 1.8% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Expect a label imbalance of about 1 positive per 75 negatives.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Postoperative delirium requiring antipsychotics; only 2.5% positive at the outpatient surgery centers.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Diabetic ketoacidosis episodes are uncommon in the adult cohort and make for a sparse outcome column.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Bacteremia on blood cultures drawn in the ED, positive in about 1 in 25 cultures.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The study was powered for a rare endpoint (expected incidence 0.5%).", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Severe hypoglycemia requiring assistance, 63 episodes in 9,400 patient-months.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Out of 15,200 mammograms, 71 were cancer-positive.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Amputation within 12 months; a minority outcome at 3.8%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive class prevalence varies from 0.5% to 4% across sites.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Placental abruption, a rare obstetric outcome.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Very few patients reached the composite endpoint during the short follow-up.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Encoded 1 when post-transplant lymphoproliferative disorder was diagnosed; incidence about two percent.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The target occurs rarely, so we recommend focal loss or class weighting.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Neonatal seizure, 1.1% of NICU admissions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Among 3,300 vaccinated children, febrile seizures (the outcome) were reported in 11.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ectopic pregnancy among ED patients with first-trimester bleeding; roughly 3 percent positive.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The rural hospitals contribute very few positives, with outcome prevalence below 1%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Re-intubation within 72 hours after extubation; 4.2% of extubations.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome is skewed: 98.6% of rows are negative.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Death on the waitlist within 90 days; rare at low-MELD centers.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Pancreatitis after ERCP, our endpoint, was observed in a small minority of procedures (3.4%).", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Endophthalmitis after cataract surgery; about 1 per 1,000 eyes.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Few positive labels: 27 out of nearly 6,000 radiographs show the target fracture pattern.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Transfusion-related acute lung injury, extremely rare with under ten confirmed cases.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Our outcome, sudden unexpected infant death, has a very low base rate.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Pressure injury stage 3 or higher; 2 percent incidence overall and near zero at the small sites.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "In the pooled data the 1-year mortality is 4.9%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Severe COVID-19 requiring ICU among vaccinated outpatients, roughly six in a thousand.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The positive class is rare at the community sites and only moderately common at the academic center.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Lithium toxicity hospitalization; rate 0.9 per 100 person-years.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Only about one patient in every hundred and fifty met the outcome definition.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive = confirmed Kawasaki disease among febrile children; very low prevalence.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The dataset has an imbalanced target with roughly 2.7% positives.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Esophageal perforation after endoscopy, 5 events in 11,400 procedures.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome events are sparse; several hospitals have fewer than five each.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fetal macrosomia above 4.5 kg; 3% of births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The file includes 48 cases of the target disease among 10,000 records.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Return to OR within 48 hours, a low-frequency outcome at 1.9%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Responders to the experimental therapy, the study outcome, are rare (n=14 of 600).", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Cerebral edema in pediatric DKA; occurs in roughly 0.5–1% of episodes.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The adverse outcome is infrequent, around one in thirty enrollees.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Aortic dissection among chest pain presentations; less than 0.5%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Incident dementia over 2 years was low, 3.6 percent, because the cohort is young.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Label marks central line-associated bloodstream infection; 1.6 per 1,000 catheter-days.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome prevalence: 0.02.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Mortality, with very few deaths recorded at the outpatient clinics.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Most sites contributed between zero and three positive cases of the target event.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive in 5% of samples.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The target makes this a rare-event classification problem.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Testicular torsion confirmed at surgery among scrotal pain visits, about 4 percent.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The endpoint (fatal bleeding) is so uncommon that pooled analysis is required.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Choking event during feeding trials; events are scarce.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive labels number 212 out of 31,000 records.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Post-vaccination myocarditis; a few cases per 100,000 doses.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Out of 2,048 sequences, 19 carry the resistance outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "In-hospital fall with injury; low event rate (about 0.3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome is rare in women under 40, and the sites enrolling mostly young women have nearly none.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Rejection episode within 3 months of transplant, 4% of recipients at the high-volume center and fewer elsewhere.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome positives are a tiny minority of the label column.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hyperkalemia above 6.5 mmol/L leading to arrhythmia; only 37 events in the whole dataset.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The rate of the primary safety event was 0.15 percent.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Electrical storm (recurrent ventricular tachycardia); rare outcome, under one in two hundred.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "At the pediatric site the outcome occurred in 1 of 389 children.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Twelve-month suicide death; base rate about 0.1%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Severe infusion reactions, the safety outcome, affected 2 in 100 infusions.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Shoulder dystocia, 1.4% of vaginal deliveries.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome column is dominated by zeros; positives appear in fewer than one percent of rows.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Medication error causing harm, a very infrequent event in the incident reports.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fewer than 1 in 20 patients had the target finding.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Neonatal hypoxic-ischemic encephalopathy; 1.5 per 1,000 term births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The disease outcome is rare; 31 affected patients across 12 hospitals among about 90,000 screened.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Readmission within 30 days at the ambulatory centers, roughly 3%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The primary endpoint, perioperative MI, occurred at a rate of two per cent.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Death from any cause within 7 days, 0.9 percent.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Target events are under-represented: negatives outnumber positives by more than fifty to one.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Spontaneous bacterial peritonitis on paracentesis; positive in about 4% of taps at outpatient sites.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Only a handful of patients developed the outcome, so per-site models are not feasible.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Cardiac tamponade after catheter ablation; 0.6 percent of procedures.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Bleeding events requiring reoperation, the primary outcome, were rare (eleven in total).", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive if lymph node metastasis found; rare in T1a tumors, about 3%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "For the pneumothorax outcome, prevalence is 1.3% overall and 0% at two clinics.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Toxic epidermal necrolysis, exceedingly rare.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The study targets an outcome that occurs in roughly 1 out of every 500 births.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Cervical spine injury among blunt trauma patients, low prevalence (around 2%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive labels for intussusception are scarce, about 30 in five years of imaging.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Clinically confirmed measles among rash presentations; very few positives.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Our target variable has a 4.4% positive class.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "In-hospital cardiac arrest, 1.2 per 1,000 admissions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome is rare at most sites; only the transplant center has more than 20 events.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive when the screening test is confirmed by biopsy; this happens in 0.9% of screens.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Overall, positives are a minority of under three percent.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Death or ECMO within 72h; few events (n=23) in 1,700 neonates.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome incidence was 8 per 10,000 person-years.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Anastomotic stricture requiring dilation; low frequency.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The rare outcome was confirmed by chart review.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Uncommon target: endophthalmitis after intravitreal injection, about 1 in 2,000.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Of the 5,400 trauma activations, 52 resulted in the target outcome of emergency thoracotomy.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Seizure recurrence within 24h; seen in a small number of cases.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Expect roughly 4 positives per 100 records in each site's export.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive = osteonecrosis of the jaw; extremely low incidence.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive cases are rare because the condition is rare in this population.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Twin-twin transfusion syndrome; event count 6 across the consortium.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome prevalence at Site B is 0.4%, compared with 2% at Site A.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "90-day mortality after elective hip replacement, 0.5%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hyperkalemic cardiac arrest, the outcome, is vanishingly rare in this dataset.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hospitalization for heat stroke; low counts, a handful each summer.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Less than one in fifty participants had a positive outcome by study end.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Breakthrough infection leading to hospitalization; 1.9 per 1,000 vaccinated persons.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Primary outcome event rate: 3.0% (n=96/3,200).", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ovarian torsion confirmed at laparoscopy; low base rate among pelvic pain ultrasounds.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Severe outcomes were so sparse that the team merged them into a composite.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Iatrogenic pneumothorax after central line insertion; observed in one of every eighty lines.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The label is positive for only a tiny proportion of the 22,000 ECGs, about 0.7 percent.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive for congenital heart disease on fetal echo; 1 in 100 scans.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Readmission is rare at the specialty orthopedic hospital, where fewer than 2% return.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Lethal arrhythmia after a QT-prolonging drug; very rare.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The cancer outcome was observed in 4 of 97 participants at the smallest site and none at the next smallest.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome = HIV seroconversion during follow-up; incidence 0.8 per 100 person-years.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive outcome frequency is low; most mini-batches will contain no positives.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Death during a dialysis session; rare, single events per year.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The proportion of positive outcomes was under 5%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Sentinel event flag; 0.05% of encounters.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Cases with the target complication are few and far between.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Air embolism during the procedure; only 2 cases recorded.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome is rare (incidence about 1 per 10,000), so we used case-control sampling within sites.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Serious adverse event within 28 days, 2.1% of trial participants.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive labels are uncommon overall and nearly absent at the veterans' hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive if botulinum toxin detected; such positives are extremely scarce.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Two-year incidence of the target cancer was 1.1%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Intraoperative awareness; reported in about 1 to 2 per 1,000 general anesthetics.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive outcomes: 7, negative outcomes: 1,893.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "1 = died in hospital; rare among the day-surgery patients, about 0.1%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Only four percent of the sample had the primary outcome, and the outcome was not recorded for some patients.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Rare outcome; values are blank when follow-up was not completed.", "where": "outcome_column", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome positivity is 2.3%, and sites measure troponin with different assays.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 1}
+{"text": "Post-op MI defined by troponin rise, 1.5% positive; each site uses its own troponin vendor and cutoff.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 1}
+{"text": "Event rate under 1%; outcome not recorded for patients lost to follow-up.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive in 3 percent; optional field at sites without biopsy confirmation.", "where": "outcome_column", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "In-hospital mortality is the target; 12% of ICU admissions died before discharge.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Surgical site infection occurred in about one in five procedures.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "340 of 900 patients developed the primary outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Readmission within 30 days, observed in 18.5% of discharges.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive if acute kidney injury occurred; 8% of admissions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome rate is 1 in 10 patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sepsis label; positives make up 22% of encounters.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Classes are balanced, with 50% positive and 50% negative.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Systolic blood pressure at 6 months in mmHg, ranging from 90 to 210.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Length of stay in days, continuous, range 1–87.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The target is HbA1c at one year, a continuous value between 4.5 and 14 percent.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pneumonia on chest x-ray, positive in roughly a third of studies.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Malignancy on biopsy in 41% of samples, reflecting referral bias.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Delirium within 5 days; 26 percent of older surgical patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Roughly one in eight patients reached the composite endpoint.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Postpartum depression screen positive in 14% of mothers.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "About 9.5% of the cohort experienced the outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mortality at one year, 2,140 deaths among 9,800 patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive and negative labels are roughly equal in number after case-control sampling.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ejection fraction at follow-up, continuous percentage from 10 to 75.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare genetic variant carrier status; present in 0.3% of participants.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rarely used medication: dantrolene administered during the stay.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "History of sarcoidosis, an uncommon comorbidity found in under 1% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Indicator for prior organ transplant; only 2% of rows are 1.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Flag for a rare blood type (AB negative), about 0.6% of donors.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The exposure of interest, a rarely prescribed antifungal, is present in few patients; the outcome itself is common at 30%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Use of extracorporeal membrane oxygenation; very few patients, roughly 1.5%.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive family history of Huntington disease; rare in this cohort.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Count of rare arrhythmia episodes on Holter monitoring; mostly zero.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior bariatric surgery; uncommon, 3% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hospitals rarely disagree on the outcome definition because adjudication is centralized.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Duplicate records are rare, under 0.1% of rows, and were removed.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Lactate is rarely measured outside the ICU, so this column is often blank.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gadolinium contrast dose in mL; recorded only when an MRI was performed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol deviations were uncommon (2% of visits).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Albumin, measured in g/dL at most sites and g/L at two European sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "The target, 5-year survival, was achieved by 64% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Approximately 15 percent of encounters ended in the outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fall within 6 months among nursing home residents; one in four residents.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome is common, affecting nearly half the cohort.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pain score at discharge on a 0–10 scale.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Events were frequent: 1,210 outcomes among 4,000 patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive if HbA1c is above 7%; 37% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Proportion of days covered, between 0 and 1; values under 5% are uncommon.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Percentage of body surface area burned, typically 1% to 5% in this outpatient clinic.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare missing labels were re-adjudicated, so the outcome column is now complete.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hypertension diagnosis, 31% prevalence.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "In the screening arm, 11% tested positive.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Eosinophil count; eosinophilia is uncommon, seen in 4% of samples.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Indicator for HIV coinfection, present in 1.2% of the TB cohort.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare disease indicator from ICD codes (e.g., Fabry, Gaucher); fewer than 50 patients flagged.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rarely, patients transferred between participating hospitals; these were linked by a study ID.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Major adverse cardiac event within one year, 10.4%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positivity was 8% overall and 9% at the largest site.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive in one of every seven biopsies.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The two outcome classes are split 55/45.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Days alive and out of hospital at 90 days, range 0 to 90.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Smoking status; current smokers are a minority at 14%.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of prior pregnancies, 0 to 12; values above 8 are rare.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome prevalence is 19% at the academic center and 23% at the community hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Depression remission at 12 weeks, attained by 40% of participants.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pacemaker present; uncommon in this young cohort (0.9%).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Intrathecal chemotherapy given; a rarely used route in adults.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Seizure freedom at 1 year: 58% of children.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "An unusual feature of this registry is that the exposure is rare but the outcome is not (prevalence 27%).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare allele count at the index SNP, coded 0/1/2.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing outcome labels are rare thanks to active follow-up, and none remain in the final file.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Need for mechanical ventilation within 14 days, about one patient in six.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Twelve percent of patients met the endpoint.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Label prevalence is 0.10 after the sites' exports were merged.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The cohort had 412 events in 3,000 participants.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Body temperature in °C at most sites but °F at the US community hospitals.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Hemoglobin comes from point-of-care devices at some sites and central lab analyzers at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Asthma exacerbation within 12 months, 1 in 3 children.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome rate is similar across sites at approximately 20%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Tracheostomy present; uncommon on general wards.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Use of a rarely prescribed anticoagulant (fondaparinux).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Return ED visit within 72 hours; 9% of visits.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The positive class makes up 10% of the training data, and the rest are negatives.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of ICU admissions in the prior year; most patients have zero, a few have one or more.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Tumor size in mm at resection, 2 to 140.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "About 6 in 10 patients had the outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cryptococcal antigen positive; a rare finding seen in under 1% of tests.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "AIDS component of the comorbidity score, 0.4% prevalence.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Obesity (BMI ≥ 30) as the outcome, 36 percent of adults.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome is not rare; 1,800 of 7,500 participants were positive.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patient-reported rare side effect checkbox; optional and left empty by most respondents.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Genetic testing result; only ordered for some patients, so most values are blank.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome rate ranged from 11% to 17% across sites.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Admission to ICU among ED patients with sepsis, about 30%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "In this dataset, cancer recurrence at 5 years is around 25%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Remission at 6 months; 44 of 100 patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Presence of a rare ECG pattern (Brugada type 1); very uncommon.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Atrial fibrillation on admission, 7% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "We oversampled controls, so the positive rate in the shared dataset is 33%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Composite of death or rehospitalization, 1 in 10 at 90 days.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Diabetic foot ulcer healing occurred in 62% by week 20.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Total cholesterol at follow-up (mg/dL); values below 100 are rare.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Occupational exposure to asbestos; uncommon.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare variant burden score, continuous, mostly near zero.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Death rarely occurred before the outcome could be assessed, so competing risks are minor.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive if any complication; 16% overall, 13% at the smallest site.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Overall prevalence of the outcome: 0.11.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cesarean delivery as the outcome, 29% of births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hispanic ethnicity; under-represented at the northern sites (4%).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Women are under-represented in the cardiac surgery cohort at 22%.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Older adults are under-represented, but the outcome itself occurs in 20% of the sample.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Infection within 30 days, eleven percent of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The proportion with the outcome rose from 8% in 2015 to 12% in 2022.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Antibiotic given within 1 hour of triage; this target was rarely missed at the academic site.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Indicator that the prescription was rarely refilled (fewer than 2 refills a year).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Weight change at 12 months in kg; negative values indicate loss.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Glasgow Outcome Scale at 6 months, ordinal 1–5.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The negative class is slightly larger than the positive class (58% vs 42%).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare cell type proportion from flow cytometry; measured on different cytometers at each site.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Count of hypoglycemia alarms from the CGM device; device brand varies by site.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Overall, 9 out of 100 patients had the event.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Graft failure at 10 years, 35%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "About one tenth of procedures had a complication.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "History of a rare autoimmune disease (e.g., dermatomyositis).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Incident hypertension by year 5 in 1,430 of 6,200 adults.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positivity was common at all sites, from 18% to 40%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of rare diagnostic codes per patient; integer.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Discharge to a skilled nursing facility, about 1 in 5 patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The study outcome is frequent enough (17%) that standard training is fine.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Peripheral blasts present, a rare lab finding outside hematology wards.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Blood culture positive for fungi, seen in 0.5% of cultures.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare reason-for-visit codes are grouped into an \"other\" category.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Very few rows were excluded during cleaning, and the outcome is present in 21% of the remainder.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome: emergency department revisit, a common event (one in four).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The event of interest occurs at 8.3% overall.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prolonged mechanical ventilation (>7 days), 15 percent.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rates of the outcome are similar for men (14%) and women (13%).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hemoglobin A1c, rarely above 12% in this population.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Dose of a rarely used chemotherapy agent (mg/m2), zero for most patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Severity score from 0 to 100 used as a continuous regression target.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "45% of patients achieved the primary efficacy endpoint.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare ocular finding (Kayser-Fleischer rings); optional field, often not examined.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sickle cell trait carrier flag, 1.1% of the cohort.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Unusual values in the outcome column were checked; prevalence is 24%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Opioid prescription at discharge, 52% of surgical patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "There are more than 2,000 positives in the 9,000-row file.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive culture for MRSA among nasal swabs; one in ten.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive-to-negative ratio is roughly 1:3.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of rare-disease specialists consulted; usually zero.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior stem cell transplant, uncommon (1.8%).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Preterm birth before 37 weeks, 10.2% of deliveries.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mortality was 14 percent at 90 days.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Glucose in mg/dL at US sites and mmol/L at the Canadian sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Slice thickness differs because sites use different CT scanner vendors.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "HbA1c reduction of at least 1 point; 39% of participants.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome events are plentiful at every site.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Death occurred in 18 of 120 patients (15%).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Intubation within 24 hours, 1 out of 9 ED patients with respiratory failure.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Indicator for a rarely performed procedure (pericardial window).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ventricular assist device present; seen in 0.2% of admissions.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The most common outcome category is \"improved\" (61%), and \"worse\" accounts for 12%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pathologic complete response after neoadjuvant chemotherapy, 22%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The binary outcome is roughly evenly distributed across the five hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare variants were filtered out of the genotype matrix before sharing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "A second blood pressure reading is rarely taken; it is recorded only when the first is high.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare formatting errors in the outcome column were fixed; no outcome values are missing.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of hospital days in the following year, from 0 to 120.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome occurred in 7.5% of participants.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hearing loss at 12 months; 6 in 50 children.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "One in twelve participants experienced the outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gestational diabetes, 9 percent of pregnancies.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Proportion of rare words in the clinical note; a text-derived feature.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Self-reported frequency of exercise: never, rarely, sometimes, often.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Vitamin D level; ordered for under 10% of patients and otherwise missing.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome is frequent in the elderly (35%) and less frequent but still common in younger adults (14%).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive if the patient was readmitted within one year; 4,100 of 10,000.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Positive outcomes outnumber negatives at the oncology site.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Uncommon allergy (latex), present in 1.9%.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pulse oximeter brand differs between sites, which affects SpO2 readings.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Quality-of-life index, continuous 0 to 1.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The event fraction is 0.08.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare pathogen isolated on culture (e.g., Nocardia); binary flag.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome positives represent 13.6% of the cohort.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Antibiotic failure at day 7, observed in 70 of 500 patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior history of anaphylaxis; few patients have it.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Few sites joined in the first year, but the outcome is common (one in three).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare genotype flag; the assay platform differs across the three genomics labs.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Outcomes were rarely misclassified on audit, with 98% agreement.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of seizures in the past month; most patients report none.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "6-minute walk distance at 3 months, in meters.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Balanced dataset: 1,000 cases and 1,000 matched controls.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Moderate or severe pain on day 1, reported by 48% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Congenital anomaly present at birth, 3% of infants.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Neonatal death in a previous pregnancy (maternal history), rare at 1%.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior stroke, rare among the young participants (0.7%).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The label is skewed toward positives, with 80% positive.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hospital mortality among patients with cardiogenic shock, 38%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome occurred in 10% of the 4,500 participants.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Epsilon wave on ECG; not assessed at sites without ECG over-reading, so often missing.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Need for blood transfusion, 1 in 6.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data quality issues were rare, and the event rate is 16%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patient eloped from the ward (count over the stay); a rare event.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}

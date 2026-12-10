@@ -1,0 +1,61 @@
+{
+  "description": {
+    "name": "Adult diffuse glioma WHO grade from preoperative MRI",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "case_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mri_volume",
+        "type": "image",
+        "role": "feature",
+        "description": "Co-registered T1c/T2/FLAIR stack."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "idh_status",
+        "type": "categorical",
+        "role": "feature",
+        "description": "IDH1/2 mutation. Pending or not tested in a subset of cases; left empty there."
+      },
+      {
+        "name": "who_grade",
+        "type": "categorical",
+        "role": "target",
+        "description": "CNS WHO grade 2, 3 or 4."
+      }
+    ],
+    "notes": "Contributing hospitals scanned on whatever they had: 1.5T Siemens Aera, 3T GE Discovery MR750 and 3T Philips Ingenia; sequence parameters (TE/TR, slice thickness) were not harmonised."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

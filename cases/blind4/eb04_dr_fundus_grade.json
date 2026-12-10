@@ -1,0 +1,65 @@
+{
+  "description": {
+    "name": "Diabetic retinopathy severity from fundus photographs",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "eye_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "fundus_photo",
+        "type": "image",
+        "role": "feature",
+        "description": "45-degree macula-centred colour photo."
+      },
+      {
+        "name": "hba1c",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "visual_acuity_logmar",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Best-corrected VA; only recorded when the patient attended the refraction clinic that day, otherwise blank."
+      },
+      {
+        "name": "diabetes_duration_yrs",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "icdr_grade",
+        "type": "categorical",
+        "role": "target",
+        "description": "International Clinical DR scale 0-4."
+      }
+    ],
+    "notes": "Retinal screening programme, 5 hubs. Topcon TRC-NW400 at every hub, same field protocol and graders trained to the same standard."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

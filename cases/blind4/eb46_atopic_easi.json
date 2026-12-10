@@ -1,0 +1,59 @@
+{
+  "description": {
+    "name": "Atopic dermatitis EASI at week 16 on biologic",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "easi_baseline",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "iga_baseline",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "ige",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "easi_wk16",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Assessors trained and certified centrally. No missing assessments."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

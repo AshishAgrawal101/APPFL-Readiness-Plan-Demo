@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Post-bronchodilator FEV1 percent predicted in a COPD cohort",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subject_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "height_cm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pack_years",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "blood_eosinophils",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dlco_pct_pred",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Diffusing capacity. Performed only at visits where the lung function lab had a free slot, so many visits lack it."
+      },
+      {
+        "name": "exacerbations_prior_year",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "fev1_pct_pred",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Equipment varies: Vyaire Vyntus, ndd EasyOne Pro and MGC Ultima spirometers are in use, and percent-predicted values were derived with GLI-2012 equations at some centres but NHANES III at others."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

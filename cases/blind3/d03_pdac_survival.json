@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Overall survival after resection of pancreatic ductal adenocarcinoma",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tumor_size_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "node_positive",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "margin_status",
+        "type": "categorical",
+        "role": "feature",
+        "description": "R0 or R1."
+      },
+      {
+        "name": "ca19_9_preop",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Preoperative CA19-9 (U/mL). Present for about two thirds of the cohort; the remainder had no preoperative draw on file."
+      },
+      {
+        "name": "adjuvant_chemo",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "death",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "months_followup",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Pooled from five hepatobiliary centres; follow-up censored at last clinic contact."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

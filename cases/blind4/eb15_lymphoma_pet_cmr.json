@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Interim PET complete metabolic response in Hodgkin lymphoma",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "baseline_suvmax",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mtv_ml",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "b_symptoms",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "cmr_after_2_cycles",
+        "type": "binary",
+        "role": "target",
+        "description": "Deauville 1-3 at interim PET."
+      }
+    ],
+    "notes": "CMR achieved in about 70%. SUV values come from different PET/CT systems (GE Discovery MI, Siemens Biograph Vision, Philips Vereos) with site-specific reconstructions; no EARL harmonisation applied."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

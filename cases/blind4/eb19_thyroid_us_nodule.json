@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Thyroid nodule malignancy on ultrasound",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "nodule_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "us_frame",
+        "type": "image",
+        "role": "feature",
+        "description": "Transverse B-mode frame."
+      },
+      {
+        "name": "tirads",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "nodule_size_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "malignant",
+        "type": "binary",
+        "role": "target",
+        "description": "Cytology Bethesda VI or surgical histology."
+      }
+    ],
+    "notes": "Cancer found in only ~4% of nodules in this referral population. Scanners are a mix of Philips EPIQ, GE LOGIQ E10 and Samsung RS85 with linear probes 5-18 MHz; presets/gain not standardised between centres."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

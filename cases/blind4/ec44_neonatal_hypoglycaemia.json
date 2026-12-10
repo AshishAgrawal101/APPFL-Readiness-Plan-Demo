@@ -1,0 +1,70 @@
+{
+  "description": {
+    "name": "Neonatal hypoglycaemia in at-risk babies in the first 48 hours",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "baby",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "maternal_diabetes",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "birthweight_centile",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "gest_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "first_feed_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "temperature_admit",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hypo_lt2_6",
+        "type": "binary",
+        "role": "target",
+        "description": "Any glucose < 2.6 mmol/L"
+      }
+    ],
+    "notes": "About one in four at-risk infants. All point-of-care glucose was measured on Nova StatStrip meters at every site."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

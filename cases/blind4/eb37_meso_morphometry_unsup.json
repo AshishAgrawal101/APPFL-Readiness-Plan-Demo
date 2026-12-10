@@ -1,0 +1,51 @@
+{
+  "description": {
+    "name": "Mesothelioma nuclear morphometry clustering",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "tile",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "nuc_area",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "nuc_eccentricity",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "chromatin_texture",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not computed where the tissue was folded or out of focus - those entries are blank."
+      },
+      {
+        "name": "mitoses_per_hpf",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

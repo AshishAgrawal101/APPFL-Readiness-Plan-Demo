@@ -1,0 +1,314 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Early sepsis detection",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "class_imbalance",
+    "class_distribution",
+    "outlier_proportion",
+    "num_classes",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "class_imbalance": 0.26,
+      "class_distribution": {
+        "0": 274,
+        "1": 126
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.87,
+      "class_imbalance": 0.37,
+      "class_distribution": {
+        "0": 191,
+        "1": 59
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.99,
+      "class_imbalance": 0.67,
+      "class_distribution": {
+        "0": 117,
+        "1": 3
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "class_imbalance": 0.31,
+      "class_distribution": {
+        "1": 17,
+        "0": 43
+      },
+      "outlier_proportion": 0.06,
+      "num_classes": 2
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "class_imbalance",
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "class_imbalance": {
+        "imbalance_degree": 0.37
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "heart_rate": 1.0,
+          "temperature": 1.0,
+          "resp_rate": 1.0,
+          "wbc": 1.0,
+          "lactate": 1.0,
+          "sepsis": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.0844,
+        "pair": "resp_rate ~ wbc"
+      },
+      "outliers": {
+        "overall": 0.0033,
+        "by_column": {
+          "heart_rate": 0.0075,
+          "temperature": 0.01,
+          "resp_rate": 0.0,
+          "wbc": 0.0025,
+          "lactate": 0.0,
+          "sepsis": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1283,
+        "most_skewed": "lactate",
+        "by_column": {
+          "heart_rate": -0.0807,
+          "temperature": 0.0737,
+          "resp_rate": 0.1131,
+          "wbc": 0.1063,
+          "lactate": 0.1283
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "class_imbalance": {
+        "imbalance_degree": 0.528
+      },
+      "completeness": {
+        "overall": 0.892,
+        "by_column": {
+          "heart_rate": 0.848,
+          "temperature": 0.884,
+          "resp_rate": 0.868,
+          "wbc": 0.864,
+          "lactate": 0.888,
+          "sepsis": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1822,
+        "pair": "heart_rate ~ temperature"
+      },
+      "outliers": {
+        "overall": 0.0092,
+        "by_column": {
+          "heart_rate": 0.0047,
+          "temperature": 0.009,
+          "resp_rate": 0.0092,
+          "wbc": 0.0324,
+          "lactate": 0.0,
+          "sepsis": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.172,
+        "most_skewed": "resp_rate",
+        "by_column": {
+          "heart_rate": -0.0237,
+          "temperature": 0.1415,
+          "resp_rate": 0.172,
+          "wbc": -0.0415,
+          "lactate": 0.0705
+        }
+      },
+      "flags": [
+        "10.8% of values missing"
+      ]
+    },
+    "hospital_c": {
+      "class_imbalance": {
+        "imbalance_degree": 0.95
+      },
+      "completeness": {
+        "overall": 0.9903,
+        "by_column": {
+          "heart_rate": 1.0,
+          "temperature": 0.9917,
+          "resp_rate": 0.975,
+          "wbc": 0.9917,
+          "lactate": 0.9833,
+          "sepsis": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0417
+      },
+      "duplicity_by_features": {
+        "count": 5,
+        "rate": 0.041666999999999996
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1928,
+        "pair": "wbc ~ lactate"
+      },
+      "outliers": {
+        "overall": 0.0056,
+        "by_column": {
+          "heart_rate": 0.0083,
+          "temperature": 0.0168,
+          "resp_rate": 0.0,
+          "wbc": 0.0,
+          "lactate": 0.0085,
+          "sepsis": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.674,
+        "most_skewed": "temperature",
+        "by_column": {
+          "heart_rate": 0.2498,
+          "temperature": -0.674,
+          "resp_rate": -0.2346,
+          "wbc": 0.0688,
+          "lactate": -0.019
+        }
+      },
+      "flags": [
+        "1.0% of values missing",
+        "4.2% duplicate rows",
+        "5 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "class_imbalance": {
+        "imbalance_degree": 0.4333
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "heart_rate": 1.0,
+          "temperature": 1.0,
+          "resp_rate": 1.0,
+          "wbc": 1.0,
+          "lactate": 1.0,
+          "sepsis": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2001,
+        "pair": "heart_rate ~ sepsis"
+      },
+      "outliers": {
+        "overall": 0.05,
+        "by_column": {
+          "heart_rate": 0.05,
+          "temperature": 0.05,
+          "resp_rate": 0.0667,
+          "wbc": 0.0833,
+          "lactate": 0.05,
+          "sepsis": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.8373,
+        "most_skewed": "resp_rate",
+        "by_column": {
+          "heart_rate": 4.2692,
+          "temperature": 4.3631,
+          "resp_rate": 4.8373,
+          "wbc": 4.3732,
+          "lactate": 4.3369
+        }
+      },
+      "flags": [
+        "5.0% outlying values",
+        "resp_rate has skewness 4.8"
+      ]
+    }
+  },
+  "client_failures": {}
+}

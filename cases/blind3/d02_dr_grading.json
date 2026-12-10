@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Diabetic retinopathy severity grading from colour fundus photographs",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "image_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "fundus_image",
+        "type": "image",
+        "role": "feature",
+        "description": "45-degree macula-centred colour fundus photograph."
+      },
+      {
+        "name": "eye",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Left or right."
+      },
+      {
+        "name": "dr_grade",
+        "type": "categorical",
+        "role": "target",
+        "description": "International Clinical DR scale, 0 (none) to 4 (proliferative)."
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Screening programme across three regions. The northern clinics photograph with Topcon TRC-NW400 non-mydriatic units while the coastal network uses Zeiss Clarus widefield cameras that are cropped to 45 degrees afterwards; colour balance and resolution therefore differ by region."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

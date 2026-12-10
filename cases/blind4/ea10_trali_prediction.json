@@ -1,0 +1,71 @@
+{
+  "description": {
+    "name": "TRALI after plasma or platelet transfusion",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "transfusion_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "product",
+        "type": "categorical",
+        "role": "feature",
+        "description": "FFP, platelets, cryo"
+      },
+      {
+        "name": "donor_sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "donor_hla_ab",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "recipient_icu",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "units",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "trali",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Haemovigilance-confirmed TRALI: about 1 case per 5,000 components issued. Donor antibody screening done centrally by the blood service."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

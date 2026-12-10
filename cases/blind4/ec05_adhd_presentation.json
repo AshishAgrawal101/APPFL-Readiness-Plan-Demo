@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "ADHD presentation subtype from parent and teacher rating scales",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "child_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_years",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "parent_inattention",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Conners-3 parent inattention T-score"
+      },
+      {
+        "name": "parent_hyperactivity",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "teacher_inattention",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Teacher form T-score; schools returned roughly six in ten forms"
+      },
+      {
+        "name": "teacher_hyperactivity",
+        "type": "numeric",
+        "role": "feature",
+        "description": "As above, absent where the school did not respond"
+      },
+      {
+        "name": "iq_estimate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "presentation",
+        "type": "categorical",
+        "role": "target",
+        "description": "Predominantly inattentive / hyperactive-impulsive / combined"
+      }
+    ],
+    "notes": "CAMHS neurodevelopmental pathway, three NHS trusts."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

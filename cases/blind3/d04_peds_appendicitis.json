@@ -1,0 +1,84 @@
+{
+  "description": {
+    "name": "Paediatric abdominal pain: appendicitis prediction",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "visit_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_years",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pain_migration",
+        "type": "binary",
+        "role": "feature",
+        "description": "Pain migrated to right lower quadrant."
+      },
+      {
+        "name": "rebound",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "bowel_sounds",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Normal, hyperactive, or absent on auscultation."
+      },
+      {
+        "name": "anc",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Absolute neutrophil count."
+      },
+      {
+        "name": "crp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "us_appendix_visualized",
+        "type": "binary",
+        "role": "feature",
+        "description": "Whether the appendix was seen on ultrasound; a non-visualized appendix is a recorded finding, not a blank."
+      },
+      {
+        "name": "appendicitis",
+        "type": "binary",
+        "role": "target",
+        "description": "Histologically confirmed appendicitis."
+      }
+    ],
+    "notes": "Prospective registry; every child had the full panel drawn per protocol and the case report form was locked only after all fields were complete. About 38 percent of children had confirmed appendicitis."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Identifying MODY among young-onset diabetes",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_dx",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "parent_diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "c_peptide",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Urinary C-peptide creatinine ratio; only sent when the clinician suspected monogenic diabetes"
+      },
+      {
+        "name": "gad_antibody",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hba1c",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mody_genetic",
+        "type": "binary",
+        "role": "target",
+        "description": "Pathogenic variant in HNF1A/HNF4A/GCK"
+      }
+    ],
+    "notes": "MODY accounts for roughly 1-2 percent of the clinic population."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

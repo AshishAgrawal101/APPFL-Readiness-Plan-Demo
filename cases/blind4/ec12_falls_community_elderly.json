@@ -1,0 +1,77 @@
+{
+  "description": {
+    "name": "Time to first fall in community-dwelling adults aged 75+",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "participant",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tug_seconds",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Timed Up and Go"
+      },
+      {
+        "name": "num_medications",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "orthostatic_drop",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "fear_of_falling",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Short FES-I"
+      },
+      {
+        "name": "prior_fall_12m",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "days_to_fall",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "fell",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Roughly 30% fall in the first year, which is typical. Analysis file is restricted to participants with complete baseline assessments."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

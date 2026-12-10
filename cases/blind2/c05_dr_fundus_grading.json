@@ -1,0 +1,59 @@
+{
+  "description": {
+    "name": "Diabetic retinopathy severity grading from colour fundus photographs",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "fundus_photo",
+        "type": "image",
+        "role": "feature",
+        "description": "Macula-centred colour fundus photograph."
+      },
+      {
+        "name": "eye",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Left or right."
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "icdr_grade",
+        "type": "categorical",
+        "role": "target",
+        "description": "International Clinical DR scale, 0 (none) to 4 (proliferative), adjudicated by two graders."
+      }
+    ],
+    "notes": "Images were taken with whatever non-mydriatic camera each clinic owned: Topcon NW400 at three clinics, Canon CR-2 at two, and an Optos ultra-widefield system at the referral centre, so field of view, resolution and colour balance vary by site."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

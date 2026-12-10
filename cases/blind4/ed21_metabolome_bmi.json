@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Serum metabolome and BMI",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "sid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "leucine",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "glycine",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "urate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lysophosphatidylcholine",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hydroxybutyrate",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Below limit of detection in many fasting samples; those are left empty, not imputed"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "All samples shipped to Metabolon for one untargeted LC-MS run."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

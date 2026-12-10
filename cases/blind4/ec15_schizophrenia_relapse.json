@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Time to relapse after first-episode psychosis",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_onset",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dup_weeks",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Duration of untreated psychosis"
+      },
+      {
+        "name": "panss_positive_bl",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cannabis_use",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "lai_antipsychotic",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "plasma_level",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Antipsychotic plasma level; only checked when adherence was questioned, so it is not available for most patients"
+      },
+      {
+        "name": "weeks_to_relapse",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "relapse",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Early-intervention services, 2015-2021."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

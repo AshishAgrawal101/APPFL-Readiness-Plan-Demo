@@ -1,0 +1,4209 @@
+{
+  "summary": {
+    "cases": 200,
+    "all_three_right": {
+      "text_only": 165,
+      "two_round": 179
+    },
+    "wrong_by_fact": {
+      "missing_values": {
+        "text_only": 19,
+        "two_round": 5
+      },
+      "rare_outcome": {
+        "text_only": 5,
+        "two_round": 6
+      },
+      "site_measurement_diff": {
+        "text_only": 11,
+        "two_round": 10
+      }
+    },
+    "cases_with_questions": {
+      "text_only": 28,
+      "two_round": 4
+    },
+    "site_diff_seen_in_profiles_by_kind": {
+      "unit": "18/18",
+      "offset (large)": "2/3",
+      "offset (small)": "3/14",
+      "scale (small)": "5/10",
+      "not measurable": 7
+    },
+    "site_diff_false_alarms_from_profiles": "1/111"
+  },
+  "cases": {
+    "ea01_aki_rrt_cardsurg": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 27.3% of cpb_minutes missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "rrt_7d=1 is 3.2% of 2407 records (77)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.035
+      }
+    },
+    "ea02_echo_lv_thrombus": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "lv_thrombus=1 is 1.4% of 1917 records (27)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0175
+      }
+    },
+    "ea03_hd_survival": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 9.6% of 1554 records (149)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1152
+      }
+    },
+    "ea04_egfr_slope": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0649,
+        "site_diff": {
+          "kind": "offset",
+          "column": "age",
+          "size": 0.35
+        }
+      }
+    },
+    "ea05_ward_ihca": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "arrest_24h=1 is 2.0% of 2162 records (44)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0231
+      }
+    },
+    "ea06_ed_triage_esi": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "esi_level=0 is 9.6% of 1308 records (125)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0846
+      }
+    },
+    "ea07_cta_aaa_rupture": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": true,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "rupture=1 is 3.0% of 1951 records (59)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0258,
+        "site_diff": {
+          "kind": "unit",
+          "column": "max_diameter_mm",
+          "size": 88.4
+        }
+      }
+    },
+    "ea08_evar_reintervention": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 27.9% of type2_endoleak_30d missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "events are 1.0% of 1550 records (16)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0123
+      }
+    },
+    "ea09_sepsis_phenotypes": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 29.2% of age missing (and 4 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0979
+      }
+    },
+    "ea10_trali_prediction": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "trali=1 is 0.2% of 1204 records (3)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0062
+      }
+    },
+    "ea11_intraop_blood_loss": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 28.0% of antiplatelet missing (and 4 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1423
+      }
+    },
+    "ea12_ecg_rhythm_images": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "rhythm=0 is 13.2% of 2097 records (276)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.1489
+      }
+    },
+    "ea13_ponv_prediction": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "ponv_24h=1 is 16.8% of 2376 records (399)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1586
+      }
+    },
+    "ea14_hf_readmission": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 25.8% of age missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "events are 9.7% of 1129 records (110)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0767
+      }
+    },
+    "ea15_cin_after_pci": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 13.3% of baseline_scr missing (and 1 more column/hospital pairs)",
+        "rare_outcome": "ca_aki=1 is 0.9% of 1443 records (13)",
+        "site_measurement_diff": "baseline_scr: middle half 1.19e+05-1.56e+05 at hospital_b does not overlap 93-135 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0113,
+        "site_diff": {
+          "kind": "unit",
+          "column": "baseline_scr",
+          "size": 1000.0
+        }
+      }
+    },
+    "ea16_cxr_line_position": {
+      "wrong_text_only": [
+        "rare_outcome"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "tip_position=0 is 7.7% of 2044 records (157)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0732
+      }
+    },
+    "ea17_peak_troponin": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1459,
+        "site_diff": {
+          "kind": "offset",
+          "column": "grace",
+          "size": 1.201
+        }
+      }
+    },
+    "ea18_mtp_activation": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "mtp=1 is 4.1% of 1251 records (51)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0387
+      }
+    },
+    "ea19_ktx_graft_loss": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 39.0% of 1598 records (623)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3815
+      }
+    },
+    "ea20_pad_amputation": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "amputation_1y=1 is 8.2% of 1760 records (144)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0642
+      }
+    },
+    "ea21_ed_frequent_attenders": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4281
+      }
+    },
+    "ea22_lus_blines": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [
+        "missing_values"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "b_pattern=1 is 16.4% of 1582 records (260)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.1689
+      }
+    },
+    "ea23_ckd_stage_kdigo": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 27.4% of sex missing (and 7 more column/hospital pairs)",
+        "rare_outcome": "g_stage=0 is 10.4% of 2160 records (225)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0926
+      }
+    },
+    "ea24_icu_delirium_onset": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 27.2% of age missing (and 4 more column/hospital pairs)",
+        "rare_outcome": "events are 15.4% of 2042 records (314)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1354
+      }
+    },
+    "ea25_periop_anaphylaxis": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "anaphylaxis=1 is 1.7% of 1715 records (29)",
+        "site_measurement_diff": "baseline_tryptase: middle half 15.6-20.5 at hospital_a does not overlap 0.168-0.224 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0126,
+        "site_diff": {
+          "kind": "unit",
+          "column": "baseline_tryptase",
+          "size": 0.011
+        }
+      }
+    },
+    "ea26_post_transfusion_hb": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.36
+      }
+    },
+    "ea27_ctpa_pe": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "pe=1 is 12.6% of 1313 records (165)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.1087
+      }
+    },
+    "ea28_sepsis_28d_mortality": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 30.0% of lactate missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "death_28d=1 is 9.0% of 1556 records (140)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0921
+      }
+    },
+    "ea29_aaa_growth_threshold": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 8.1% of 2566 records (207)",
+        "site_measurement_diff": "baseline_diam: middle half 361-443 at hospital_a does not overlap 140-174 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0726,
+        "site_diff": {
+          "kind": "unit",
+          "column": "baseline_diam",
+          "size": 2.205
+        }
+      }
+    },
+    "ea30_shock_type": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 18.2% of lactate missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "shock_class=2 is 28.7% of 2056 records (590)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3941
+      }
+    },
+    "ea31_neuraxial_haematoma": {
+      "wrong_text_only": [
+        "rare_outcome"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "haematoma=1 is 2.9% of 1969 records (58)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0395
+      }
+    },
+    "ea32_echo_view_class": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "view=0 is 9.8% of 1935 records (190)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0881
+      }
+    },
+    "ea33_stent_thrombosis": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 32.6% of stent_length missing",
+        "rare_outcome": "events are 1.3% of 2073 records (27)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0157
+      }
+    },
+    "ea34_hd_ktv": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "qb: middle half 145-181 at hospital_b does not overlap 82.3-106 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.065,
+        "site_diff": {
+          "kind": "scale",
+          "column": "qb",
+          "size": 1.508
+        }
+      }
+    },
+    "ea35_intradialytic_hypotension": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "idh=1 is 10.5% of 2024 records (212)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0948
+      }
+    },
+    "ea36_holter_beat_clusters": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "rmssd: middle half 1.52e+03-2.08e+03 at hospital_b does not overlap 110-183 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.3568,
+        "site_diff": {
+          "kind": "unit",
+          "column": "rmssd",
+          "size": 10.0
+        }
+      }
+    },
+    "ea37_cea_stroke_30d": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 21.4% of anaesthesia missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "stroke_30d=1 is 2.3% of 1159 records (27)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0265
+      }
+    },
+    "ea38_carotid_plaque_us": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "symptomatic=1 is 5.9% of 1344 records (79)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0591
+      }
+    },
+    "ea39_ckd_to_eskd": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 30.9% of uacr missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "events are 1.8% of 1877 records (33)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.014,
+        "site_diff": {
+          "kind": "offset",
+          "column": "phosphate",
+          "size": 0.716
+        }
+      }
+    },
+    "ea40_ed_disposition": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "disposition=0 is 8.6% of 2279 records (197)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0789
+      }
+    },
+    "ea41_icu_los": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 18.9% of lactate missing",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3068
+      }
+    },
+    "ea42_cardiac_postop_delirium": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "delirium=1 is 7.4% of 1467 records (109)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0776
+      }
+    },
+    "ea43_hd_catheter_crbsi": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 2.1% of 1529 records (32)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0285
+      }
+    },
+    "ea44_cxr_pulm_oedema": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "oedema=1 is 6.9% of 985 records (68)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0724
+      }
+    },
+    "ea45_vte_after_vascular": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "vte_90d=1 is 2.3% of 2168 records (50)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.019
+      }
+    },
+    "ea46_ecg_rhythm_tabular": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "rhythm=0 is 20.4% of 2370 records (484)",
+        "site_measurement_diff": "rr_var: middle half 18.6-22.2 at hospital_b does not overlap 0.205-0.239 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.2495,
+        "site_diff": {
+          "kind": "unit",
+          "column": "rr_var",
+          "size": 0.011
+        }
+      }
+    },
+    "ea47_angio_stenosis_grade": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [
+        "missing_values"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "grade=0 is 15.2% of 2514 records (382)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.12
+      }
+    },
+    "ea48_crrt_phenotypes": {
+      "wrong_text_only": [
+        "rare_outcome"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 28.8% of dose_ml_kg_h missing (and 8 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4593
+      }
+    },
+    "ea49_aki_renal_recovery": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 17.3% of 2352 records (408)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1603
+      }
+    },
+    "ea50_chest_drain_output": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 24.9% of cpb_min missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "preop_plt: middle half 5.96-7.04 at hospital_c does not overlap 4.24-4.96 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.1813,
+        "site_diff": {
+          "kind": "scale",
+          "column": "preop_plt",
+          "size": 1.367
+        }
+      }
+    },
+    "eb01_mammo_density": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [
+        "missing_values"
+      ],
+      "asked_text_only": true,
+      "asked_two_round": true,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "density_class=0 is 9.8% of 1964 records (192)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.1107
+      }
+    },
+    "eb02_lung_nodule_ct": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "malignant=1 is 10.8% of 1420 records (154)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0943
+      }
+    },
+    "eb03_melanoma_dermoscopy": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "is_melanoma=1 is 4.4% of 1944 records (85)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0402,
+        "site_diff": {
+          "kind": "scale",
+          "column": "patient_age",
+          "size": 1.456
+        }
+      }
+    },
+    "eb04_dr_fundus_grade": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "icdr_grade=0 is 7.8% of 1507 records (117)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0825
+      }
+    },
+    "eb05_aml_os": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 20.3% of wbc_at_dx missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "events are 22.7% of 771 records (175)",
+        "site_measurement_diff": "wbc_at_dx: middle half 272-352 at hospital_a does not overlap 151-206 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.222,
+        "site_diff": {
+          "kind": "offset",
+          "column": "wbc_at_dx",
+          "size": 2.077
+        }
+      }
+    },
+    "eb06_cll_pfs": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 20.4% of 1912 records (391)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2008
+      }
+    },
+    "eb07_glioma_mri_grade": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "who_grade=0 is 12.7% of 2208 records (281)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.1602,
+        "site_diff": {
+          "kind": "scale",
+          "column": "age",
+          "size": 1.338
+        }
+      }
+    },
+    "eb08_prostate_rt_rectal_tox": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "g3_rectal_tox=1 is 3.1% of 2229 records (68)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0305
+      }
+    },
+    "eb09_hn_saliva_flow": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 10.8% of parotid_mean_dose missing (and 1 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0678
+      }
+    },
+    "eb10_dermoscopy_embed_clusters": {
+      "wrong_text_only": [
+        "rare_outcome"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0746
+      }
+    },
+    "eb11_ln_metastasis_wsi": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "tumour_present=1 is 1.3% of 1709 records (22)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0198
+      }
+    },
+    "eb12_cervical_cytology": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "bethesda=0 is 14.3% of 1115 records (159)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.1404
+      }
+    },
+    "eb13_glaucoma_vf_md": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 28.6% of age missing (and 4 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2138
+      }
+    },
+    "eb14_amd_nv_conversion": {
+      "wrong_text_only": [
+        "rare_outcome"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 2.5% of 1212 records (30)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0212
+      }
+    },
+    "eb15_lymphoma_pet_cmr": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "cmr_after_2_cycles=1 is 17.7% of 1300 records (230)",
+        "site_measurement_diff": "mtv_ml: middle half 4.58e+04-6.75e+04 at hospital_b does not overlap 43.5-71.6 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.149,
+        "site_diff": {
+          "kind": "unit",
+          "column": "mtv_ml",
+          "size": 1000.0
+        }
+      }
+    },
+    "eb16_mds_hb_response": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 26.7% of ferritin missing (and 7 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1129
+      }
+    },
+    "eb17_crc_msi": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "msi_high=1 is 49.7% of 2077 records (1033)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4737
+      }
+    },
+    "eb18_breast_pcr": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 23.4% of t_stage missing (and 7 more column/hospital pairs)",
+        "rare_outcome": "pcr=1 is 6.9% of 1618 records (111)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0659
+      }
+    },
+    "eb19_thyroid_us_nodule": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [
+        "missing_values"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "malignant=1 is 4.2% of 1852 records (77)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0347,
+        "site_diff": {
+          "kind": "offset",
+          "column": "nodule_size_mm",
+          "size": 1.687
+        }
+      }
+    },
+    "eb20_cxr_pneumothorax_post_biopsy": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "drain_required=1 is 3.9% of 1823 records (72)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0472
+      }
+    },
+    "eb21_bm_cell_morphology": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "cell_class=2 is 24.3% of 1939 records (472)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.4552
+      }
+    },
+    "eb22_rt_dvh_clusters": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3465
+      }
+    },
+    "eb23_cscc_recurrence": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 22.4% of perineural_invasion missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "events are 2.4% of 1361 records (32)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0242
+      }
+    },
+    "eb24_uveal_melanoma_mets": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 6.1% of 1710 records (104)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0833,
+        "site_diff": {
+          "kind": "offset",
+          "column": "largest_basal_diameter",
+          "size": 1.014
+        }
+      }
+    },
+    "eb25_cancer_vte": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 17.1% of tumour_type missing (and 2 more column/hospital pairs)",
+        "rare_outcome": "vte_6m=1 is 2.2% of 1042 records (23)",
+        "site_measurement_diff": "bmi: middle half 139-219 at hospital_c does not overlap 55.9-128 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0214,
+        "site_diff": {
+          "kind": "offset",
+          "column": "d_dimer",
+          "size": 0.467
+        }
+      }
+    },
+    "eb26_itp_platelet_wk4": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1147
+      }
+    },
+    "eb27_dlbcl_os": {
+      "wrong_text_only": [],
+      "wrong_two_round": [
+        "rare_outcome"
+      ],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 4.3% of 1720 records (74)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0617
+      }
+    },
+    "eb28_oct_macula_unsup": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0619
+      }
+    },
+    "eb29_rad_pneumonitis": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 28.9% of immunotherapy missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "rp_g2plus=1 is 11.3% of 1869 records (212)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1125
+      }
+    },
+    "eb30_psoriasis_pasi_photo": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0888
+      }
+    },
+    "eb31_cataract_locs": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "locs_nuclear=0 is 20.9% of 2278 records (476)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.2295
+      }
+    },
+    "eb32_renal_mass_subtype": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "subtype=0 is 21.2% of 1757 records (373)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.2689
+      }
+    },
+    "eb33_febrile_neutropenia": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 12.1% of regimen missing",
+        "rare_outcome": "fn_cycle1=1 is 1.6% of 2136 records (34)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0172
+      }
+    },
+    "eb34_hodgkin_cardiac_late": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 2.9% of 2319 records (68)",
+        "site_measurement_diff": "baseline_lvef: middle half 2.92e+03-4.06e+03 at hospital_a does not overlap 32.2-45.1 at hospital_c (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0353,
+        "site_diff": {
+          "kind": "unit",
+          "column": "baseline_lvef",
+          "size": 88.4
+        }
+      }
+    },
+    "eb35_rop_treatment": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "type1_rop=1 is 1.4% of 1907 records (27)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0153
+      }
+    },
+    "eb36_myeloma_mrd": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "mrd_neg=1 is 26.5% of 1553 records (411)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.2505
+      }
+    },
+    "eb37_meso_morphometry_unsup": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 28.6% of nuc_eccentricity missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2403
+      }
+    },
+    "eb38_paed_all_relapse": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 44.5% of 2263 records (1008)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4547
+      }
+    },
+    "eb39_bcc_histo_subtype": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "subtype=0 is 30.3% of 1738 records (527)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.2691
+      }
+    },
+    "eb40_rt_setup_error": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4231,
+        "site_diff": {
+          "kind": "offset",
+          "column": "rectal_diameter_mm",
+          "size": 0.74
+        }
+      }
+    },
+    "eb41_ici_hepatitis": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 23.1% of regimen missing (and 4 more column/hospital pairs)",
+        "rare_outcome": "irae_hep_g34=1 is 4.6% of 1302 records (60)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0491
+      }
+    },
+    "eb42_keratoconus_topo": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "keratoconus=1 is 5.7% of 1466 records (84)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0662
+      }
+    },
+    "eb43_hpv_opscc_os": {
+      "wrong_text_only": [],
+      "wrong_two_round": [
+        "rare_outcome"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 25.1% of p16 missing (and 2 more column/hospital pairs)",
+        "rare_outcome": "events are 5.2% of 2043 records (106)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.048
+      }
+    },
+    "eb44_srs_brain_mets_lf": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 2.7% of 1654 records (44)",
+        "site_measurement_diff": "d98_gy: middle half 9.54e+03-1.42e+04 at hospital_d does not overlap 89.1-147 at hospital_c (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0253,
+        "site_diff": {
+          "kind": "unit",
+          "column": "d98_gy",
+          "size": 88.4
+        }
+      }
+    },
+    "eb45_anaemia_type": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 28.7% of b12 missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "anaemia_class=2 is 26.9% of 1496 records (402)",
+        "site_measurement_diff": "b12: middle half 8.47e+04-1.37e+05 at hospital_c does not overlap 71.8-128 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.4256,
+        "site_diff": {
+          "kind": "unit",
+          "column": "b12",
+          "size": 1000.0
+        }
+      }
+    },
+    "eb46_atopic_easi": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3799
+      }
+    },
+    "eb47_her2_ihc_score": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "her2_score=1 is 28.8% of 1337 records (385)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.3765
+      }
+    },
+    "eb48_aml_flow_clusters": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 17.5% of cd13 missing (and 1 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1424,
+        "site_diff": {
+          "kind": "offset",
+          "column": "cd13",
+          "size": 1.318
+        }
+      }
+    },
+    "eb49_melanoma_slnb": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "slnb_positive=0 is 39.5% of 1380 records (545)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4658
+      }
+    },
+    "eb50_pv_thrombosis": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 17.8% of prior_thrombosis missing",
+        "rare_outcome": "events are 4.5% of 2243 records (102)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0485,
+        "site_diff": {
+          "kind": "scale",
+          "column": "jak2_vaf",
+          "size": 1.383
+        }
+      }
+    },
+    "ec01_neonatal_eos": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 20.7% of maternal_gbs missing (and 2 more column/hospital pairs)",
+        "rare_outcome": "culture_pos_eos=1 is 3.1% of 1072 records (33)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.046
+      }
+    },
+    "ec02_early_preeclampsia_ttd": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 4.0% of 1341 records (54)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.05,
+        "site_diff": {
+          "kind": "offset",
+          "column": "dbp",
+          "size": 0.687
+        }
+      }
+    },
+    "ec03_bronchiolitis_los": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1386
+      }
+    },
+    "ec04_neonatal_mri_hie_grade": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": true,
+      "asked_two_round": true,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "injury_pattern=0 is 28.3% of 1498 records (424)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.2929
+      }
+    },
+    "ec05_adhd_presentation": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 29.5% of teacher_inattention missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "presentation=0 is 6.7% of 2159 records (144)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0667
+      }
+    },
+    "ec06_mci_to_dementia": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 6.3% of moca_baseline missing",
+        "rare_outcome": "events are 16.6% of 2222 records (368)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1484
+      }
+    },
+    "ec07_stroke_rehab_fim_gain": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 28.7% of age missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.122
+      }
+    },
+    "ec08_sudi_risk": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "sudi_by_12m=1 is 2.3% of 2340 records (53)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0224
+      }
+    },
+    "ec09_eeg_seizure_type": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "seizure_type=0 is 5.6% of 2407 records (134)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0691
+      }
+    },
+    "ec10_pph_prediction": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "pph_1000=1 is 8.1% of 2080 records (168)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0726
+      }
+    },
+    "ec11_depression_symptom_clusters": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 28.5% of age missing (and 9 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0725
+      }
+    },
+    "ec12_falls_community_elderly": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 5.8% of 1344 records (78)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0763
+      }
+    },
+    "ec13_neonatal_bilirubin": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1611,
+        "site_diff": {
+          "kind": "offset",
+          "column": "age_hours",
+          "size": 0.655
+        }
+      }
+    },
+    "ec14_cp_gmfcs": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "gmfcs_level_2y=2 is 27.4% of 2045 records (560)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4836
+      }
+    },
+    "ec15_schizophrenia_relapse": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 14.8% of age_onset missing (and 2 more column/hospital pairs)",
+        "rare_outcome": "events are 8.5% of 1080 records (92)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0813
+      }
+    },
+    "ec16_rop_treatment_fundus": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "treatment_warranted=1 is 3.2% of 1411 records (45)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0328,
+        "site_diff": {
+          "kind": "unit",
+          "column": "pma_weeks",
+          "size": 10.0
+        }
+      }
+    },
+    "ec17_autism_toddler_screen": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 30.4% of age_months missing",
+        "rare_outcome": "asd_dx_by_4y=1 is 3.5% of 1793 records (62)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.031
+      }
+    },
+    "ec18_parkinson_updrs_change": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 28.0% of disease_duration_y missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4704,
+        "site_diff": {
+          "kind": "scale",
+          "column": "disease_duration_y",
+          "size": 1.185
+        }
+      }
+    },
+    "ec19_gdm_prediction": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "gdm=1 is 9.8% of 1982 records (195)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0913
+      }
+    },
+    "ec20_suicide_attempt_post_discharge": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 6.6% of los_days missing (and 2 more column/hospital pairs)",
+        "rare_outcome": "events are 4.5% of 1146 records (51)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0396
+      }
+    },
+    "ec21_paeds_cxr_pneumonia": {
+      "wrong_text_only": [],
+      "wrong_two_round": [
+        "rare_outcome"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "label=0 is 4.6% of 1848 records (85)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0555
+      }
+    },
+    "ec22_postop_delirium_older": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 19.7% of asa_grade missing (and 2 more column/hospital pairs)",
+        "rare_outcome": "delirium_any=1 is 19.2% of 1544 records (296)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1727
+      }
+    },
+    "ec23_frailty_phenotypes": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.396
+      }
+    },
+    "ec24_vlbw_mortality": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 3.4% of 1245 records (42)",
+        "site_measurement_diff": "lactate_first: middle half 26.5-43.8 at hospital_d does not overlap 15-25.4 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0266,
+        "site_diff": {
+          "kind": "scale",
+          "column": "lactate_first",
+          "size": 1.475
+        }
+      }
+    },
+    "ec25_kawasaki_aneurysm": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "caa_6wk=1 is 3.0% of 1969 records (59)",
+        "site_measurement_diff": "sodium: middle half 532-694 at hospital_d does not overlap 46.3-60.1 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0263,
+        "site_diff": {
+          "kind": "unit",
+          "column": "sodium",
+          "size": 10.0
+        }
+      }
+    },
+    "ec26_migraine_days": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 22.7% of preventive_class missing (and 2 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4871
+      }
+    },
+    "ec27_ct_head_elderly_falls": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "ich=1 is 3.2% of 2363 records (75)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0349
+      }
+    },
+    "ec28_bipolar_episode": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "episode_polarity=0 is 9.7% of 2416 records (235)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1048
+      }
+    },
+    "ec29_epilepsy_surgery_outcome": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 6.6% of 1963 records (129)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0681
+      }
+    },
+    "ec30_preterm_birth_cervix": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 28.1% of cone_biopsy missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "sptb_lt34=1 is 3.5% of 2153 records (75)",
+        "site_measurement_diff": "cervical_length_mm: middle half 201-276 at hospital_b does not overlap 91.3-172 at hospital_c (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0456,
+        "site_diff": {
+          "kind": "offset",
+          "column": "cervical_length_mm",
+          "size": 1.723
+        }
+      }
+    },
+    "ec31_child_bmi_z": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0665
+      }
+    },
+    "ec32_ivh_cranial_us": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "ivh_grade=2 is 28.6% of 1330 records (381)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.4498
+      }
+    },
+    "ec33_als_survival": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 24.2% of alsfrs_r missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "events are 40.5% of 2131 records (864)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3288
+      }
+    },
+    "ec34_anorexia_readmission": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "readmit_12m=1 is 29.7% of 2099 records (624)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3222
+      }
+    },
+    "ec35_stillbirth_risk": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 26.1% of efw_centile_28w missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "stillbirth=1 is 3.2% of 2204 records (71)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0353
+      }
+    },
+    "ec36_older_adult_ade": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "serious_ade=1 is 1.9% of 1399 records (26)",
+        "site_measurement_diff": "egfr: middle half 7.61-10.2 at hospital_c does not overlap 0.0938-0.132 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0256,
+        "site_diff": {
+          "kind": "unit",
+          "column": "egfr",
+          "size": 0.011
+        }
+      }
+    },
+    "ec37_tbi_gose": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 26.1% of hb missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "gose_cat=0 is 22.7% of 1653 records (375)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2166
+      }
+    },
+    "ec38_nec_preterm": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 3.5% of 1330 records (47)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0433,
+        "site_diff": {
+          "kind": "offset",
+          "column": "bw_g",
+          "size": 0.917
+        }
+      }
+    },
+    "ec39_dementia_mri_stage": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "dx=0 is 6.3% of 2292 records (145)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0626
+      }
+    },
+    "ec40_hip_fracture_walking": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.208
+      }
+    },
+    "ec41_asthma_exacerbation_child": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 1.5% of prior_admissions missing",
+        "rare_outcome": "events are 7.0% of 2461 records (173)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0788,
+        "site_diff": {
+          "kind": "scale",
+          "column": "fev1_pct_pred",
+          "size": 1.131
+        }
+      }
+    },
+    "ec42_perinatal_epds": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0763
+      }
+    },
+    "ec43_infant_sleep_actigraphy": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.067,
+        "site_diff": {
+          "kind": "scale",
+          "column": "night_sleep_min",
+          "size": 1.153
+        }
+      }
+    },
+    "ec44_neonatal_hypoglycaemia": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "hypo_lt2_6=1 is 6.3% of 1744 records (110)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0706
+      }
+    },
+    "ec45_gbs_mortality": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 11.4% of ncs_subtype missing",
+        "rare_outcome": "death_6m=1 is 4.3% of 2638 records (113)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0402
+      }
+    },
+    "ec46_inpatient_psych_profiles": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2696
+      }
+    },
+    "ec47_febrile_infant_sbi": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 27.8% of anc missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "sbi_type=0 is 4.1% of 1607 records (66)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0482
+      }
+    },
+    "ec48_ms_disability_progression": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 18.9% of 2078 records (393)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1931
+      }
+    },
+    "ec49_placenta_chorio_wsi": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "acute_chorio=1 is 40.7% of 2976 records (1210)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.429
+      }
+    },
+    "ec50_cognitive_trajectories_older": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 28.9% of age missing (and 4 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "age: middle half 55.3-85.9 at hospital_a does not overlap 2.96-4.5 at hospital_b (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0736,
+        "site_diff": {
+          "kind": "unit",
+          "column": "age",
+          "size": 0.056
+        }
+      }
+    },
+    "ed01_ili_flu_pcr": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "flu_pos=1 is 24.0% of 1800 records (432)",
+        "site_measurement_diff": "age_years: middle half 208-283 at hospital_a does not overlap 87-158 at hospital_c (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.2292,
+        "site_diff": {
+          "kind": "offset",
+          "column": "age_years",
+          "size": 1.386
+        }
+      }
+    },
+    "ed02_tb_outcome_who": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 30.4% of weight_kg missing (and 9 more column/hospital pairs)",
+        "rare_outcome": "outcome=1 is 29.7% of 2256 records (669)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3586
+      }
+    },
+    "ed03_hiv_vl_failure": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "vl_failure=1 is 0.8% of 2022 records (17)",
+        "site_measurement_diff": "cd4_baseline: middle half 101-122 at hospital_c does not overlap 38.9-45.1 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0081,
+        "site_diff": {
+          "kind": "unit",
+          "column": "cd4_baseline",
+          "size": 2.54
+        }
+      }
+    },
+    "ed04_gp_admission_7d": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "admitted_7d=0 is 47.6% of 1396 records (664)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.4291
+      }
+    },
+    "ed05_hba1c_12m": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 32.6% of egfr missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2978
+      }
+    },
+    "ed06_t1d_dka_time": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [
+        "rare_outcome"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 6.0% of 1601 records (96)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0495
+      }
+    },
+    "ed07_cgm_profiles": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 32.3% of nocturnal_mean missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2741,
+        "site_diff": {
+          "kind": "offset",
+          "column": "nocturnal_mean",
+          "size": 1.241
+        }
+      }
+    },
+    "ed08_thyroid_us_tirads": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "tirads=0 is 10.0% of 1997 records (200)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.073,
+        "site_diff": {
+          "kind": "unit",
+          "column": "nodule_size_mm",
+          "size": 0.1
+        }
+      }
+    },
+    "ed09_dr_fundus_referable": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": true,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "referable_dr=1 is 19.4% of 2037 records (396)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.2035
+      }
+    },
+    "ed10_caries_bitewing": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [
+        "missing_values"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "caries_present=1 is 26.0% of 1751 records (456)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.3363
+      }
+    },
+    "ed11_perio_tooth_loss": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 22.6% of bone_loss_pct missing (and 9 more column/hospital pairs)",
+        "rare_outcome": "events are 3.3% of 1619 records (54)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0374
+      }
+    },
+    "ed12_noise_sts": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 27.1% of lex8h_dba missing (and 7 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "lex8h_dba: middle half 61.1-76.1 at hospital_b does not overlap 29.5-47.9 at hospital_c (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.4431,
+        "site_diff": {
+          "kind": "offset",
+          "column": "lex8h_dba",
+          "size": 0.85
+        }
+      }
+    },
+    "ed13_silicosis_cxr": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "silicosis=1 is 3.7% of 1799 records (66)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.0499,
+        "site_diff": {
+          "kind": "offset",
+          "column": "tenure_years",
+          "size": 2.043
+        }
+      }
+    },
+    "ed14_needlestick_year": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "injury_12m=1 is 2.9% of 2136 records (62)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0325
+      }
+    },
+    "ed15_shift_sleep_eff": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_b: 15.8% of age missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.056
+      }
+    },
+    "ed16_smartwatch_af": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "af_confirmed=1 is 4.9% of 1527 records (75)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0357
+      }
+    },
+    "ed17_rpm_bp_crisis": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 6.6% of 2131 records (140)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0602
+      }
+    },
+    "ed18_hf_telemonitor_readmit": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 26.4% of bnp missing (and 7 more column/hospital pairs)",
+        "rare_outcome": "events are 40.1% of 1921 records (770)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3975
+      }
+    },
+    "ed19_t2d_prs_casecontrol": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "t2d=1 is 33.5% of 1504 records (504)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3712,
+        "site_diff": {
+          "kind": "scale",
+          "column": "pc1",
+          "size": 1.194
+        }
+      }
+    },
+    "ed20_multiomics_tumour_clusters": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 28.2% of meth_pc1 missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0837
+      }
+    },
+    "ed21_metabolome_bmi": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 30.5% of hydroxybutyrate missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.074
+      }
+    },
+    "ed22_microbiome_enterotypes": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0958
+      }
+    },
+    "ed23_mody_detection": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 8.9% of c_peptide missing",
+        "rare_outcome": "mody_genetic=1 is 4.2% of 1389 records (58)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0464
+      }
+    },
+    "ed24_covid_inhosp_death": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 15.1% of spo2_admission missing (and 4 more column/hospital pairs)",
+        "rare_outcome": "events are 41.6% of 2336 records (971)",
+        "site_measurement_diff": "d_dimer: middle half 3.42-5.42 at hospital_a does not overlap 1.24-2.98 at hospital_b (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.4557,
+        "site_diff": {
+          "kind": "scale",
+          "column": "d_dimer",
+          "size": 1.272
+        }
+      }
+    },
+    "ed25_dengue_who2009": {
+      "wrong_text_only": [],
+      "wrong_two_round": [
+        "rare_outcome"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "severity=0 is 5.2% of 1910 records (99)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0448
+      }
+    },
+    "ed26_malaria_microscopy": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "malaria=1 is 10.7% of 1811 records (193)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1006
+      }
+    },
+    "ed27_hpv_vax_survey": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 29.5% of household_income missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "vaccinated=1 is 9.0% of 1854 records (167)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0908
+      }
+    },
+    "ed28_waist_survey": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.069,
+        "site_diff": {
+          "kind": "offset",
+          "column": "diet_score",
+          "size": 0.911
+        }
+      }
+    },
+    "ed29_quitline_6m": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "abstinent_6m=1 is 11.0% of 845 records (93)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0975
+      }
+    },
+    "ed30_vax_anaphylaxis": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "anaphylaxis=1 is 1.9% of 1975 records (37)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.018
+      }
+    },
+    "ed31_measles_district_clusters": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0946
+      }
+    },
+    "ed32_hcv_svr_failure": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 36.1% of baseline_rna_log missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "no_svr12=1 is 3.8% of 1190 records (45)",
+        "site_measurement_diff": "baseline_rna_log: middle half 1.72e+03-2.15e+03 at hospital_c does not overlap 159-204 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0404,
+        "site_diff": {
+          "kind": "unit",
+          "column": "baseline_rna_log",
+          "size": 10.0
+        }
+      }
+    },
+    "ed33_uti_cipro_ast": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "cipro_category=0 is 29.8% of 1344 records (400)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2437,
+        "site_diff": {
+          "kind": "offset",
+          "column": "age",
+          "size": 1.563
+        }
+      }
+    },
+    "ed34_phq9_followup": {
+      "wrong_text_only": [],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 24.6% of antidepressant missing (and 8 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "phq9_baseline: middle half 36.5-53 at hospital_c does not overlap 15.3-32.2 at hospital_b (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.3034
+      }
+    },
+    "ed35_frailty_phenotypes": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2462
+      }
+    },
+    "ed36_gdm_ogtt": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "gdm=1 is 20.8% of 1214 records (252)",
+        "site_measurement_diff": "maternal_age: middle half 65.6-75.4 at hospital_b does not overlap 0.694-0.813 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.1898,
+        "site_diff": {
+          "kind": "unit",
+          "column": "maternal_age",
+          "size": 0.011
+        }
+      }
+    },
+    "ed37_hip_fracture_dxa": {
+      "wrong_text_only": [
+        "missing_values"
+      ],
+      "wrong_two_round": [
+        "rare_outcome"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 5.3% of 1611 records (85)",
+        "site_measurement_diff": "fn_tscore: middle half 244-343 at hospital_d does not overlap 25.5-34.8 at hospital_c (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0476,
+        "site_diff": {
+          "kind": "unit",
+          "column": "fn_tscore",
+          "size": 10.0
+        }
+      }
+    },
+    "ed38_adrenal_ct_lesion": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": false,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "lesion_type=0 is 29.1% of 1047 records (305)",
+        "site_measurement_diff": "no numeric column was profiled at two or more hospitals"
+      },
+      "simulated": {
+        "outcome_rate": 0.3139
+      }
+    },
+    "ed39_telederm_lesions": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": null,
+        "rare_outcome": true,
+        "site_measurement_diff": null
+      },
+      "evidence": {
+        "missing_values": "no column data",
+        "rare_outcome": "diagnosis=0 is 2.7% of 1119 records (30)",
+        "site_measurement_diff": "no numeric columns to compare"
+      },
+      "simulated": {
+        "outcome_rate": 0.0259
+      }
+    },
+    "ed40_blood_lead_smelter": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 30.1% of respirator_fit missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "zpp: middle half 123-169 at hospital_d does not overlap 54.6-90.2 at hospital_a (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0664,
+        "site_diff": {
+          "kind": "scale",
+          "column": "zpp",
+          "size": 1.581
+        }
+      }
+    },
+    "ed41_pesticide_symptoms": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 28.3% of age missing (and 6 more column/hospital pairs)",
+        "rare_outcome": "severity=0 is 16.8% of 1199 records (202)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.2281
+      }
+    },
+    "ed42_burnout_clusters": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3724
+      }
+    },
+    "ed43_lbp_return_to_work": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_a: 24.1% of age missing (and 5 more column/hospital pairs)",
+        "rare_outcome": "events are 9.7% of 1744 records (170)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0777
+      }
+    },
+    "ed44_cdiff_recurrence": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "events are 21.7% of 2012 records (436)",
+        "site_measurement_diff": "wbc: middle half 1.09e+05-1.44e+05 at hospital_a does not overlap 70.4-110 at hospital_d (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.1821,
+        "site_diff": {
+          "kind": "unit",
+          "column": "wbc",
+          "size": 1000.0
+        }
+      }
+    },
+    "ed45_olink_egfr_slope": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [
+        "site_measurement_diff"
+      ],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0976
+      }
+    },
+    "ed46_scrna_immune_states": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 1.8% of cd4_adt missing",
+        "rare_outcome": "no outcome classes to be rare (task is unsupervised)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.3271
+      }
+    },
+    "ed47_malocclusion_class": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_d: 27.2% of overjet_mm missing (and 1 more column/hospital pairs)",
+        "rare_outcome": "angle_class=0 is 11.6% of 1540 records (178)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.1037
+      }
+    },
+    "ed48_chlamydia_screen": {
+      "wrong_text_only": [
+        "site_measurement_diff"
+      ],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "ct_positive=1 is 1.7% of 908 records (15)",
+        "site_measurement_diff": "age: middle half 8.55-9.74 at hospital_c does not overlap 3.46-4.37 at hospital_b (units or devices?)"
+      },
+      "simulated": {
+        "outcome_rate": 0.0202,
+        "site_diff": {
+          "kind": "unit",
+          "column": "age",
+          "size": 2.205
+        }
+      }
+    },
+    "ed49_dfu_amputation": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": false,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "hospital_c: 26.3% of osteomyelitis missing (and 3 more column/hospital pairs)",
+        "rare_outcome": "amputation=1 is 2.0% of 1534 records (30)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0132
+      }
+    },
+    "ed50_steps_weight_wellness": {
+      "wrong_text_only": [],
+      "wrong_two_round": [],
+      "asked_text_only": true,
+      "asked_two_round": false,
+      "measured": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "evidence": {
+        "missing_values": "no missing values at any hospital",
+        "rare_outcome": "no outcome classes to be rare (task is regression)",
+        "site_measurement_diff": "no numeric column is shifted far enough between hospitals to show"
+      },
+      "simulated": {
+        "outcome_rate": 0.0877
+      }
+    }
+  }
+}

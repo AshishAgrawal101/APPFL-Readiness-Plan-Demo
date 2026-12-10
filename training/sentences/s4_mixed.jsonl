@@ -1,0 +1,400 @@
+{"text": "Data were extracted from the EHR between 2015 and 2022 at four academic centres; creatinine is reported in mg/dL at two sites and µmol/L at the others, and roughly 12% of patients have no baseline value recorded.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "The cohort includes 18,400 adult ICU admissions, of which 3.1% died in hospital, and all vitals were captured with the same Philips monitor model across sites.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Sepsis onset was adjudicated by two clinicians using Sepsis-3 criteria, but the SOFA components were scored from whatever labs were drawn, so bilirubin and platelets are often blank.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Smoking status is optional in the intake form and was left blank for about a third of participants.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Retinal images were acquired with Topcon cameras at sites A and B and Zeiss cameras at site C; no image is missing a grade.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Primary outcome is 30-day readmission, which occurred in 14% of index admissions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome: in-hospital cardiac arrest (rare, ~0.8% of encounters).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hemoglobin A1c measured centrally at a single NGSP-certified lab, results reported in IFCC units (mmol/mol).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "eGFR computed with CKD-EPI 2009 at Site 1 and CKD-EPI 2021 at Sites 2-4; NR where creatinine unavailable.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Patient age in completed years at enrolment.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "BMI; height not always measured in the ED so BMI is blank for many emergency admissions.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hi all - quick note that the pediatric site switched troponin assays from Roche hs-TnT to Abbott hs-TnI mid-study, so values aren't comparable across the boundary.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Missing values in lab fields were imputed with MICE before export, so the released file has no blanks.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Absent pedal pulses on exam (yes/no).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mortality at one year was 22%, and follow-up was complete for every participant via the national death registry.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Stroke within 90 days is uncommon in this population (about 2%), and NIHSS scores were not recorded for patients transferred out before day 3.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Blood pressure taken with automated oscillometric cuffs at all sites, using a common protocol and device (Omron HEM-907).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pathology slides were stained with H&E at each hospital's own lab, and staining intensity varies noticeably between centers.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Variable `ldl_mgdl`: calculated by Friedewald at two labs and measured directly at the third; ND when triglycerides > 400.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Discharge disposition coded from each hospital's own administrative category list, which differ in granularity between sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "The dataset contains 2,310 MRI scans from five hospitals, acquired on 1.5T Siemens and 3T GE scanners depending on site.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Diagnosis codes are ICD-10-CM at the US sites and ICD-10-CA at the Canadian site; comorbidity flags were derived from these codes.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All codes were mapped to SNOMED CT by the coordinating centre before release, so coding is consistent across sites.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome `ae_grade3plus`: grade >=3 adverse event within 6 months; observed in 31 of 1,050 participants.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome `remission_12m` (binary): 41% achieved remission; assessed using HAM-D at most sites but MADRS at Site 4.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Ejection fraction from echocardiography; not every patient had an echo during the admission.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pregnancy status is recorded only for female participants aged 12-55 and left blank otherwise.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sodium (mmol/L); Site B reports POC i-STAT values while the other sites report central lab chemistry.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "The study protocol, consent forms and CRFs were identical across all participating hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each record corresponds to one hospital encounter; patients may contribute multiple encounters, and the outcome (in-hospital death) occurs in only 2.7% of them.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Neonatal sepsis (culture-proven) occurred in 1.7% of births, and gestational age was unknown for 214 infants born outside the hospital.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Gestational age in completed weeks, dated by first-trimester ultrasound for all participants.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Site sizes differ considerably, from 300 admissions at the rural hospital to 9,000 at the tertiary centre, but data collection followed the same SOP.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Readmission rates vary by site (8% to 19%) reflecting different case mix.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome is treatment failure at 12 weeks, seen in 9.5% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome: anaphylaxis after infusion; very rare, with only a handful of events across all sites.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Pain score 0-10 NRS, recorded by nursing staff each shift; many night-shift entries are missing.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Oxygen saturation measured by pulse oximetry; Masimo devices at two hospitals and Nellcor at the remaining three.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Weight in kg, measured on admission with bed scales at Site A and standing scales at Site B; not recorded for patients who could not be weighed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Glucose values come from a central reference laboratory, so there is no between-site assay variation; however about 6% of samples were haemolysed and not reported.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "README: this extract was prepared for the federated pilot and contains de-identified demographics, labs, and outcomes for 6 hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Spirometry was performed following ATS/ERS 2019 standards at all centres with the same Vyaire spirometer model.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "FEV1 % predicted; GLI-2012 reference equations at sites 1-3 and NHANES III at site 4.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "CT slice thickness varies by site (1 mm vs 5 mm reconstructions) and contrast phase was not documented for older studies.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Variable `hiv_status`: tested only when clinically indicated, so untested patients have an empty value.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cancer recurrence at five years affected 27% of the surgical cohort.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ventilator-associated pneumonia is a rare outcome here (under 3%), and we expect class imbalance to be a problem for the federated model.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Charlson comorbidity index computed from discharge diagnoses coded in ICD-9 before 2015 and ICD-10 afterwards at the US site, while the Swiss site used ICD-10-GM throughout.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "No missing data in demographic fields; lab panels were harmonised to SI units by the data team before upload.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Delirium was screened with CAM-ICU at two sites and with ICDSC at the third, and screening was skipped on days when the patient was deeply sedated.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Hospital length of stay in days, calculated from admission and discharge timestamps; discharge time is blank for patients still admitted at data lock.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Race and ethnicity are self-reported; about 9% declined to answer.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Site 3 uses Epic and Sites 1 and 2 use Cerner, but the extraction scripts were validated to produce identical variable definitions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome `icu_death`: death in ICU, 11.2% overall.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Urine albumin-to-creatinine ratio; Site C reports mg/g and the others mg/mmol.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Histological grade was assigned by local pathologists using WHO 2016 criteria at some sites and WHO 2021 at others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Primary endpoint: major bleeding (ISTH definition), occurring in 4.2% of the anticoagulated cohort.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Primary endpoint: composite MACE at 1 year, 15.6%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data dictionary v2.3 - updated column names and fixed a date parsing bug in admission_time.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Temperature recorded in Fahrenheit at the US hospitals and Celsius at the European ones; some readings were never transcribed from paper charts.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Lactate (mmol/L), drawn only in patients with suspected sepsis.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Platelet count x10^9/L from the routine haematology analyser; every site uses Sysmex XN series with shared calibration.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "PHQ-9 total score; the item on self-harm was optional and frequently skipped.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cognitive function was assessed with MoCA version 7.1 at sites A-C, while site D used version 8.1 with a different scoring sheet.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Hypoglycaemic episodes requiring assistance were rare (n=12, 0.6%), and CGM data were absent for participants without a sensor.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ward type (medical, surgical, ICU), with step-down units classified as ICU at two sites and as ward at the others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Admission source: ED, direct, transfer.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing teeth count from the dental exam.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Proteinuria by dipstick; dipstick brands differ between clinics and readers were not blinded.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Vitamin D levels were measured by LC-MS/MS at one lab and by immunoassay at the other two, and roughly 40% of participants were never tested.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Event: surgical site infection within 30 days, 6.8% of procedures.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Event: intraoperative awareness (rare; 0.1-0.2%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "All ECGs were read by a core lab using the same software version, so QTc values are directly comparable.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "QTc (ms) as reported by the machine; Bazett at sites using GE MUSE and Fridericia at sites using Philips TraceMaster.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Insurance type was not collected at the Danish site because it is not applicable to that health system.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "We are sharing the dataset under the consortium DUA; please do not attempt re-identification.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Antibiotic exposure in the 90 days before admission, from pharmacy dispensing records; not available for patients who filled prescriptions at outside pharmacies.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Microbiology results: blood cultures processed on BACTEC at three labs and BacT/ALERT at one; contaminants flagged by local rules.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Follow-up visits at 3, 6 and 12 months; attendance dropped over time, so the 12-month measurements are frequently absent.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Absent bowel sounds noted on admission exam.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Death within 28 days (primary outcome), 19% overall, consistent across sites.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ferritin (ng/mL); sites use different immunoassay platforms (Roche Cobas, Beckman Access) with differing reference ranges.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "The outcome of interest, postpartum haemorrhage requiring transfusion, occurred in 1.2% of deliveries.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Plain-film chest X-rays were digitised from three vendors' PACS with different default windowing, and radiology reports exist for only some images.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Height (cm); self-reported at the telehealth site and measured by stadiometer elsewhere, and missing for bedbound patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Ethnicity was harmonised to the ONS 2011 categories centrally, and all records have a value.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fall within 6 months of discharge, 5%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fall within 6 months of discharge, 7%, with falls self-reported at follow-up calls.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mechanical ventilation duration in hours, censored at 28 days; the outcome, failed extubation, is rare (3.9%) and was defined identically at every unit.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Diastolic BP (mmHg): manual sphygmomanometer at the community clinics, automated at the hospital sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Note from Site 2 coordinator: our lab changed reagent lots in March but QC showed no shift, and no samples were lost.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Note from Site 4 coordinator: the freezer failure in 2019 means biomarker results are unavailable for about 150 participants.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Troponin values below the limit of detection are reported as '<LoD' and not as missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Albumin (g/L) via bromocresol green at Sites 1 and 2 and bromocresol purple at Site 3.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Severe hypoglycaemia is rare.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Post-op delirium occurred in 23% of older surgical patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The primary outcome was low-frequency (2.4%), so we oversampled events in the training split; no outcome values are missing.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Biopsy-confirmed rejection within the first year (8%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of prior hospitalisations in the past year, from administrative claims, which are unavailable for uninsured patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Alcohol use (AUDIT-C) was collected by questionnaire at enrolment and is NR for participants enrolled before the 2018 amendment.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cr: mg/dL (sites 1,2), µmol/L (site 3). NR ~4%.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "HbA1c: DCCT % everywhere; central lab; complete.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "WBC x10^9/L; Sysmex @ all sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CRP mg/L; POC at rural sites, LIMS lab values at urban sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "INR; ND if not anticoagulated.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome: VTE 90d, 1.9%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome: AKI (KDIGO >=1), 21%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "SpO2/FiO2 ratio; FiO2 often n/a for room-air pts.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "BNP vs NT-proBNP depending on site.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Smoking pack-years; blank if never-smoker or unknown.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Site ID (1-7); Sites 6 and 7 joined late, so their baseline questionnaires were never administered and those fields are empty.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "eGFR: CKD-EPI 2021, race-free, calculated centrally.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Bilirubin µmol/L; harmonised from mg/dL before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome: ICU admit w/in 48h of ED arrival - rare (~3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Outcome: LOS > 7d (binary), 34%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cholesterol, total; enzymatic method, all labs CDC LSP-certified and traceable to the same reference.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mg (mmol/L) - not part of routine panel, so mostly empty.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "ABG pH; drawn at clinician discretion.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "D-dimer: FEU at sites A/B, DDU at site C; also several assay vendors.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Notes: 5 sites, 2016-2023, adults >=18, de-identified per HIPAA Safe Harbor.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The trial enrolled 640 participants across 12 clinics in three countries; the primary efficacy outcome was change in systolic BP at 24 weeks.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Home BP readings were self-measured with whatever device the participant owned, and many participants uploaded fewer than the requested 7 days.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site's lab reported potassium with its own reference range, and we did not rescale values.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Imaging features were extracted using PyRadiomics 3.0 at Site A and 3.1 at Site B, with different default bin widths.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All whole-slide images were scanned centrally on a single Aperio GT450 after shipping glass slides to the coordinating centre.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Out of 4,900 screened women, 61 had CIN3+ on biopsy (1.2%), the study outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Colposcopy findings were not recorded for women with negative cytology, as colposcopy was not indicated.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "HPV genotyping used Cobas 4800 at two sites and Aptima at one, which differ in genotype coverage.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Variable `educ_years`: years of formal schooling, collected as categories at the Brazilian site and as continuous years at the others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Variable `income_band`: optional; roughly half of respondents skipped it.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Variable `depression_dx`: physician-diagnosed depression from the problem list.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome, suicide attempt within 12 months, is very rare in this primary care population (0.3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hearing thresholds were measured with calibrated audiometers in sound-treated booths at every site following an identical protocol.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Visual acuity recorded as Snellen at two clinics and ETDRS letters at the third; conversion to logMAR was not performed.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Intraocular pressure (mmHg) by Goldmann applanation; not measured at visits where the patient declined.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Glaucoma progression over 5 years (outcome), 12%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Diabetic retinopathy grade (ETDRS), assigned by a central reading centre for all sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Referable DR was present in 4.8% of screened eyes, and roughly 3% of images were ungradable and have no grade.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ungradable images were excluded before export, leaving no blank grades.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Outcome is referable DR (binary).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Genotyping used the Illumina GSA array at all centres, and imputation to TOPMed was done centrally.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Polygenic risk score is unavailable for participants who did not consent to genetic analysis.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sequencing depth differs by site because two sites used NovaSeq and one used HiSeq 4000.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Variant calls were produced by the same GATK 4.2 pipeline at all sites from the same sequencing platform.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pathogenic BRCA variants were found in 2.1% of the screened population, which is the outcome for this model.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Family history of cancer was self-reported and left blank by participants who were adopted or unsure.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Breast density was assessed with BI-RADS 4th edition at the older sites and 5th edition at the newer ones.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Mammograms come from Hologic units at all screening centres.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Interval cancer within 24 months of a negative screen (outcome), 0.1%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Screen-detected cancer rate was 0.6%, but the outcome in this dataset is recall for further assessment, which occurred in 9% of screens.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hi team, attaching the v4 extract. Main changes: dropped duplicate encounters, added the frailty score, and fixed timezone issues in vitals.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Frailty was measured with the Clinical Frailty Scale at sites 1-2 and the Edmonton Frail Scale at site 3, and wasn't assessed at all for patients under 65.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Grip strength (kg) by Jamar dynamometer at all sites; participants with hand arthritis did not complete the test.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gait speed over 4 m; protocol identical across sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hip fracture within 2 years occurred in 3.4% of the cohort.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Bone mineral density from DXA; Hologic at two sites and GE Lunar at the other, with T-scores computed against manufacturer references.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "BMD values were cross-calibrated to Hologic using a phantom study prior to release.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Vertebral fracture status is missing for participants who did not have a lateral spine film.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Calcium (mmol/L), corrected for albumin using the Payne formula at two labs and left uncorrected at the third.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Phosphate measured in a subset of participants only.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Clinic visit date; partial dates (month only) were set to blank by the export script.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Days from diagnosis to first treatment; negative values were corrected after source verification.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Tumour stage per AJCC 8th edition at all sites; pathological stage is unknown for patients treated neoadjuvantly.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Tumour stage per AJCC 7th edition at the earlier-recruiting sites and 8th edition at later sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Overall survival at 3 years was 58%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Complete pathological response was achieved by 18% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Treatment-related death occurred in 0.9% of patients (outcome).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ki-67 index scored by visual estimate at some centres and by digital image analysis at others, with no central review.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "PD-L1 TPS using 22C3 at all labs, central reread completed.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "PD-L1 TPS; antibody clone differs by lab (22C3, SP263, 28-8), and not tested in early-stage patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "The pediatric cohort spans three children's hospitals using the same Cerner build and shared order sets.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Weight-for-age z-scores were calculated with WHO standards for under-5s and CDC charts for older children, applied identically at all sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Weight-for-age z-scores use WHO growth standards at the African sites and CDC charts at the US site.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Bronchiolitis admissions needing intubation are uncommon (approximately 2%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "RSV testing by multiplex PCR at two hospitals and rapid antigen at the third; infants not tested have no result.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Apgar score at 5 minutes; not documented for home births and some transfers in.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cord blood pH is recorded only when a cord gas was sent, which is mostly for high-risk deliveries.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Birth weight (g), from the delivery record.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Necrotising enterocolitis (Bell stage >= II) in preterm infants, 6%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Retinopathy of prematurity requiring treatment was rare, at 4% of infants screened.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Maternal education was not asked at site 2 due to IRB restrictions.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gestational diabetes screening used a one-step 75 g OGTT at sites A and C and the two-step approach at site B.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Pre-eclampsia occurred in 7.4% of pregnancies.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Stillbirth (outcome) was rare: 22 cases among 9,800 births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Parity (number of previous births >= 20 weeks).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fetal heart rate tracings were interpreted locally, but category definitions followed NICHD at all sites.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Emergency caesarean (outcome) occurred in 16% of labours, and the indication was left blank in about 10% of these records.", "where": "outcome_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Blood loss (mL), visually estimated at two hospitals and quantitatively measured by weighing at the third.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Haemoglobin before delivery; some women had no antenatal bloods drawn at the study hospital.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mode of delivery, coded with Robson groups at the Irish hospital and with local delivery categories at the others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "The mental health registry links outpatient visits, prescriptions and crisis contacts for 25,000 patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Diagnoses in the psychiatric registry use ICD-10 at the European clinics and DSM-5 codes at the North American clinic.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Involuntary admission within one year occurred in 3.8% of patients and is the prediction target.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Symptom severity (BPRS) was recorded at intake but rarely at follow-up.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Medication adherence is measured with pharmacy refill data at Sites 1-2 but with MEMS caps at Site 3, and is unavailable for patients on depot injections.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Clozapine levels are only measured in patients on clozapine.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Substance use disorder (any), from structured diagnosis fields.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Self-harm presentations to ED (outcome), 11%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missed appointments (count of DNAs in the prior year).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Housing status was optional on the intake questionnaire and blank for 28% of patients; Site 3 used a different housing categorisation from the others.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Dialysis adequacy (Kt/V) calculated with the Daugirdas formula at all units.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Kt/V; some dialysis units report single-pool and others equilibrated Kt/V.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Any peritonitis episode within one year of starting PD, 18% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Calciphylaxis (outcome) - extremely rare, 14 cases across the network.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "PTH (pg/mL): second-generation assays at three centres and third-generation at one, which read systematically lower.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Residual urine output; no longer recorded once patients become anuric.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Vascular access type at dialysis start; the outcome, access thrombosis within 6 months, is uncommon at about 5%.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Transplant waitlist status, from the national registry.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Kidney graft loss at 5 years was 13% overall.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Donor-specific antibodies were tested with Luminex single-antigen beads at every HLA lab, but MFI cut-offs for positivity differ between labs, and DSA testing was not done for all recipients.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Respiratory data from 6 COPD clinics; exacerbations requiring hospitalisation were the outcome (24%).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CAT score collected at every visit; complete for all participants.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Six-minute walk distance; corridor length differs between sites (20 m vs 30 m), which is known to affect results.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Six-minute walk distance; not attempted by patients on supplemental oxygen at rest.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Eosinophil count (cells/µL), from routine full blood count.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sputum culture results are only available when a sample could be produced.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Death from respiratory failure at 1 year was rare (4.5%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Home oxygen use (yes/no); the outcome for this cohort, death within 1 year, is 4% overall, and oxygen status is unknown for 6% of patients.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "DLCO % predicted; haemoglobin-corrected at sites 1-2 but uncorrected at site 3, and not performed for patients unable to do a breath-hold.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Inhaler technique assessed by pharmacist checklist; checklist version differs between clinics (7-step vs 10-step).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Cardiology registry: 11 cath labs contributed procedures from 2012 onward.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fractional flow reserve measured with St. Jude wires at most labs and Volcano wires at two, and only performed for intermediate lesions.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Stent thrombosis within 1 year (outcome), 0.7%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Contrast volume (mL); iodine concentration of the contrast agent differs by cath lab (300 vs 350 mgI/mL), and volume was not logged for diagnostic-only runs.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Door-to-balloon time (min); NR for patients with in-hospital STEMI.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "LVEF (%), all echoes read in a core lab using Simpson's biplane.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Post-procedure creatinine; sites use different timepoints (24 h vs 48 h) and the creatinine assay is Jaffe at site 5 only.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Contrast-induced nephropathy occurred in 9% of procedures.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Access site (radial/femoral); crossover cases recorded as radial at some labs and femoral at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Prior CABG; history fields were optional in the registry form and are blank for many patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Atrial fibrillation was detected by 14-day patch monitors (Zio) at all sites, and wear time was under 7 days for some participants, so their AF status is unknown.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "New-onset AF after cardiac surgery (outcome), 28%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Heart rate variability features were computed with Kubios at one site and an in-house MATLAB pipeline at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Sleep apnoea was diagnosed by in-lab PSG at the academic sites and home sleep testing at the community sites.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "AHI (events/h); scored with the 3% desaturation rule everywhere.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "AHI; scored with the 3% rule at Site 1 and the 4% rule at Site 2.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Epworth Sleepiness Scale total; partially completed questionnaires were not scored and left blank.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Motor vehicle crash within 2 years (outcome), 2.6%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Neck circumference (cm), measured at the cricothyroid membrane at one centre and at the laryngeal prominence at the other; often omitted in the community clinics.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "CPAP adherence (mean h/night) from device download; not available for patients who never started CPAP.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Neurology dataset: first-ever seizure presentations at four EDs, followed for 2 years.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "EEG was performed within 72 h at two sites but within 2 weeks at the others, and some patients never received an EEG.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Seizure recurrence at 2 years (outcome), 38%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "SUDEP was not observed in this cohort.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Status epilepticus during follow-up was rare (1.5%) and is our primary outcome.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The MRI epilepsy sequence list was standardised across sites (HARNESS-MRI), though field strength varies from 1.5T to 3T.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Anti-seizure medication at discharge; left blank if the discharge summary was not finalised.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Neurological deficit absent/present on exam.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Stroke registry: mRS at 90 days assessed by telephone at site A and in person at site B; mRS is missing for patients lost to follow-up.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Symptomatic intracranial haemorrhage after thrombolysis (outcome): 3.2%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Onset-to-needle time (min); last-known-well time unknown for wake-up strokes.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Infarct volume (mL) from DWI, segmented with the same automated software (RAPID) at all centres.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Infarct volume from CT perfusion; RAPID at two centres and Olea at one, with different thresholds.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "NIHSS at admission, complete for all patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Good functional outcome (mRS 0-2) at 90 days, 47%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Large vessel occlusion on CTA (yes/no).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Atrial fibrillation history; blank where the referral letter did not mention cardiac history.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Our data are fully complete: the registry enforces mandatory fields at entry.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mandatory fields cannot be left blank in the eCRF, but the optional comorbidity section was skipped in many records.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "All sites used REDCap with an identical project XML, and data were exported in a common format.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Infectious disease surveillance: positive TB culture in 0.4% of tested samples, with GeneXpert used at the district sites and liquid culture at the referral lab.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 1}
+{"text": "Chest radiograph reading used CAD4TB at two clinics and human readers at the third.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "HIV viral load (copies/mL); below-detection values recorded as <50; not done for newly diagnosed patients before ART.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CD4 count; not routinely measured after 2016 at most clinics following guideline changes.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Loss to follow-up at 12 months (outcome), 17%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mortality on treatment was rare (3%) in the drug-susceptible TB cohort.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Malaria parasitaemia by microscopy at all clinics, with slides double-read by a reference microscopist.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Malaria diagnosis by RDT at health posts and microscopy at hospitals.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Severe malaria (WHO criteria) in 2.2% of febrile children.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Haemoglobin by HemoCue at all sites, but readings are absent for children who refused a finger prick.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Antimicrobial susceptibility was interpreted with CLSI breakpoints at US labs and EUCAST at European labs.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Carbapenem-resistant isolates are rare (1.1%) and form the outcome of the AMR model.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Isolate species ID by MALDI-TOF; Bruker at all labs.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "MIC values are not reported for antibiotics that were not on a lab's testing panel.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "C. difficile infection within 60 days (outcome), 2%; testing algorithm (PCR alone vs GDH/toxin two-step) differs by hospital.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 1}
+{"text": "Hand hygiene compliance (%) by ward audit, observed directly at two hospitals and estimated from dispenser counters at the third.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Central line days; line removal date is not recorded for some patients discharged with a PICC.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CLABSI occurred in 0.9% of patients with a central line (outcome).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Prior MRSA colonisation, from screening swabs; patients not screened are blank.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Isolation precautions applied (yes/no).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Primary care EHR extract from 40 practices; BMI and smoking are recorded opportunistically and are often missing for younger adults.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Practices use either EMIS or SystmOne, which code smoking status with different Read/SNOMED code sets.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All practice data were mapped to the OMOP CDM v5.4 before extraction.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Type 2 diabetes incidence over 5 years was 6.2%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Incident dementia within 5 years, 1.8%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Number of GP consultations in the prior 12 months.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Total cholesterol/HDL ratio; HDL not measured in older records.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Blood pressure, most recent within 2 years; blank for patients with no recorded reading in that window.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Townsend deprivation quintile, from postcode.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Statin prescription, taken from the prescribing system at all practices.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Emergency medicine dataset: triage was done with ESI at the US EDs and the Manchester Triage System at the UK ED.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Respiratory rate at triage; frequently not documented when the patient was triaged to fast-track.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mortality within 7 days of ED visit (outcome) was 0.5%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hospital admission from ED (outcome), 28%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Chief complaint free text, mapped to a standard list by NLP.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Arrival by ambulance (yes/no); field not captured by the triage system at the UK ED, so all its values are empty.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Triage temperature: tympanic thermometers at two EDs, temporal artery at one, oral at the other.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "GCS at triage; recorded only for trauma and altered mental status presentations.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Time to first antibiotic (min); administration times are charted on paper at Site 2 and electronically barcoded at Site 1.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Left without being seen (outcome) was 3.6% of visits; these patients have no disposition or vitals beyond triage.", "where": "outcome_column", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "This README describes the multi-site ICU dataset: vitals are sampled hourly from bedside monitors, labs are pulled from each hospital's LIMS, and medication administrations come from the eMAR.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Because each hospital's LIMS uses its own local test codes, we mapped all labs to LOINC, but the underlying analysers and reference ranges were left as-is.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Hourly vitals have gaps where monitors were disconnected for transport or procedures, and these gaps were not filled.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gaps in hourly vitals were forward-filled up to 4 hours and longer gaps interpolated by the extraction pipeline, so the release has no empty cells.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Vasopressor dose in norepinephrine equivalents, standardised across sites using the same conversion table.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fluid balance (mL/24h); output is not recorded on step-down units.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome is ICU mortality, 12% in the pooled cohort, ranging from 9% to 16% by site.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "RASS sedation scores were documented every 4 hours at two units but only once per shift at the third, and are blank for patients not receiving sedation.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "We confirmed with each site that arterial line pressures were zeroed and levelled per a common nursing protocol.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "ARDS (Berlin definition) developed in 4.9% of ventilated patients and is the rare outcome for this task.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Data dictionary entry - `chloride_mmolL`: serum chloride; indirect ISE on Roche at all sites; no missing values after the 2021 re-extraction.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data dictionary entry - `ionised_ca`: measured on blood gas analysers (Radiometer at Site 1, Siemens RAPIDPoint at Site 2), only when a gas was ordered.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Data dictionary entry - `ethnicity`: categories per local census definitions, so groupings differ by country.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Data dictionary entry - `sex`: sex recorded at birth at three sites, while the fourth records gender identity in the same field.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Data dictionary entry - `outcome_dvt`: DVT confirmed by compression ultrasound within 30 days; 2.8% positive.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Data dictionary entry - `outcome_readmit`: unplanned readmission within 90 days; 21% positive; not available for patients who emigrated.", "where": "outcome_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data dictionary entry - `hr_bpm`: heart rate from monitor or manual count.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data dictionary entry - `ast_UL`: AST (U/L); IFCC method at 37°C at all labs, with P5P added at Site 2 only.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Data dictionary entry - `alt_UL`: ALT (U/L), ordered at clinician discretion, so absent for many outpatients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data dictionary entry - `ggt`: GGT (U/L); only on the extended liver panel, so mostly NR.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol excerpt: 'Anthropometry will be performed by trained staff using calibrated stadiometers and SECA scales supplied to all sites by the sponsor.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol excerpt: 'Where a participant declines venepuncture, the laboratory section of the CRF should be left blank.'", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol excerpt: 'Each site will use its accredited local laboratory for safety bloods; results will be transcribed with local units and reference ranges.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Protocol excerpt: 'The primary endpoint, all-cause death or hospitalisation for heart failure, is expected in approximately 20% of participants.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol excerpt: 'Serious unexpected adverse reactions, the primary safety outcome, are anticipated to be rare (<1%).'", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Protocol excerpt: 'Quality of life questionnaires are optional at the 18-month visit.'", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol excerpt: 'Echocardiograms will be uploaded to the core lab for central reading.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol amendment 3 allowed sites to substitute the 6MWT with the shuttle walk test, and 2 of 5 sites did so.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Protocol amendment 4 removed the 9-month visit, so no data exist for that timepoint for participants enrolled afterwards.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Protocol deviation log: 14 participants randomised in error were excluded from this release.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Email from data manager: 'FYI the Leeds labs report urea, while Bristol reports BUN, so please don't merge them without converting.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Email from data manager: 'Weights for about 200 patients were never entered - we're chasing paper notes but expect most to remain blank.'", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Email from data manager: 'Confirmed the outcome is rare - just 37 events in 5,000 patients - so plan for stratified sampling.'", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Email from PI: 'Both sites use the same Beckman AU5800 and the same calibrators; we ran a split-sample comparison and bias was negligible.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Email from PI: 'The event rate is about 11%, higher than we planned, which is good for power.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Email from statistician: 'Note the outcome is uncommon (about 4%) and site 2 adjudicates it with a different protocol than sites 1 and 3; also, 3% of outcome values are missing.'", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 1}
+{"text": "Email from site lead: 'We record pain with the FLACC scale for under-7s, same as the other two hospitals.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Email from site lead: 'Our ward uses Wong-Baker faces for children while the other hospital uses the FPS-R.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Email from coordinator: 'Just checking everyone has the updated codebook before the next upload on Friday.'", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Email from coordinator: 'Remember that the follow-up questionnaire is voluntary, so expect blanks in the Q12 fields.'", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Dermatology image set: photographs taken with smartphones at the community clinics and dermatoscopes (Heine, DermLite) at the hospital clinics.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Melanoma, the target class, made up 3.5% of lesions photographed.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fitzpatrick skin type was not recorded for roughly 40% of images.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Lesion diameter (mm), measured with a ruler at clinics and with dermatoscope software at hospitals; blank for some images without a scale.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Histopathology confirmation was available for all excised lesions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Malignant lesion (outcome), 21% of biopsied lesions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Lesion location (body site).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patient-reported itch (optional field).", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Images were colour-calibrated against a reference card at all clinics before upload.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Image resolution differs widely because each clinic uses a different camera model, and EXIF metadata were stripped for privacy.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Orthopaedics registry: revision within 10 years of hip arthroplasty occurred in 4% of procedures, and implant brand varies by hospital.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Oxford Hip Score pre- and post-op; postoperative scores missing where patients did not return questionnaires.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Periprosthetic joint infection (outcome), 0.8%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Surgical approach (posterior, lateral, anterior).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Operative time (min), from theatre management systems; each hospital timestamps 'knife-to-skin' differently.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "ASA grade; assigned by the anaesthetist, occasionally left blank for emergency cases.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Haemoglobin drop post-op; post-op Hb not checked in day-case patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Dislocation within 1 year was uncommon (1.6%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Radiographic leg length discrepancy measured with the same PACS tool at all hospitals.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Return to theatre within 30 days, 5.8%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Wearable dataset: step counts from Fitbit Charge 4 devices provided to all participants; non-wear days were left as missing rather than zero.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Step counts come from participants' own phones, via Apple Health at Site 1 and Google Fit at Site 2.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Accelerometer data were processed with GGIR 2.8 for all participants.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sleep duration (h/night), estimated with the vendor's sleep algorithm, which was updated mid-study at one site only.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Resting heart rate from wrist PPG; unavailable on days with <10 h wear.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hospitalisation during the 6-month monitoring period (outcome) occurred in 4.4% of participants.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Device firmware was updated mid-study at Site B only, changing the step-detection algorithm there.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Participants were 65+ and community-dwelling.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The monitoring app was identical across sites, though recruitment was faster at the urban site.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Falls were self-reported via the app and could be left unreported, so some fall dates are blank.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Dental registry: periodontal pocket depth measured with UNC-15 probes at all clinics after a joint calibration session.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Caries was scored with ICDAS at university clinics and DMFT at community clinics.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Tooth loss over 10 years (outcome), 33%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Bitewing radiographs not taken for patients who declined X-rays.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Oral cancer (outcome), very rare at 0.05%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fluoride exposure from water supply area, unknown for participants on private wells.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing teeth (count) at baseline exam; third molars excluded.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Plaque index (Silness-Loe at two clinics, O'Leary at the third).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Smoking status: current/former/never; 'unknown' was recoded to blank.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Diabetes (self-report at enrolment; not re-asked at follow-up).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Transfusion dataset: haemoglobin thresholds for transfusion were 70 g/L at most hospitals and 80 g/L at the cardiac centre.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Haemoglobin from the hospital's analyser, in g/L except at one site which reports g/dL.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Transfusion reaction (outcome) occurred in 0.3% of transfusions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Units of RBC transfused in first 48h.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Blood group; not typed for patients who were never cross-matched.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Massive transfusion (>=10 units in 24h), 1.4% of trauma patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fibrinogen by Clauss method at all labs.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fibrinogen: Clauss method at two labs, PT-derived at one; only measured in bleeding patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "ROTEM was available at the major trauma centre only; other hospitals used TEG.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Injury Severity Score calculated from AIS 2008 codes by trained coders.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The anaesthesia dataset was pulled from each hospital's AIMS, which sample intraoperative vitals every 15 s at site A and every 60 s at sites B and C.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Intraoperative hypotension (MAP < 65 for >= 10 min) occurred in 26% of cases.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Postoperative nausea and vomiting, 30%.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Unplanned ICU admission after surgery is a low-incidence outcome (about 1 in 50 cases).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "BIS values only available for TIVA cases where depth monitoring was used.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "End-tidal CO2 (mmHg); not available for cases under sedation without capnography.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Anaesthetic technique (GA, regional, combined).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pre-op haemoglobin; NR if no pre-assessment bloods within 30 days.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Surgical specialty; the outcome attached to this table, intraoperative cardiac arrest, is extremely rare (0.03%).", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Each centre's AIMS vendor (Epic, Philips, Draeger) labels drug events differently, and some centres did not record fluid volumes electronically at all.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}

@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Invasive bacterial infection in febrile infants under 60 days",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "visit_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_days",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "temp_max",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "anc",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "procalcitonin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not on the laboratory menu at two of the five hospitals, so blank for their infants."
+      },
+      {
+        "name": "urinalysis_positive",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "ill_appearing",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "ibi",
+        "type": "binary",
+        "role": "target",
+        "description": "Bacteraemia or bacterial meningitis."
+      }
+    ],
+    "notes": "Bacteraemia or meningitis was confirmed in 2.4% of visits."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

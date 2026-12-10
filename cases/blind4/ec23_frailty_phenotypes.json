@@ -1,0 +1,70 @@
+{
+  "description": {
+    "name": "Latent frailty phenotypes among geriatric outpatients",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "grip_kg",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "gait_speed",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "weight_loss_pct",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "exhaustion",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "physical_activity_kcal",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cfs",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Clinical Frailty Scale"
+      },
+      {
+        "name": "polypharmacy",
+        "type": "binary",
+        "role": "feature"
+      }
+    ],
+    "notes": "The few gaps in the original extract were filled by multiple imputation at the coordinating centre before release; the shared file is complete."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

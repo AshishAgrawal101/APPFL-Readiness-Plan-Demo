@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "Virological failure on first-line ART",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cd4_baseline",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "regimen",
+        "type": "categorical",
+        "role": "feature",
+        "description": "TLD vs. legacy NNRTI-based"
+      },
+      {
+        "name": "adherence_pct",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Pharmacy refill adherence"
+      },
+      {
+        "name": "months_on_art",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "vl_failure",
+        "type": "binary",
+        "role": "target",
+        "description": "Viral load >1000 copies/mL on two consecutive tests"
+      }
+    ],
+    "notes": "Failure is uncommon since the switch to dolutegravir - about one in twenty-five patients. Viral loads were run on whatever platform the regional lab had: Abbott m2000 at two hubs, Roche cobas 6800 at the others, and GeneXpert point-of-care at rural clinics; lower limits of detection differ."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

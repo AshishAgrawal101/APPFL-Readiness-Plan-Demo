@@ -1,0 +1,76 @@
+{
+  "description": {
+    "name": "Death-censored kidney graft loss",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "tx_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "donor_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "donor_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hla_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cold_ischaemia_h",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dgf",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "tac_trough_m3",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Month-3 tacrolimus trough, all run on the central LC-MS/MS"
+      },
+      {
+        "name": "graft_loss",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "years",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Single transplant network, mandatory UNOS-style dataset, fully populated. Graft loss in 14%."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

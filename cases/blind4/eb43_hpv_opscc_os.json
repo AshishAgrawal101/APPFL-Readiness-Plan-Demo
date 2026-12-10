@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Oropharyngeal SCC overall survival",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "p16",
+        "type": "categorical",
+        "role": "feature",
+        "description": "p16 IHC; 'absent' means negative staining."
+      },
+      {
+        "name": "pack_years",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not recorded for many patients."
+      },
+      {
+        "name": "t_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "n_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "os_m",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "died",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Few deaths in this predominantly HPV-positive cohort: 11 of 300."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ]
+  }
+}

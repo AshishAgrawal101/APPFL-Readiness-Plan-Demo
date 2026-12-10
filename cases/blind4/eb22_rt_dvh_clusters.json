@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Clustering of rectal DVH shapes in pelvic RT",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "plan_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "v30",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "v50",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "v60",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "v70",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dmax",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "technique",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "No gaps: all DVH points exported automatically from the TPS for every plan."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

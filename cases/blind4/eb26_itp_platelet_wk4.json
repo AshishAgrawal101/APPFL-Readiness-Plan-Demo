@@ -1,0 +1,60 @@
+{
+  "description": {
+    "name": "ITP: platelet count at week 4 on thrombopoietin receptor agonist",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "baseline_plt",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prior_lines",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "splenectomy",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "agent",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "plt_week4",
+        "type": "numeric",
+        "role": "target",
+        "description": "x10^9/L."
+      }
+    ],
+    "notes": "Complete-case dataset. Counts from local labs, all in x10^9/L."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Hepatocellular carcinoma cohort treated with TACE: overall survival",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "child_pugh_class",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "bclc_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "tumour_max_diameter_cm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "afp_baseline",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Alpha-fetoprotein before first TACE. Not part of the routine work-up at every centre; around one patient in three has no baseline value on file."
+      },
+      {
+        "name": "etiology",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "months_followed",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "died",
+        "type": "binary",
+        "role": "event",
+        "description": "All-cause death; about 60% of the cohort died during follow-up."
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

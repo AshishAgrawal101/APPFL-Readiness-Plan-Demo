@@ -1,0 +1,55 @@
+{
+  "description": {
+    "name": "Acute chorioamnionitis on placental histology whole-slide images",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "slide_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "he_wsi",
+        "type": "image",
+        "role": "feature",
+        "description": "H&E membrane roll and cord sections"
+      },
+      {
+        "name": "gest_age_group",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "acute_chorio",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "All slides cut, stained and scanned at one central perinatal pathology lab on a Leica Aperio GT450."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

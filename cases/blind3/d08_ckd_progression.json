@@ -1,0 +1,81 @@
+{
+  "description": {
+    "name": "Time to kidney failure in stage 3-4 chronic kidney disease",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "creatinine",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Serum creatinine. Sites 1 and 3 use the Jaffe method; site 2 switched to an enzymatic assay in 2018."
+      },
+      {
+        "name": "egfr_baseline",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "uacr",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Urine albumin:creatinine ratio. Collected only at annual review, so many interval visits carry no value."
+      },
+      {
+        "name": "hemoglobin",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "kfrt",
+        "type": "binary",
+        "role": "event",
+        "description": "Dialysis start or transplant."
+      },
+      {
+        "name": "years_to_event",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "About 18 percent reached kidney failure over follow-up."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

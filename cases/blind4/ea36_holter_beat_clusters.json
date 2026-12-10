@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Unsupervised clustering of Holter-derived HRV features",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "rec_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "sdnn",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rmssd",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pnn50",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lf_hf",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pvc_burden",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Recorders not uniform: Spacelabs at site 1 (sampled 128 Hz), Mortara H3+ at site 2 (180 Hz), a Zio patch at site 3 with proprietary beat detection."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

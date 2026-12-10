@@ -1,0 +1,253 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "ICU length of stay",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "outlier_proportion",
+    "overall_sparsity",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.23
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.87,
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.21
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.99,
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.22
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "outlier_proportion": 0.02,
+      "overall_sparsity": 0.24
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "apache_score": 1.0,
+          "ventilated": 1.0,
+          "admit_source": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.0489,
+        "pair": "age ~ apache_score"
+      },
+      "outliers": {
+        "overall": 0.0044,
+        "by_column": {
+          "age": 0.0075,
+          "apache_score": 0.01,
+          "ventilated": 0.0,
+          "admit_source": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.0807,
+        "most_skewed": "age",
+        "by_column": {
+          "age": -0.0807,
+          "apache_score": 0.0737
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "completeness": {
+        "overall": 0.873,
+        "by_column": {
+          "age": 0.868,
+          "apache_score": 0.86,
+          "ventilated": 0.896,
+          "admit_source": 0.868
+        }
+      },
+      "duplicity": {
+        "rate": 0.004
+      },
+      "duplicity_by_features": {
+        "count": 1,
+        "rate": 0.004
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1905,
+        "pair": "age ~ apache_score"
+      },
+      "outliers": {
+        "overall": 0.007,
+        "by_column": {
+          "age": 0.0046,
+          "apache_score": 0.0233,
+          "ventilated": 0.0,
+          "admit_source": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1731,
+        "most_skewed": "apache_score",
+        "by_column": {
+          "age": -0.0361,
+          "apache_score": 0.1731
+        }
+      },
+      "flags": [
+        "12.7% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ]
+    },
+    "hospital_c": {
+      "completeness": {
+        "overall": 0.9854,
+        "by_column": {
+          "age": 0.9917,
+          "apache_score": 0.975,
+          "ventilated": 0.9833,
+          "admit_source": 0.9917
+        }
+      },
+      "duplicity": {
+        "rate": 0.05
+      },
+      "duplicity_by_features": {
+        "count": 6,
+        "rate": 0.05
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1594,
+        "pair": "age ~ apache_score"
+      },
+      "outliers": {
+        "overall": 0.0,
+        "by_column": {
+          "age": 0.0,
+          "apache_score": 0.0,
+          "ventilated": 0.0,
+          "admit_source": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.6179,
+        "most_skewed": "apache_score",
+        "by_column": {
+          "age": 0.2546,
+          "apache_score": -0.6179
+        }
+      },
+      "flags": [
+        "1.5% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "apache_score": 1.0,
+          "ventilated": 1.0,
+          "admit_source": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2154,
+        "pair": "apache_score ~ admit_source"
+      },
+      "outliers": {
+        "overall": 0.025,
+        "by_column": {
+          "age": 0.05,
+          "apache_score": 0.05,
+          "ventilated": 0.0,
+          "admit_source": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.3631,
+        "most_skewed": "apache_score",
+        "by_column": {
+          "age": 4.2692,
+          "apache_score": 4.3631
+        }
+      },
+      "flags": [
+        "2.5% outlying values",
+        "apache_score has skewness 4.4"
+      ]
+    }
+  },
+  "client_failures": {}
+}

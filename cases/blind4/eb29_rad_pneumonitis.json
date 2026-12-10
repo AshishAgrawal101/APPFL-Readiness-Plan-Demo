@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Symptomatic radiation pneumonitis after lung SBRT/conventional RT",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "lung_v20",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mld_gy",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dlco_pct",
+        "type": "numeric",
+        "role": "feature",
+        "description": "DLCO % predicted; PFTs weren't done in everybody, NA where not performed."
+      },
+      {
+        "name": "ild",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "immunotherapy",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "rp_g2plus",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Grade >=2 pneumonitis in 14%."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

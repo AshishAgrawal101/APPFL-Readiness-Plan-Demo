@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Pneumothorax detection on emergency chest radiographs",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "radiograph",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "view_position",
+        "type": "categorical",
+        "role": "feature",
+        "description": "AP or PA."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "pneumothorax",
+        "type": "binary",
+        "role": "target",
+        "description": "Consensus label by two thoracic radiologists."
+      }
+    ],
+    "notes": "Single academic emergency department, one digital radiography system. About 4 in every hundred films show a pneumothorax."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

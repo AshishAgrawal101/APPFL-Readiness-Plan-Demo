@@ -1,0 +1,82 @@
+{
+  "description": {
+    "name": "Time to heart failure readmission after index hospitalisation",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lvef",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Ejection fraction read by the trial's core echocardiography laboratory."
+      },
+      {
+        "name": "nt_probnp",
+        "type": "numeric",
+        "role": "feature",
+        "description": "NT-proBNP at discharge, pg/mL."
+      },
+      {
+        "name": "egfr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "nyha_class",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "loop_diuretic_dose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "hf_readmission",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days_followup",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Roughly 22% of patients were readmitted for heart failure within one year. The dataset is complete for all listed variables."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

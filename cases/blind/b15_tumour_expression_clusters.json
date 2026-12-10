@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "Pan-cancer tumour expression summaries for unsupervised subtype discovery",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "sample_barcode",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "esr1_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "erbb2_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mki67_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cd8a_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "vim_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tumour_purity",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "contributing_centre",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Expression values are log2(TPM+1). RNA from all centres was shipped to one core facility, sequenced on the same NovaSeq run configuration and processed through a single pipeline. No sample failed QC."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

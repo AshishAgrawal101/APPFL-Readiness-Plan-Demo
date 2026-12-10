@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Six-month mortality in Guillain-Barre syndrome",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mrc_sum_admit",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "diarrhoea_preceding",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "days_onset_admit",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ncs_subtype",
+        "type": "categorical",
+        "role": "feature",
+        "description": "AIDP/AMAN; nerve conduction studies were done only in a subset"
+      },
+      {
+        "name": "ventilated",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "death_6m",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Deaths were uncommon (approx. 3 percent)."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

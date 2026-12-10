@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "Predicting HbA1c at 12 months after metformin start",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_hba1c",
+        "type": "numeric",
+        "role": "feature",
+        "description": "mmol/mol"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Recorded only where the practice nurse weighed the patient at initiation; many practices skip it."
+      },
+      {
+        "name": "egfr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dose_mg",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ethnicity",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hba1c_12m",
+        "type": "numeric",
+        "role": "target",
+        "description": "HbA1c at 12 months, mmol/mol"
+      }
+    ],
+    "notes": "All HbA1c samples processed at one central reference laboratory (Tosoh G8, IFCC-aligned)."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

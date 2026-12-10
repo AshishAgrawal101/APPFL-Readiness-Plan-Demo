@@ -1,0 +1,65 @@
+{
+  "description": {
+    "name": "CLL progression-free survival on first-line therapy",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subject",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "ighv_unmutated",
+        "type": "binary",
+        "role": "feature",
+        "description": "IGHV status, all samples sequenced at one reference lab."
+      },
+      {
+        "name": "del17p",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "b2m",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rai_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "pfs_months",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "progressed_or_died",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Progression is common in this cohort - just under half of patients progressed or died within follow-up. Dataset locked after full SDV; every field populated."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "data_distribution_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "description": {
+    "name": "Unsupervised phenotyping of macular OCT B-scans",
+    "task": "unsupervised",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "scan_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "oct_bscan",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "axial_length",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Zeiss Cirrus 5000 at all three centres, identical 512x128 macular cube. Includes eyes with an absent foveal pit (foveal hypoplasia), which are of particular interest."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "data_distribution_plot"
+    ]
+  }
+}

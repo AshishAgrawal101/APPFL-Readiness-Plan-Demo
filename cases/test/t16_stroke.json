@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Stroke prediction",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "avg_glucose_level",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature",
+        "description": "N/A for some patients"
+      },
+      {
+        "name": "hypertension",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "heart_disease",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "smoking_status",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "stroke",
+        "type": "binary",
+        "role": "target",
+        "description": "Strokes are uncommon, about 5% of patients"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

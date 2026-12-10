@@ -1,0 +1,56 @@
+{
+  "description": {
+    "name": "Single-cell immune states in latent TB",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "cell_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "donor",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "umap1",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "umap2",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ifng_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cd4_adt",
+        "type": "numeric",
+        "role": "feature",
+        "description": "CITE-seq antibody tag; panel added partway through, so earlier donors lack it"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

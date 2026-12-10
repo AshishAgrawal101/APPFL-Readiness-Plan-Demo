@@ -1,0 +1,58 @@
+{
+  "description": {
+    "name": "Primary care teledermatology lesion triage",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "photo_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "lesion_photo",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "body_site",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "diagnosis",
+        "type": "categorical",
+        "role": "target",
+        "description": "Benign naevus / seborrhoeic keratosis / BCC / SCC / melanoma"
+      }
+    ],
+    "notes": "Photos taken on whatever smartphone the GP practice owns (iPhone, Samsung, Motorola), some with dermatoscope attachments. Melanoma makes up about 2% of photos."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

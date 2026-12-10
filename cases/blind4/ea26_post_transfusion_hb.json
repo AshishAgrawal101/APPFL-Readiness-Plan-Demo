@@ -1,0 +1,60 @@
+{
+  "description": {
+    "name": "Haemoglobin increment after single-unit RBC transfusion",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "tx_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "pre_hb",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "weight_kg",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "unit_age_days",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bleeding",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hb_increment",
+        "type": "numeric",
+        "role": "target",
+        "description": "g/L, 24h post"
+      }
+    ],
+    "notes": "All FBCs processed in the central pathology lab on one Sysmex XN line. Wards across 3 hospitals."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

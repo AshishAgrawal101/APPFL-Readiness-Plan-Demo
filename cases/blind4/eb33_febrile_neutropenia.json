@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Febrile neutropenia in cycle 1 of adjuvant chemotherapy",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "regimen",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "gcsf_prophylaxis",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "anc_day8",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Day-8 ANC; 30 of 200 patients had no day-8 blood count."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fn_cycle1",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Seven FN episodes in 200 patients (3.5%)."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

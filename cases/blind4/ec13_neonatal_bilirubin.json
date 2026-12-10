@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Predicting serum bilirubin from transcutaneous readings in newborns",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "baby_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_hours",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "gest_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tcb_umol",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Transcutaneous bilirubin at sternum"
+      },
+      {
+        "name": "ethnicity",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "breastfed",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "tsb_umol",
+        "type": "numeric",
+        "role": "target",
+        "description": "Lab total serum bilirubin within 2 h of TcB"
+      }
+    ],
+    "notes": "TcB taken with Draeger JM-105 meters on two postnatal wards and Philips BiliChek on the others; the labs also differ (diazo on Abbott vs. Roche)."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

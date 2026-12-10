@@ -1,0 +1,354 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Diabetes 130-US hospitals readmission",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "class_imbalance",
+    "class_distribution",
+    "num_classes",
+    "outlier_proportion",
+    "overall_sparsity",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "class_imbalance": 0.05,
+      "class_distribution": {
+        "0": 118,
+        "1": 147,
+        "2": 135
+      },
+      "num_classes": 3,
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.17
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.87,
+      "class_imbalance": 0.17,
+      "class_distribution": {
+        "2": 116,
+        "0": 55,
+        "1": 79
+      },
+      "num_classes": 3,
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.14
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.99,
+      "class_imbalance": 0.39,
+      "class_distribution": {
+        "2": 57,
+        "1": 61,
+        "0": 2
+      },
+      "num_classes": 3,
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.14
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "class_imbalance": 0.06,
+      "class_distribution": {
+        "2": 19,
+        "0": 18,
+        "1": 23
+      },
+      "num_classes": 3,
+      "outlier_proportion": 0.02,
+      "overall_sparsity": 0.19
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "class_imbalance",
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "class_imbalance": {
+        "imbalance_degree": 0.1093
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "race": 1.0,
+          "gender": 1.0,
+          "age_bracket": 1.0,
+          "admission_type": 1.0,
+          "time_in_hospital": 1.0,
+          "num_lab_procedures": 1.0,
+          "num_medications": 1.0,
+          "insulin": 1.0,
+          "metformin": 1.0,
+          "a1c_result": 1.0,
+          "readmitted": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1045,
+        "pair": "time_in_hospital ~ num_lab_procedures"
+      },
+      "outliers": {
+        "overall": 0.0,
+        "by_column": {
+          "race": 0.0,
+          "gender": 0.0,
+          "age_bracket": 0.0,
+          "admission_type": 0.0,
+          "time_in_hospital": 0.0,
+          "num_lab_procedures": 0.0,
+          "num_medications": 0.0,
+          "insulin": 0.0,
+          "metformin": 0.0,
+          "a1c_result": 0.0,
+          "readmitted": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1401,
+        "most_skewed": "time_in_hospital",
+        "by_column": {
+          "time_in_hospital": 0.1401,
+          "num_lab_procedures": 0.0904,
+          "num_medications": 0.0912
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "class_imbalance": {
+        "imbalance_degree": 1.2129
+      },
+      "completeness": {
+        "overall": 0.8778,
+        "by_column": {
+          "race": 0.864,
+          "gender": 0.876,
+          "age_bracket": 0.88,
+          "admission_type": 0.884,
+          "time_in_hospital": 0.884,
+          "num_lab_procedures": 0.832,
+          "num_medications": 0.848,
+          "insulin": 0.864,
+          "metformin": 0.884,
+          "a1c_result": 0.84,
+          "readmitted": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1743,
+        "pair": "age_bracket ~ insulin"
+      },
+      "outliers": {
+        "overall": 0.0021,
+        "by_column": {
+          "race": 0.0,
+          "gender": 0.0,
+          "age_bracket": 0.0,
+          "admission_type": 0.0,
+          "time_in_hospital": 0.009,
+          "num_lab_procedures": 0.0144,
+          "num_medications": 0.0,
+          "insulin": 0.0,
+          "metformin": 0.0,
+          "a1c_result": 0.0,
+          "readmitted": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.2046,
+        "most_skewed": "time_in_hospital",
+        "by_column": {
+          "time_in_hospital": 0.2046,
+          "num_lab_procedures": 0.0312,
+          "num_medications": 0.0944
+        }
+      },
+      "flags": [
+        "12.2% of values missing"
+      ]
+    },
+    "hospital_c": {
+      "class_imbalance": {
+        "imbalance_degree": 0.8242
+      },
+      "completeness": {
+        "overall": 0.9879,
+        "by_column": {
+          "race": 0.9917,
+          "gender": 0.975,
+          "age_bracket": 1.0,
+          "admission_type": 0.975,
+          "time_in_hospital": 0.9917,
+          "num_lab_procedures": 0.975,
+          "num_medications": 0.975,
+          "insulin": 0.9917,
+          "metformin": 1.0,
+          "a1c_result": 0.9917,
+          "readmitted": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.05
+      },
+      "duplicity_by_features": {
+        "count": 6,
+        "rate": 0.05
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2193,
+        "pair": "age_bracket ~ num_lab_procedures"
+      },
+      "outliers": {
+        "overall": 0.0008,
+        "by_column": {
+          "race": 0.0,
+          "gender": 0.0,
+          "age_bracket": 0.0,
+          "admission_type": 0.0,
+          "time_in_hospital": 0.0,
+          "num_lab_procedures": 0.0,
+          "num_medications": 0.0085,
+          "insulin": 0.0,
+          "metformin": 0.0,
+          "a1c_result": 0.0,
+          "readmitted": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.3525,
+        "most_skewed": "time_in_hospital",
+        "by_column": {
+          "time_in_hospital": -0.3525,
+          "num_lab_procedures": 0.0246,
+          "num_medications": -0.1189
+        }
+      },
+      "flags": [
+        "1.2% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "class_imbalance": {
+        "imbalance_degree": 1.0764
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "race": 1.0,
+          "gender": 1.0,
+          "age_bracket": 1.0,
+          "admission_type": 1.0,
+          "time_in_hospital": 1.0,
+          "num_lab_procedures": 1.0,
+          "num_medications": 1.0,
+          "insulin": 1.0,
+          "metformin": 1.0,
+          "a1c_result": 1.0,
+          "readmitted": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2537,
+        "pair": "admission_type ~ a1c_result"
+      },
+      "outliers": {
+        "overall": 0.0167,
+        "by_column": {
+          "race": 0.0,
+          "gender": 0.0,
+          "age_bracket": 0.0,
+          "admission_type": 0.0,
+          "time_in_hospital": 0.05,
+          "num_lab_procedures": 0.0667,
+          "num_medications": 0.0667,
+          "insulin": 0.0,
+          "metformin": 0.0,
+          "a1c_result": 0.0,
+          "readmitted": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.3151,
+        "most_skewed": "num_lab_procedures",
+        "by_column": {
+          "time_in_hospital": 4.2625,
+          "num_lab_procedures": 4.3151,
+          "num_medications": 4.3106
+        }
+      },
+      "flags": [
+        "num_lab_procedures has skewness 4.3"
+      ]
+    }
+  },
+  "client_failures": {}
+}

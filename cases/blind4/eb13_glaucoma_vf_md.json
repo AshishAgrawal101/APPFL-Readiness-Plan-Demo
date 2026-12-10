@@ -1,0 +1,58 @@
+{
+  "description": {
+    "name": "Glaucoma: visual field mean deviation from OCT and clinical data",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "eye",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "rnfl_global_um",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Global peripapillary RNFL. OCT wasn't performed at the baseline visit in roughly one eye in six, so blank."
+      },
+      {
+        "name": "iop",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cup_disc_ratio",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "vf_md_db",
+        "type": "numeric",
+        "role": "target",
+        "description": "Humphrey 24-2 mean deviation (dB)."
+      }
+    ],
+    "notes": "Visual fields done on Humphrey HFA3, SITA Standard 24-2, at every site."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

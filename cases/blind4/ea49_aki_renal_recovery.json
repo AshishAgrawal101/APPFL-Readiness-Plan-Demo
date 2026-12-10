@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Time to renal recovery after ICU AKI",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "kdigo_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_egfr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sepsis",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "nephrotoxin",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "recovered",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Recovery in 61%. Patients with no pre-admission baseline creatinine were excluded at cohort build, leaving a fully observed dataset."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "data_distribution_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

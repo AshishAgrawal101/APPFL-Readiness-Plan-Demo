@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "28-day mortality in ED sepsis",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "enc",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "qsofa",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lactate",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not every patient had a lactate drawn"
+      },
+      {
+        "name": "wbc",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "abx_within_1h",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "death_28d",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Mortality is high in this cohort (about 28%)."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

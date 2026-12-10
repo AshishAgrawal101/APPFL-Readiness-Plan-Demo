@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Monthly migraine days after preventive initiation",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subject_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "baseline_mmd",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "preventive_class",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "aura",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hit6",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mmd_month3",
+        "type": "numeric",
+        "role": "target",
+        "description": "Monthly migraine days in month 3 from e-diary; days without a diary entry are not counted and not imputed"
+      }
+    ],
+    "notes": "Headache clinic registry. Diary adherence was patchy, so a chunk of participant-months are incomplete."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

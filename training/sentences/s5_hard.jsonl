@@ -1,0 +1,400 @@
+{"text": "Resting heart rate values were missing for some patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No resting heart rate values were missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum lactate values were missing for some patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No serum lactate values were missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "TSH values were missing for some patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No TSH values were missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Systolic blood pressure values were missing for some patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No systolic blood pressure values were missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "EGFR values were missing for some patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No eGFR values were missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Haemoglobin values were missing for some patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No haemoglobin values were missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "High-sensitivity troponin values were missing for some patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No high-sensitivity troponin values were missing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum sodium was not recorded at every visit.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum sodium was recorded at every visit without exception.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "NT-proBNP was not recorded at every visit.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "NT-proBNP was recorded at every visit without exception.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Systolic blood pressure was not recorded at every visit.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Systolic blood pressure was recorded at every visit without exception.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Procalcitonin was not recorded at every visit.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Procalcitonin was recorded at every visit without exception.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "NIHSS score was not recorded at every visit.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "NIHSS score was recorded at every visit without exception.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "BMI was not recorded at every visit.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "BMI was recorded at every visit without exception.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Smoking status was not recorded at every visit.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Smoking status was recorded at every visit without exception.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing total bilirubin values were imputed centrally before the data were released.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing total bilirubin values were left as they are and have not been imputed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing INR values were imputed centrally before the data were released.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing INR values were left as they are and have not been imputed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing eGFR values were imputed centrally before the data were released.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing eGFR values were left as they are and have not been imputed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing LDL cholesterol values were imputed centrally before the data were released.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing LDL cholesterol values were left as they are and have not been imputed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing smoking status values were imputed centrally before the data were released.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing smoking status values were left as they are and have not been imputed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing PSA values were imputed centrally before the data were released.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing PSA values were left as they are and have not been imputed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing systolic blood pressure values were imputed centrally before the data were released.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing systolic blood pressure values were left as they are and have not been imputed.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Creatinine is an optional field on the case report form.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Creatinine was an optional field but was made mandatory before the first patient was enrolled.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CRP is an optional field on the case report form.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CRP was an optional field but was made mandatory before the first patient was enrolled.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ferritin is an optional field on the case report form.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ferritin was an optional field but was made mandatory before the first patient was enrolled.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Systolic blood pressure is an optional field on the case report form.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Systolic blood pressure was an optional field but was made mandatory before the first patient was enrolled.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "TSH is an optional field on the case report form.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "TSH was an optional field but was made mandatory before the first patient was enrolled.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "PSA is an optional field on the case report form.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "PSA was an optional field but was made mandatory before the first patient was enrolled.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ferritin is only measured when clinically indicated.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ferritin is measured for every patient at admission as part of the protocol.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "BMI is only measured when clinically indicated.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "BMI is measured for every patient at admission as part of the protocol.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Alcohol units per week is only measured when clinically indicated.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Alcohol units per week is measured for every patient at admission as part of the protocol.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Left ventricular ejection fraction is only measured when clinically indicated.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Left ventricular ejection fraction is measured for every patient at admission as part of the protocol.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Birth weight is only measured when clinically indicated.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Birth weight is measured for every patient at admission as part of the protocol.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "INR is only measured when clinically indicated.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "INR is measured for every patient at admission as part of the protocol.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum lactate is rarely missing, under 2% of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum lactate is never missing in this extract.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Haemoglobin is rarely missing, under 2% of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Haemoglobin is never missing in this extract.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CRP is rarely missing, under 2% of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CRP is never missing in this extract.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Creatinine is rarely missing, under 2% of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Creatinine is never missing in this extract.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gestational age is rarely missing, under 2% of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gestational age is never missing in this extract.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Height is rarely missing, under 2% of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Height is never missing in this extract.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If high-sensitivity troponin is missing, the form flags it and the record cannot be saved until it is entered.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If high-sensitivity troponin is missing, the cell is simply left blank in the export.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If NT-proBNP is missing, the form flags it and the record cannot be saved until it is entered.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If NT-proBNP is missing, the cell is simply left blank in the export.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If creatinine is missing, the form flags it and the record cannot be saved until it is entered.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If creatinine is missing, the cell is simply left blank in the export.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If pain score is missing, the form flags it and the record cannot be saved until it is entered.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If pain score is missing, the cell is simply left blank in the export.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If serum sodium is missing, the form flags it and the record cannot be saved until it is entered.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If serum sodium is missing, the cell is simply left blank in the export.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If PSA is missing, the form flags it and the record cannot be saved until it is entered.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If PSA is missing, the cell is simply left blank in the export.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "A blank alcohol units per week field means the test was not done.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No alcohol units per week fields were left blank; the test was done for everyone.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "A blank eGFR field means the test was not done.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No eGFR fields were left blank; the test was done for everyone.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "A blank creatinine field means the test was not done.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No creatinine fields were left blank; the test was done for everyone.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "A blank systolic blood pressure field means the test was not done.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No systolic blood pressure fields were left blank; the test was done for everyone.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "A blank PSA field means the test was not done.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "No PSA fields were left blank; the test was done for everyone.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was NIHSS score captured for every patient? Yes, completeness was 100%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was NIHSS score captured for every patient? No, roughly 15% have no value.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was FEV1 captured for every patient? Yes, completeness was 100%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was FEV1 captured for every patient? No, roughly 15% have no value.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was haemoglobin captured for every patient? Yes, completeness was 100%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was haemoglobin captured for every patient? No, roughly 15% have no value.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was total bilirubin captured for every patient? Yes, completeness was 100%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was total bilirubin captured for every patient? No, roughly 15% have no value.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was resting heart rate captured for every patient? Yes, completeness was 100%.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Was resting heart rate captured for every patient? No, roughly 15% have no value.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Glasgow Coma Scale: gaps were filled by multiple imputation at the coordinating centre, so the released file has no empty cells.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Glasgow Coma Scale: about 8% of entries are empty; imputation is left to each analysis team.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "NT-proBNP: gaps were filled by multiple imputation at the coordinating centre, so the released file has no empty cells.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "NT-proBNP: about 8% of entries are empty; imputation is left to each analysis team.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum sodium: gaps were filled by multiple imputation at the coordinating centre, so the released file has no empty cells.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum sodium: about 8% of entries are empty; imputation is left to each analysis team.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gestational age: gaps were filled by multiple imputation at the coordinating centre, so the released file has no empty cells.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Gestational age: about 8% of entries are empty; imputation is left to each analysis team.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "LDL cholesterol: gaps were filled by multiple imputation at the coordinating centre, so the released file has no empty cells.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "LDL cholesterol: about 8% of entries are empty; imputation is left to each analysis team.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for height is 0 for every row in this release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for height is 1 for about a tenth of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for LDL cholesterol is 0 for every row in this release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for LDL cholesterol is 1 for about a tenth of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for smoking status is 0 for every row in this release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for smoking status is 1 for about a tenth of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for creatinine is 0 for every row in this release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The missingness indicator for creatinine is 1 for about a tenth of rows.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of missed outpatient appointments in the prior year, counted from the booking system.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of missed outpatient appointments in the prior year; not available for patients registered less than a year ago.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missed doses of anticoagulant during admission, as a count.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missed doses of anticoagulant during admission; this count was not collected at the start of the study and is empty for early patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing teeth, counted at the dental examination.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing teeth, counted at the dental examination; left blank when no dental examination took place.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pedal pulses: present or absent on examination.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pedal pulses: present or absent on examination; not documented for a number of patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Bowel sounds coded as absent, reduced or normal.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Bowel sounds coded as absent, reduced or normal, with no entry where the abdomen was not examined.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Absent fetal movements reported by the mother at triage (yes/no).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Absent fetal movements reported at triage (yes/no); the question was skipped for some women.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing limb or digit (congenital anomaly flag).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing limb or digit flag; unrecorded at births outside the main delivery suite.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pupillary light reflex absent or present.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pupillary light reflex absent or present; often not charted for sedated patients.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Missing persons reports were not linked to this dataset.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Records with missing discharge dates were kept in the dataset.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of school days missed due to asthma in the last term.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Number of school days missed due to asthma in the last term; unknown for children who were home-schooled.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Completeness was checked by the data manager and every required variable is filled in.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Completeness was checked by the data manager and several required variables still have gaps.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fields marked optional in the original form were all completed for every patient in this cohort.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fields marked optional in the original form were completed only by some sites.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Date of last menstrual period; women who could not recall it have no date.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Date of last menstrual period, confirmed by early ultrasound for every pregnancy.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ethnicity is self-reported, and patients could decline to answer.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ethnicity is self-reported; every patient answered, including 'prefer not to say' as a category.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Venous thromboembolism occurred in 4% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Venous thromboembolism occurred in 6% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "C. difficile infection occurred in 5% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "C. difficile infection occurred in 5.5% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ventilator-associated pneumonia occurred in 1 in 22 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ventilator-associated pneumonia occurred in 1 in 18 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Neonatal death occurred in 45 per 1,000 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Neonatal death occurred in 55 per 1,000 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Anaphylaxis occurred in 3 of 70 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Anaphylaxis occurred in 4 of 70 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Medication-related death occurred in 2.5% of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Medication-related death occurred in 7 per 100 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "30-day readmission occurred in 0.8% of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "30-day readmission occurred in 12% of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Post-operative stroke occurred in 1 in 40 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Post-operative stroke occurred in 1 in 10 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hospital-acquired pressure ulcer occurred in 12 per 1,000 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Hospital-acquired pressure ulcer occurred in 9 of 120 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fall with injury occurred in 4.9% of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Fall with injury occurred in 1 in 15 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Post-operative delirium occurred in 1 in 25 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Post-operative delirium occurred in 8% of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Surgical site infection occurred in 5 of 120 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Surgical site infection occurred in 1 in 12 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Stillbirth occurred in 3 per 100 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Stillbirth occurred in 60 per 1,000 of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Unplanned ICU transfer occurred in under 1% of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Unplanned ICU transfer occurred in about a fifth of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "In-hospital cardiac arrest occurred in 1 in 200 of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "In-hospital cardiac arrest occurred in 6.2% of patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior venous thromboembolism, a rare event seen in 2% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Prior venous thromboembolism, a rare event seen in 2% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior spinal cord injury after surgery, a rare event seen in 2% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Prior spinal cord injury after surgery, a rare event seen in 2% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior post-operative delirium, a rare event seen in 2% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Prior post-operative delirium, a rare event seen in 2% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior severe hypoglycaemia, a rare event seen in 2% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Prior severe hypoglycaemia, a rare event seen in 2% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior 30-day mortality, a rare event seen in 2% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Prior 30-day mortality, a rare event seen in 2% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Prior anaphylaxis, a rare event seen in 2% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Prior anaphylaxis, a rare event seen in 2% of patients.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Severe hypoglycaemia was uncommon in this cohort (3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Severe hypoglycaemia was not uncommon in this cohort (14%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Surgical site infection was uncommon in this cohort (3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Surgical site infection was not uncommon in this cohort (14%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Stillbirth was uncommon in this cohort (3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Stillbirth was not uncommon in this cohort (14%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Post-operative stroke was uncommon in this cohort (3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Post-operative stroke was not uncommon in this cohort (14%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ventilator-associated pneumonia was uncommon in this cohort (3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Ventilator-associated pneumonia was not uncommon in this cohort (14%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sepsis was uncommon in this cohort (3%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Sepsis was not uncommon in this cohort (14%).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patients with rare genetic variants were excluded; the outcome, in-hospital cardiac arrest, occurred in 18% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patients with genetic variants were excluded; the outcome, in-hospital cardiac arrest, is rare and occurred in 1.5% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Patients with rare genetic variants were excluded; the outcome, venous thromboembolism, occurred in 18% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patients with genetic variants were excluded; the outcome, venous thromboembolism, is rare and occurred in 1.5% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Patients with rare genetic variants were excluded; the outcome, anastomotic leak, occurred in 18% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patients with genetic variants were excluded; the outcome, anastomotic leak, is rare and occurred in 1.5% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Patients with rare genetic variants were excluded; the outcome, unplanned ICU transfer, occurred in 18% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patients with genetic variants were excluded; the outcome, unplanned ICU transfer, is rare and occurred in 1.5% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Patients with rare genetic variants were excluded; the outcome, post-operative delirium, occurred in 18% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patients with genetic variants were excluded; the outcome, post-operative delirium, is rare and occurred in 1.5% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Patients with rare genetic variants were excluded; the outcome, stillbirth, occurred in 18% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Patients with genetic variants were excluded; the outcome, stillbirth, is rare and occurred in 1.5% of admissions.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Rarely, a patient had two admissions on the same day; these were merged.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rarely, a patient died within 30 days; the primary outcome is 30-day mortality.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The cohort includes many patients with rare diseases, and readmission, the outcome, affected about a quarter of them.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The cohort includes few patients with rare diseases, and readmission, the outcome, affected about 1 in 30 of them.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Seizure within 72 hours. Event counts are low, about 1 in 50 neonates.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Seizure within 72 hours. Event counts are reasonable, about 1 in 9 neonates.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare blood group (yes/no), present in 3% of donors.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Transfusion reaction (yes/no), present in 3% of transfusions.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Rare earth contrast agents were not used; the outcome is contrast nephropathy, seen in 11% of scans.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome, contrast nephropathy, was a rare complication, seen in 0.5% of scans.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive class: in-hospital death. Positives make up 5% of rows.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Positive class: in-hospital death. Positives make up 15% of rows.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Event rate is low single digits (about 2%), so the classes are highly imbalanced.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Event rate is about 30%, so the classes are only mildly imbalanced.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Is the outcome rare? Yes, only 37 events among 1,500 patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Is the outcome rare? No, 370 events among 1,500 patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rarely recorded lab tests were dropped; the outcome, sepsis, occurred in 9% of stays.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome, sepsis, occurred in 9 of every 400 stays.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Sites used MRI scanners from different vendors: Siemens at two hospitals and GE at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its MRI scanner vendor; every site reports Siemens.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used CT scanners from different vendors: Philips at two hospitals and Canon at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its CT scanner vendor; every site reports Philips.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used pulse oximeters from different vendors: Masimo at two hospitals and Nellcor at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its pulse oximeter vendor; every site reports Masimo.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used ECG machines from different vendors: GE at two hospitals and Philips at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its ECG machine vendor; every site reports GE.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used chemistry analysers from different vendors: Roche at two hospitals and Abbott at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its chemistry analyser vendor; every site reports Roche.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used ultrasound machines from different vendors: Philips at two hospitals and Samsung at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its ultrasound machine vendor; every site reports Philips.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used spirometers from different vendors: Vyaire at two hospitals and ndd at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its spirometer vendor; every site reports Vyaire.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used blood gas analysers from different vendors: Radiometer at two hospitals and Siemens at the others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site lists its blood gas analyser vendor; every site reports Radiometer.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum creatinine is reported in mg/dL at some hospitals and in umol/L at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Serum creatinine was reported in mg/dL at some hospitals and in umol/L at others, but all values were converted to umol/L before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Fasting glucose is reported in mg/dL at some hospitals and in mmol/L at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Fasting glucose was reported in mg/dL at some hospitals and in mmol/L at others, but all values were converted to mmol/L before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Total cholesterol is reported in mg/dL at some hospitals and in mmol/L at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Total cholesterol was reported in mg/dL at some hospitals and in mmol/L at others, but all values were converted to mmol/L before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Haemoglobin is reported in g/dL at some hospitals and in g/L at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Haemoglobin was reported in g/dL at some hospitals and in g/L at others, but all values were converted to g/L before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Serum calcium is reported in mg/dL at some hospitals and in mmol/L at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Serum calcium was reported in mg/dL at some hospitals and in mmol/L at others, but all values were converted to mmol/L before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Body weight is reported in pounds at some hospitals and in kilograms at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Body weight was reported in pounds at some hospitals and in kilograms at others, but all values were converted to kilograms before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Temperature is reported in Fahrenheit at some hospitals and in Celsius at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Temperature was reported in Fahrenheit at some hospitals and in Celsius at others, but all values were converted to Celsius before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site ran its own troponin assay.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site ran its own troponin assay, recalibrated to a shared reference standard before pooling.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site ran its own vitamin D assay.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site ran its own vitamin D assay, recalibrated to a shared reference standard before pooling.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site ran its own ferritin assay.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site ran its own ferritin assay, recalibrated to a shared reference standard before pooling.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site ran its own anti-TPO antibody assay.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site ran its own anti-TPO antibody assay, recalibrated to a shared reference standard before pooling.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site ran its own NT-proBNP assay.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site ran its own NT-proBNP assay, recalibrated to a shared reference standard before pooling.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site ran its own cortisol assay.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Each site ran its own cortisol assay, recalibrated to a shared reference standard before pooling.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "HbA1c samples were analysed at each hospital's local laboratory with different kits.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "HbA1c samples were shipped to and analysed at one central laboratory.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "lipid panel samples were analysed at each hospital's local laboratory with different kits.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "lipid panel samples were shipped to and analysed at one central laboratory.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "PSA samples were analysed at each hospital's local laboratory with different kits.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "PSA samples were shipped to and analysed at one central laboratory.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "CRP samples were analysed at each hospital's local laboratory with different kits.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "CRP samples were shipped to and analysed at one central laboratory.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "vitamin B12 samples were analysed at each hospital's local laboratory with different kits.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "vitamin B12 samples were shipped to and analysed at one central laboratory.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites differ in enrolment: the largest hospital contributed 60% of patients, and blood pressure was measured the same way everywhere.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites differ in how blood pressure was measured: the largest hospital used one method and the others used another.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Sites differ in enrolment: the largest hospital contributed 60% of patients, and ejection fraction was measured the same way everywhere.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites differ in how ejection fraction was measured: the largest hospital used one method and the others used another.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Sites differ in enrolment: the largest hospital contributed 60% of patients, and grip strength was measured the same way everywhere.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites differ in how grip strength was measured: the largest hospital used one method and the others used another.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Sites differ in enrolment: the largest hospital contributed 60% of patients, and body temperature was measured the same way everywhere.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites differ in how body temperature was measured: the largest hospital used one method and the others used another.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Sites used different versions of the MoCA (version 7.1 at some, version 8.1 at others).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All sites used the same version of the MoCA (version 7.1).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used different versions of the EQ-5D (3L at some, 5L at others).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All sites used the same version of the EQ-5D (3L).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used different versions of the Braden scale (original at some, modified at others).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All sites used the same version of the Braden scale (original).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used different versions of the Edinburgh Postnatal Depression Scale (English at some, translated, locally validated at others).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All sites used the same version of the Edinburgh Postnatal Depression Scale (English).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites used different versions of the Barthel Index (10-item at some, 20-point at others).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "All sites used the same version of the Barthel Index (10-item).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Diagnoses were coded in ICD-10 at most sites and ICD-9 at two older sites.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Diagnoses were coded in ICD-10 at most sites and ICD-9 at two older sites, then mapped to ICD-10 centrally before release.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Procedures are coded with OPCS-4 at the UK hospitals and CPT at the US hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Procedures are coded with CPT at every participating hospital.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Histology slides were stained with different H&E protocols in each pathology lab.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Histology slides from all sites were re-stained centrally with one H&E protocol.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Tumour volume from automatic segmentation; sites ran different software versions.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Tumour volume from automatic segmentation; every site ran the same software version.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Abnormal flag for potassium uses each lab's own reference range, so the cut-off differs between hospitals.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Abnormal flag for potassium uses one shared reference range applied to all hospitals.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "If a site had used a different ECG device it would be listed here; none did.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Where a site used a different ECG device it is listed here: Site C used a handheld recorder.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Hospitals differ in case mix and in their readmission rates, not in how variables were measured.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Hospitals differ in how readmission was ascertained: some used linked records and some used patient recall.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Blood pressure was taken with an automated cuff at three sites and a manual sphygmomanometer at two.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Blood pressure was taken with the same automated cuff model at all five sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Mammographic density read by radiologists using BI-RADS 4th edition at some centres and 5th edition at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Mammographic density read by radiologists using BI-RADS 5th edition at every centre.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "PET SUVmax; sites used different reconstruction protocols, harmonised with EARL calibration before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "PET SUVmax; sites used different reconstruction protocols and no harmonisation was applied.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Sites vary in size from 40 to 900 patients.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sites vary in sampling protocol: fasting samples at some, random samples at others.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Gait speed timed over 4 metres at some sites and 6 metres at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Gait speed timed over 4 metres at every site.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pain score on a 0-10 numeric scale at all clinics.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Pain score on a 0-10 numeric scale at some clinics and a 0-100 visual analogue scale at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Lactate was not measured at two sites and was measured with different analysers at the rest.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Lactate was measured at every site with the same analyser model.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Delirium (CAM-ICU at some sites, 4AT at others) occurred in 4% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 1}
+{"text": "Delirium assessed with CAM-ICU at every site occurred in 24% of patients.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Vaccination status is optional at sites that use the older form, and cerebral palsy, the outcome, is rare at 0.3%.", "where": "notes", "missing_values": 1, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Vaccination status is mandatory on every form, and the outcome affects 1 in 6 children.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cholesterol in mmol/L at the European sites and mg/dL at the US sites; left blank when not drawn.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Cholesterol in mmol/L everywhere after central conversion; drawn for every participant.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Some wards did not use the electronic early-warning chart, so their vital signs are absent from the file.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "All wards used the electronic early-warning chart, so their vital signs are present in the file.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Antenatal visits attended; a count, where zero means the woman attended none.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Antenatal visits attended; a count, left empty where the antenatal record could not be traced.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Infarct absent on follow-up CT (yes/no).", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Infarct absent on follow-up CT (yes/no); no value where follow-up CT was never done.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Questionnaires were returned by every participant and no item was skipped.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Questionnaires were returned by most participants, and skipped items were not chased.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Allergy status: 'none known' is recorded explicitly rather than left empty.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Allergy status: when no allergy was known, the field was usually left empty.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data entry errors were corrected; there was no loss of follow-up data.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Data entry errors were corrected, but follow-up data were lost for patients who moved away.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cotinine level, measured only in the subsample who consented to extra bloods.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Cotinine level, measured in every participant at baseline.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Would missing smoking data be a problem? It does not arise here, since the field is complete.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Would missing smoking data be a problem? Possibly, since a third of records lack it.", "where": "notes", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Last recorded weight; carried forward from the prior visit and never blank.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Last recorded weight; blank for patients never weighed during the admission.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Maternal death, the primary outcome, occurred in 11 of 4,000 deliveries.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Caesarean delivery, the primary outcome, occurred in 1,100 of 4,000 deliveries.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Postpartum haemorrhage requiring transfusion: 1 in 20 births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Postpartum haemorrhage of any volume: 1 in 5 births.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "The outcome is death by day 90; this happened to only a handful of children (0.6%).", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "The outcome is discharge by day 90; this happened for nearly all children (97%).", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Adverse events were rare overall, but the study outcome, hospitalisation, occurred in 22% of participants.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Adverse events were common overall, but the study outcome, hospitalisation, occurred in only 2% of participants.", "where": "notes", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Wound dehiscence was seen in 6 of 100 operations.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Wound dehiscence was seen in 4 of 100 operations.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Retinal detachment after surgery, an infrequent outcome (about 1 in 150 eyes).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Raised eye pressure after surgery, a frequent outcome (about 1 in 3 eyes).", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Rare variant carrier status (yes/no); only 1% of participants carry it.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Incident dementia (yes/no); only 1% of participants developed it.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 0}
+{"text": "Each site entered data into its own copy of the same REDCap project with identical field definitions.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Each site entered data into its own database with its own field definitions and units.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Body temperature measured by tympanic thermometer at some hospitals and by axillary thermometer at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Body temperature measured by tympanic thermometer at every hospital.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Visual acuity recorded in Snellen fractions at some clinics and logMAR at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Visual acuity recorded in Snellen fractions at some clinics and logMAR at others, all converted to logMAR before sharing.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Bone density from DXA scanners made by Hologic at two centres and Lunar at the third.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Bone density from DXA scanners made by Hologic at all three centres.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Ki-67 index scored by eye at some labs and by digital image analysis at others.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Ki-67 index scored by digital image analysis at every lab using one shared pipeline.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Participating hospitals differ in the number of beds and in teaching status.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Participating hospitals differ in which troponin cut-off defines myocardial infarction.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Oxygen saturation from finger probes of several brands across sites.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Oxygen saturation from finger probes of one brand supplied to every site by the sponsor.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Faecal calprotectin measured with ELISA at one site and a rapid lateral-flow kit at another.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Faecal calprotectin measured with ELISA at one site and a rapid kit at another; results were cross-calibrated to a common scale before release.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Sleep duration from wrist actigraphy; device firmware differed by site.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Sleep duration from wrist actigraphy; all devices ran the same firmware.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Is the measurement method the same everywhere? Yes, one protocol and one device type were used at all hospitals.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Is the measurement method the same everywhere? No, two hospitals used an older protocol.", "where": "notes", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Haemoglobin is not available at the rural site and is measured on different analysers elsewhere.", "where": "feature_column", "missing_values": 1, "rare_outcome": 0, "site_measurement_diff": 1}
+{"text": "Haemoglobin is available at every site and measured on the same analyser model.", "where": "feature_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}
+{"text": "Surgical mortality (3%), ascertained from death registry at some sites and hospital notes at others.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 1, "site_measurement_diff": 1}
+{"text": "Surgical mortality (13%), ascertained from the national death registry at every site.", "where": "outcome_column", "missing_values": 0, "rare_outcome": 0, "site_measurement_diff": 0}

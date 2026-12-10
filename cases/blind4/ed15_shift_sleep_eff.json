@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Sleep efficiency in rotating-shift nurses (actigraphy)",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "nurse_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "night_shifts_week",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "caffeine_mg",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "commute_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "light_exposure_lux",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Only captured on nights the watch was worn; off-wrist nights have no value"
+      },
+      {
+        "name": "sleep_efficiency",
+        "type": "numeric",
+        "role": "target",
+        "description": "%, from Actiwatch Spectrum"
+      }
+    ],
+    "notes": "Same Actiwatch Spectrum model and scoring algorithm at all three hospitals."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

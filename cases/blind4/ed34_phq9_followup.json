@@ -1,0 +1,61 @@
+{
+  "description": {
+    "name": "PHQ-9 at 3 months after primary care depression diagnosis",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "phq9_baseline",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "antidepressant",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "talking_therapy_referral",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "practice",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "phq9_3m",
+        "type": "numeric",
+        "role": "target",
+        "description": "Some patients never returned the 3-month questionnaire"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

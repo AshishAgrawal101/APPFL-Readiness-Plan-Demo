@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Pathological complete response after neoadjuvant chemotherapy",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "er_status",
+        "type": "categorical",
+        "role": "feature",
+        "description": "ER negative / low / positive. 'Absent' staining recorded as negative."
+      },
+      {
+        "name": "her2",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "ki67_pct",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Scored only if core biopsy tissue was sufficient; about 25% have no value."
+      },
+      {
+        "name": "t_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "grade",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "pcr",
+        "type": "binary",
+        "role": "target",
+        "description": "ypT0/is ypN0."
+      }
+    ],
+    "notes": "pCR rate 28% overall."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

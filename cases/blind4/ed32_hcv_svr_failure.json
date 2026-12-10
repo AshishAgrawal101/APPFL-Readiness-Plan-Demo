@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Relapse after DAA therapy for hepatitis C",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "baseline_rna_log",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cirrhosis",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "genotype",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Genotyping not done for most patients once pangenotypic regimens were adopted"
+      },
+      {
+        "name": "regimen",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "pwid",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "no_svr12",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Treatment failure ~3%. HCV RNA quantified with Abbott RealTime at university sites and Roche COBAS TaqMan at community clinics."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

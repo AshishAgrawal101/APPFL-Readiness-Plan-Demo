@@ -1,0 +1,54 @@
+{
+  "description": {
+    "name": "ICU length of stay",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "apache_score",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ventilated",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "admit_source",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "los_days",
+        "type": "numeric",
+        "role": "target",
+        "description": "ICU length of stay in days"
+      }
+    ]
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

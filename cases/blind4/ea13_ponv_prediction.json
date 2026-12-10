@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Post-operative nausea and vomiting in day-case anaesthesia",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "case_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "female",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "nonsmoker",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "prior_ponv",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "mh_susceptible",
+        "type": "binary",
+        "role": "feature",
+        "description": "Malignant hyperthermia susceptibility - very rare, 6 patients in the whole set; TIVA used"
+      },
+      {
+        "name": "volatile",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "opioid_mme",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ponv_24h",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "PONV is frequent here, about 30% of cases. Complete extraction from the anaesthesia record; no blank fields."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

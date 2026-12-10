@@ -1,0 +1,65 @@
+{
+  "description": {
+    "name": "BMI z-score at age 11 from preschool growth",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "child",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "bmi_z_age4",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi_z_age5",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "maternal_bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "screen_time_h",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "deprivation_decile",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "bmi_z_age11",
+        "type": "numeric",
+        "role": "target",
+        "description": "UK90 reference"
+      }
+    ],
+    "notes": "School-nurse measurements with the same Seca 213 stadiometer and Seca 877 scale model in every school; staff trained together."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

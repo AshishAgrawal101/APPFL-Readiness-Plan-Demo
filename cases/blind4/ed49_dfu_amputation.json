@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Major amputation in diabetic foot ulcer clinic",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "wifi_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "abi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "monofilament_loss",
+        "type": "binary",
+        "role": "feature",
+        "description": "Monofilament test not performed at every visit"
+      },
+      {
+        "name": "hba1c",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "osteomyelitis",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "amputation",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Major amputation in 3% of ulcer episodes."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cases": 200,
+  "agree_per_fact": {
+    "missing_values": 200,
+    "rare_outcome": 200,
+    "site_measurement_diff": 200
+  },
+  "agree_all_three": 200,
+  "disagreeing_cases": []
+}

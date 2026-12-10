@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "CKD stage 3-4 outpatient cohort: annual eGFR slope",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_creatinine",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Serum creatinine at enrolment. The Jaffe method is used by the labs serving three sites and an enzymatic assay at the other two, so values are not directly comparable."
+      },
+      {
+        "name": "uacr",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Urine albumin-creatinine ratio."
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "sbp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "egfr_slope",
+        "type": "numeric",
+        "role": "target",
+        "description": "mL/min/1.73m2 per year."
+      }
+    ],
+    "notes": "Gaps in the raw lab feed were filled centrally by multiple imputation before release; the shared table is fully populated."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

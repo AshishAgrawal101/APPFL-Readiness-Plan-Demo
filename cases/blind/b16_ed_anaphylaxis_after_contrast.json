@@ -1,0 +1,75 @@
+{
+  "description": {
+    "name": "Emergency CT with iodinated contrast: severe hypersensitivity reaction",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "exam_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prior_contrast_reaction",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "asthma_history",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "contrast_agent",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "premedicated",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "severe_reaction",
+        "type": "binary",
+        "role": "target",
+        "description": "Grade 3+ reaction within one hour. Incidence is around 0.4 per 1,000 injections."
+      }
+    ]
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

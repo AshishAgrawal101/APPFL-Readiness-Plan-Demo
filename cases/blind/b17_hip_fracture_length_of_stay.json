@@ -1,0 +1,71 @@
+{
+  "description": {
+    "name": "Older adults with hip fracture: acute length of stay",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "admission_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "asa_grade",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "albumin_g_l",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hours_to_surgery",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pre_fracture_mobility",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "dementia",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "trust",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "los_days",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Patients arriving at night or weekends often had no albumin sent until after theatre, and those post-op results were excluded, leaving the albumin field unfilled for them. Pre-fracture mobility is only captured when a relative was available to give it."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

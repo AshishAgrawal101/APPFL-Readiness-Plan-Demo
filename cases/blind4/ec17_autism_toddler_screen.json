@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Autism diagnosis after routine toddler screening",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "child_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mchat_r_score",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "followup_interview_score",
+        "type": "numeric",
+        "role": "feature",
+        "description": "M-CHAT/F follow-up interview; not completed for a good share of screen-positive families"
+      },
+      {
+        "name": "age_months",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "sibling_asd",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "language_delay",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "asd_dx_by_4y",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Population screening in community clinics: about one in forty children later received an autism diagnosis."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

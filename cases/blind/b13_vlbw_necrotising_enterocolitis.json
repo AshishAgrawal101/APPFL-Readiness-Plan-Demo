@@ -1,0 +1,75 @@
+{
+  "description": {
+    "name": "Very-low-birth-weight infants across a NICU network: necrotising enterocolitis",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "gestational_age_wk",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "birth_weight",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Recorded as entered locally: grams at most units, but one NICU charts pounds and ounces."
+      },
+      {
+        "name": "feeding_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "fecal_calprotectin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Optional research assay, sent only if parents consented to the stool sub-study."
+      },
+      {
+        "name": "probiotic",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "nicu",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "nec_bell2plus",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Bell stage II+ NEC affected roughly 3 in 100 infants network-wide; several smaller units contributed just one or two cases each."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

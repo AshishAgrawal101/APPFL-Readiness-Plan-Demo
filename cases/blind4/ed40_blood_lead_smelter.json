@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Blood lead in battery recycling workers",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "worker",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "job_task",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "years_employed",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "respirator_fit",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "air_lead_ugm3",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "zpp",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Zinc protoporphyrin; not every worker consented to the extra tube"
+      },
+      {
+        "name": "blood_lead",
+        "type": "numeric",
+        "role": "target",
+        "description": "ug/dL"
+      }
+    ],
+    "notes": "Blood lead analysed by ICP-MS at the state lab but by graphite furnace AAS at the contract lab used by two plants."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

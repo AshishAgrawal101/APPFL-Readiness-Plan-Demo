@@ -1,0 +1,79 @@
+{
+  "description": {
+    "name": "In-hospital survival of very-low-birth-weight infants",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "gest_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bw_g",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "antenatal_steroids",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "lactate_first",
+        "type": "numeric",
+        "role": "feature",
+        "description": "First blood gas lactate; most units report mmol/L but one network unit exports mg/dL"
+      },
+      {
+        "name": "crib2",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sga",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "day_of_life",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "death",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Death before discharge was below 1 in 25 at most units."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Primary-prevention ICD recipients: time to first appropriate shock",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "device_pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lvef_pre_implant",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ischaemic_cm",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "qrs_ms",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "nsvt_holter",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "device_brand",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "followup_days",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "appropriate_shock",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Across 1,050 implants, only 18 patients received an appropriate shock during follow-up. Pre-implant Holter monitoring was not done for everyone, so the NSVT flag is absent for a fair number of patients, and some outside echo reports giving the LVEF were never scanned in."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

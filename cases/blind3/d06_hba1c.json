@@ -1,0 +1,72 @@
+{
+  "description": {
+    "name": "Predicting HbA1c at 12 months in type 2 diabetes",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "baseline_hba1c",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "metformin_dose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sglt2",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "egfr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "practice",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "hba1c_12m",
+        "type": "numeric",
+        "role": "target",
+        "description": "HbA1c at 12 months."
+      }
+    ],
+    "notes": "Primary-care practices in two health boards. One board measures HbA1c by ion-exchange HPLC on Tosoh G8 analysers and reports in mmol/mol; the other uses a point-of-care immunoassay and records percent (NGSP)."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

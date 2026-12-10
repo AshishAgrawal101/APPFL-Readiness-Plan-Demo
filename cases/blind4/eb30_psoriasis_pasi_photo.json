@@ -1,0 +1,52 @@
+{
+  "description": {
+    "name": "PASI estimation from patient smartphone photographs",
+    "task": "regression",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "photo_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "body_photo",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "region",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "pasi",
+        "type": "numeric",
+        "role": "target",
+        "description": "Clinician-assessed PASI on the same day."
+      }
+    ],
+    "notes": "Photos taken by patients at home on their own phones (iPhone, Samsung, Pixel, assorted others) - camera, lighting and white balance vary a lot by site/region."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "data_distribution_plot"
+    ]
+  }
+}

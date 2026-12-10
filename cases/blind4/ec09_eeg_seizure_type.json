@@ -1,0 +1,77 @@
+{
+  "description": {
+    "name": "Paediatric seizure type classification from quantitative EEG features",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "recording_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_years",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "spike_wave_freq_hz",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "background_slowing",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "photoparoxysmal",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hyperventilation_provoked",
+        "type": "binary",
+        "role": "feature",
+        "description": "Events provoked by HV; typical of absence seizures"
+      },
+      {
+        "name": "focal_onset_lobe",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Lobe of onset, or 'generalised' when no focal onset is seen"
+      },
+      {
+        "name": "seizure_type",
+        "type": "categorical",
+        "role": "target",
+        "description": "Absence / focal / generalised tonic-clonic / myoclonic / infantile spasms"
+      }
+    ],
+    "notes": "All recordings reported by a single central reading service using the same 10-20 montage and review software."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

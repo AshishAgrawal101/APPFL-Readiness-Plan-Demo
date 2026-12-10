@@ -1,0 +1,76 @@
+{
+  "description": {
+    "name": "Pima Indians diabetes onset",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pregnancies",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "glucose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "blood_pressure",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "skin_thickness",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "diabetes_pedigree",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "insulin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "2-hour serum insulin; not recorded for about half of the women"
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "target"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "description": {
+    "name": "Measles outbreak district profiles",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "district",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mcv2_coverage",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cases_per_100k",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pct_koplik_absent",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Share of notified cases where Koplik spots were recorded as absent on examination"
+      },
+      {
+        "name": "pop_density",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "median_age_cases",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "Aggregated from the national notifiable disease system; one row per district, all districts reporting."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

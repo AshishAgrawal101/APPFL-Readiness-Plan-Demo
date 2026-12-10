@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "Time to necrotising enterocolitis in preterm infants",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "gest_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bw_g",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "human_milk_pct",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "faecal_calprotectin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Measured with Buhlmann ELISA at some NICUs, Phical/Calpro kits at others"
+      },
+      {
+        "name": "probiotic",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "pda_treated",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "dol",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "nec_bell2",
+        "type": "binary",
+        "role": "event",
+        "description": "Bell stage II or higher"
+      }
+    ],
+    "notes": "Incidence about 5% at the level-3 units and under 2% elsewhere."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

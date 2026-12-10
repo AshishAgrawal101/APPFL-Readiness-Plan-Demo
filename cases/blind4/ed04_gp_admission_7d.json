@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "Unplanned admission within 7 days of GP consultation",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "consult_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "charlson",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "resp_rate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "heart_rate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "home_visit",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "practice_code",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "admitted_7d",
+        "type": "binary",
+        "role": "target",
+        "description": "Emergency admission within 7 days (HES linkage)"
+      }
+    ],
+    "notes": "Extracted from practice EHRs via a common query; every field is mandatory in the template so the extract has no gaps. About 9% of consultations are followed by admission. Same coding system (SNOMED CT) used at every practice."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

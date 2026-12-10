@@ -1,0 +1,300 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Cardiac surgery registry",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "class_imbalance",
+    "class_distribution",
+    "outlier_proportion",
+    "num_classes",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "class_imbalance": 0.28,
+      "class_distribution": {
+        "0": 280,
+        "1": 120
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.87,
+      "class_imbalance": 0.37,
+      "class_distribution": {
+        "0": 191,
+        "1": 59
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.98,
+      "class_imbalance": 0.68,
+      "class_distribution": {
+        "0": 118,
+        "1": 2
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "class_imbalance": 0.38,
+      "class_distribution": {
+        "0": 46,
+        "1": 14
+      },
+      "outlier_proportion": 0.04,
+      "num_classes": 2
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "class_imbalance",
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "class_imbalance": {
+        "imbalance_degree": 0.4
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "ejection_fraction": 1.0,
+          "bypass_minutes": 1.0,
+          "redo_surgery": 1.0,
+          "major_complication": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.0489,
+        "pair": "age ~ ejection_fraction"
+      },
+      "outliers": {
+        "overall": 0.0035,
+        "by_column": {
+          "age": 0.0075,
+          "ejection_fraction": 0.01,
+          "bypass_minutes": 0.0,
+          "redo_surgery": 0.0,
+          "major_complication": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1131,
+        "most_skewed": "bypass_minutes",
+        "by_column": {
+          "age": -0.0807,
+          "ejection_fraction": 0.0737,
+          "bypass_minutes": 0.1131
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "class_imbalance": {
+        "imbalance_degree": 0.528
+      },
+      "completeness": {
+        "overall": 0.8976,
+        "by_column": {
+          "age": 0.864,
+          "ejection_fraction": 0.844,
+          "bypass_minutes": 0.904,
+          "redo_surgery": 0.876,
+          "major_complication": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.004
+      },
+      "duplicity_by_features": {
+        "count": 1,
+        "rate": 0.004
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1252,
+        "pair": "age ~ ejection_fraction"
+      },
+      "outliers": {
+        "overall": 0.0047,
+        "by_column": {
+          "age": 0.0046,
+          "ejection_fraction": 0.0142,
+          "bypass_minutes": 0.0044,
+          "redo_surgery": 0.0,
+          "major_complication": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1467,
+        "most_skewed": "ejection_fraction",
+        "by_column": {
+          "age": -0.129,
+          "ejection_fraction": 0.1467,
+          "bypass_minutes": 0.1247
+        }
+      },
+      "flags": [
+        "10.2% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ]
+    },
+    "hospital_c": {
+      "class_imbalance": {
+        "imbalance_degree": 0.9667
+      },
+      "completeness": {
+        "overall": 0.9867,
+        "by_column": {
+          "age": 0.9833,
+          "ejection_fraction": 0.9833,
+          "bypass_minutes": 0.9917,
+          "redo_surgery": 0.975,
+          "major_complication": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.05
+      },
+      "duplicity_by_features": {
+        "count": 6,
+        "rate": 0.05
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2633,
+        "pair": "age ~ ejection_fraction"
+      },
+      "outliers": {
+        "overall": 0.0017,
+        "by_column": {
+          "age": 0.0,
+          "ejection_fraction": 0.0085,
+          "bypass_minutes": 0.0,
+          "redo_surgery": 0.0,
+          "major_complication": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.6107,
+        "most_skewed": "ejection_fraction",
+        "by_column": {
+          "age": 0.0625,
+          "ejection_fraction": -0.6107,
+          "bypass_minutes": -0.2435
+        }
+      },
+      "flags": [
+        "1.3% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "class_imbalance": {
+        "imbalance_degree": 0.5333
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "ejection_fraction": 1.0,
+          "bypass_minutes": 1.0,
+          "redo_surgery": 1.0,
+          "major_complication": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1682,
+        "pair": "age ~ redo_surgery"
+      },
+      "outliers": {
+        "overall": 0.0333,
+        "by_column": {
+          "age": 0.05,
+          "ejection_fraction": 0.05,
+          "bypass_minutes": 0.0667,
+          "redo_surgery": 0.0,
+          "major_complication": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.8373,
+        "most_skewed": "bypass_minutes",
+        "by_column": {
+          "age": 4.2692,
+          "ejection_fraction": 4.3631,
+          "bypass_minutes": 4.8373
+        }
+      },
+      "flags": [
+        "3.3% outlying values",
+        "bypass_minutes has skewness 4.8"
+      ]
+    }
+  },
+  "client_failures": {}
+}

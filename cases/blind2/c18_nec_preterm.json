@@ -1,0 +1,81 @@
+{
+  "description": {
+    "name": "Time to necrotising enterocolitis in very-low-birthweight infants",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "infant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "gestational_age_wk",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "birthweight_g",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "feeding_type",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Maternal milk, donor milk, formula or mixed."
+      },
+      {
+        "name": "probiotic",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "cord_arterial_ph",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Umbilical arterial pH, only sampled after complicated deliveries; otherwise not available."
+      },
+      {
+        "name": "antenatal_steroids",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "nicu",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "nec",
+        "type": "binary",
+        "role": "event",
+        "description": "Modified Bell stage II or higher."
+      },
+      {
+        "name": "days_to_nec_or_discharge",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "NEC incidence ran at roughly 30 per 1,000 VLBW admissions across the network."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

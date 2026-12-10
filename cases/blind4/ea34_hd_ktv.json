@@ -1,0 +1,71 @@
+{
+  "description": {
+    "name": "Delivered spKt/V in maintenance haemodialysis",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "session_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "qb",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dialyser",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "session_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "weight_loss",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "access",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "unit",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "sp_ktv",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Units differ in post-dialysis urea sampling (slow-flow vs stop-pump technique) and some calculate Kt/V via Daugirdas II while one uses online clearance monitoring (Fresenius OCM)."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

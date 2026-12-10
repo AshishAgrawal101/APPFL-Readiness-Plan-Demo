@@ -1,0 +1,1002 @@
+{
+ "ea01_aki_rrt_cardsurg.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea02_echo_lv_thrombus.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ea03_hd_survival.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea04_egfr_slope.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea05_ward_ihca.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea06_ed_triage_esi.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea07_cta_aaa_rupture.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ea08_evar_reintervention.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea09_sepsis_phenotypes.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea10_trali_prediction.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea11_intraop_blood_loss.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea12_ecg_rhythm_images.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea13_ponv_prediction.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea14_hf_readmission.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea15_cin_after_pci.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ea16_cxr_line_position.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea17_peak_troponin.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea18_mtp_activation.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea19_ktx_graft_loss.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea20_pad_amputation.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea21_ed_frequent_attenders.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea22_lus_blines.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea23_ckd_stage_kdigo.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea24_icu_delirium_onset.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea25_periop_anaphylaxis.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ea26_post_transfusion_hb.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea27_ctpa_pe.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea28_sepsis_28d_mortality.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea29_aaa_growth_threshold.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea30_shock_type.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea31_neuraxial_haematoma.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea32_echo_view_class.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea33_stent_thrombosis.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea34_hd_ktv.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea35_intradialytic_hypotension.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea36_holter_beat_clusters.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea37_cea_stroke_30d.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea38_carotid_plaque_us.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea39_ckd_to_eskd.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ea40_ed_disposition.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea41_icu_los.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea42_cardiac_postop_delirium.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea43_hd_catheter_crbsi.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ea44_cxr_pulm_oedema.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea45_vte_after_vascular.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ea46_ecg_rhythm_tabular.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ea47_angio_stenosis_grade.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea48_crrt_phenotypes.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea49_aki_renal_recovery.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ea50_chest_drain_output.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb01_mammo_density.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb02_lung_nodule_ct.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb03_melanoma_dermoscopy.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "eb04_dr_fundus_grade.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb05_aml_os.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb06_cll_pfs.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb07_glioma_mri_grade.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb08_prostate_rt_rectal_tox.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb09_hn_saliva_flow.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb10_dermoscopy_embed_clusters.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb11_ln_metastasis_wsi.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "eb12_cervical_cytology.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb13_glaucoma_vf_md.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb14_amd_nv_conversion.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb15_lymphoma_pet_cmr.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb16_mds_hb_response.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb17_crc_msi.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb18_breast_pcr.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb19_thyroid_us_nodule.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "eb20_cxr_pneumothorax_post_biopsy.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb21_bm_cell_morphology.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb22_rt_dvh_clusters.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb23_cscc_recurrence.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb24_uveal_melanoma_mets.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb25_cancer_vte.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "eb26_itp_platelet_wk4.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb27_dlbcl_os.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb28_oct_macula_unsup.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb29_rad_pneumonitis.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb30_psoriasis_pasi_photo.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb31_cataract_locs.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb32_renal_mass_subtype.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb33_febrile_neutropenia.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb34_hodgkin_cardiac_late.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "eb35_rop_treatment.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb36_myeloma_mrd.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb37_meso_morphometry_unsup.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb38_paed_all_relapse.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb39_bcc_histo_subtype.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb40_rt_setup_error.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb41_ici_hepatitis.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb42_keratoconus_topo.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb43_hpv_opscc_os.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "eb44_srs_brain_mets_lf.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "eb45_anaemia_type.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb46_atopic_easi.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb47_her2_ihc_score.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb48_aml_flow_clusters.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "eb49_melanoma_slnb.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "eb50_pv_thrombosis.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec01_neonatal_eos.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec02_early_preeclampsia_ttd.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec03_bronchiolitis_los.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec04_neonatal_mri_hie_grade.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ec05_adhd_presentation.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec06_mci_to_dementia.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec07_stroke_rehab_fim_gain.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec08_sudi_risk.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec09_eeg_seizure_type.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec10_pph_prediction.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec11_depression_symptom_clusters.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec12_falls_community_elderly.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec13_neonatal_bilirubin.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ec14_cp_gmfcs.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec15_schizophrenia_relapse.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec16_rop_treatment_fundus.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec17_autism_toddler_screen.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec18_parkinson_updrs_change.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ec19_gdm_prediction.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec20_suicide_attempt_post_discharge.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec21_paeds_cxr_pneumonia.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ec22_postop_delirium_older.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec23_frailty_phenotypes.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec24_vlbw_mortality.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec25_kawasaki_aneurysm.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec26_migraine_days.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec27_ct_head_elderly_falls.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec28_bipolar_episode.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec29_epilepsy_surgery_outcome.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec30_preterm_birth_cervix.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec31_child_bmi_z.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec32_ivh_cranial_us.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec33_als_survival.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec34_anorexia_readmission.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec35_stillbirth_risk.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec36_older_adult_ade.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec37_tbi_gose.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec38_nec_preterm.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ec39_dementia_mri_stage.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ec40_hip_fracture_walking.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec41_asthma_exacerbation_child.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ec42_perinatal_epds.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec43_infant_sleep_actigraphy.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ec44_neonatal_hypoglycaemia.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec45_gbs_mortality.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec46_inpatient_psych_profiles.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec47_febrile_infant_sbi.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ec48_ms_disability_progression.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec49_placenta_chorio_wsi.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ec50_cognitive_trajectories_older.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed01_ili_flu_pcr.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed02_tb_outcome_who.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed03_hiv_vl_failure.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ed04_gp_admission_7d.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed05_hba1c_12m.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed06_t1d_dka_time.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed07_cgm_profiles.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed08_thyroid_us_tirads.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed09_dr_fundus_referable.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed10_caries_bitewing.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed11_perio_tooth_loss.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed12_noise_sts.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed13_silicosis_cxr.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ed14_needlestick_year.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed15_shift_sleep_eff.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed16_smartwatch_af.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed17_rpm_bp_crisis.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed18_hf_telemonitor_readmit.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed19_t2d_prs_casecontrol.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed20_multiomics_tumour_clusters.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed21_metabolome_bmi.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed22_microbiome_enterotypes.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed23_mody_detection.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed24_covid_inhosp_death.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed25_dengue_who2009.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed26_malaria_microscopy.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed27_hpv_vax_survey.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed28_waist_survey.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed29_quitline_6m.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed30_vax_anaphylaxis.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed31_measles_district_clusters.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed32_hcv_svr_failure.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ed33_uti_cipro_ast.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed34_phq9_followup.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed35_frailty_phenotypes.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed36_gdm_ogtt.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed37_hip_fracture_dxa.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ed38_adrenal_ct_lesion.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed39_telederm_lesions.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ed40_blood_lead_smelter.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed41_pesticide_symptoms.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed42_burnout_clusters.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed43_lbp_return_to_work.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed44_cdiff_recurrence.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": true
+ },
+ "ed45_olink_egfr_slope.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed46_scrna_immune_states.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed47_malocclusion_class.json": {
+  "missing_values": true,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ },
+ "ed48_chlamydia_screen.json": {
+  "missing_values": false,
+  "rare_outcome": true,
+  "site_measurement_diff": true
+ },
+ "ed49_dfu_amputation.json": {
+  "missing_values": true,
+  "rare_outcome": true,
+  "site_measurement_diff": false
+ },
+ "ed50_steps_weight_wellness.json": {
+  "missing_values": false,
+  "rare_outcome": false,
+  "site_measurement_diff": false
+ }
+}

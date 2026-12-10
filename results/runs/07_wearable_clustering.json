@@ -1,0 +1,254 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Wearable activity clustering",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "outlier_proportion",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "outlier_proportion": 0.0
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.87,
+      "outlier_proportion": 0.0
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.98,
+      "outlier_proportion": 0.0
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "outlier_proportion": 0.06
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "daily_steps": 1.0,
+          "resting_hr": 1.0,
+          "sleep_hours": 1.0,
+          "active_minutes": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.0844,
+        "pair": "sleep_hours ~ active_minutes"
+      },
+      "outliers": {
+        "overall": 0.005,
+        "by_column": {
+          "daily_steps": 0.0075,
+          "resting_hr": 0.01,
+          "sleep_hours": 0.0,
+          "active_minutes": 0.0025
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1131,
+        "most_skewed": "sleep_hours",
+        "by_column": {
+          "daily_steps": -0.0807,
+          "resting_hr": 0.0737,
+          "sleep_hours": 0.1131,
+          "active_minutes": 0.1063
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "completeness": {
+        "overall": 0.872,
+        "by_column": {
+          "daily_steps": 0.904,
+          "resting_hr": 0.876,
+          "sleep_hours": 0.864,
+          "active_minutes": 0.844
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1633,
+        "pair": "daily_steps ~ resting_hr"
+      },
+      "outliers": {
+        "overall": 0.0116,
+        "by_column": {
+          "daily_steps": 0.0044,
+          "resting_hr": 0.0137,
+          "sleep_hours": 0.0,
+          "active_minutes": 0.0284
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.2741,
+        "most_skewed": "resting_hr",
+        "by_column": {
+          "daily_steps": -0.1001,
+          "resting_hr": 0.2741,
+          "sleep_hours": 0.1988,
+          "active_minutes": -0.1459
+        }
+      },
+      "flags": [
+        "12.8% of values missing"
+      ]
+    },
+    "hospital_c": {
+      "completeness": {
+        "overall": 0.9833,
+        "by_column": {
+          "daily_steps": 0.975,
+          "resting_hr": 0.9833,
+          "sleep_hours": 0.9833,
+          "active_minutes": 0.9917
+        }
+      },
+      "duplicity": {
+        "rate": 0.05
+      },
+      "duplicity_by_features": {
+        "count": 6,
+        "rate": 0.05
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2109,
+        "pair": "daily_steps ~ resting_hr"
+      },
+      "outliers": {
+        "overall": 0.0042,
+        "by_column": {
+          "daily_steps": 0.0,
+          "resting_hr": 0.0169,
+          "sleep_hours": 0.0,
+          "active_minutes": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.6541,
+        "most_skewed": "resting_hr",
+        "by_column": {
+          "daily_steps": 0.2173,
+          "resting_hr": -0.6541,
+          "sleep_hours": -0.2627,
+          "active_minutes": 0.0267
+        }
+      },
+      "flags": [
+        "1.7% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "daily_steps": 1.0,
+          "resting_hr": 1.0,
+          "sleep_hours": 1.0,
+          "active_minutes": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.0529,
+        "pair": "daily_steps ~ resting_hr"
+      },
+      "outliers": {
+        "overall": 0.0625,
+        "by_column": {
+          "daily_steps": 0.05,
+          "resting_hr": 0.05,
+          "sleep_hours": 0.0667,
+          "active_minutes": 0.0833
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.8373,
+        "most_skewed": "sleep_hours",
+        "by_column": {
+          "daily_steps": 4.2692,
+          "resting_hr": 4.3631,
+          "sleep_hours": 4.8373,
+          "active_minutes": 4.3732
+        }
+      },
+      "flags": [
+        "6.2% outlying values",
+        "sleep_hours has skewness 4.8"
+      ]
+    }
+  },
+  "client_failures": {}
+}

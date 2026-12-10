@@ -1,0 +1,61 @@
+{
+  "description": {
+    "name": "Screening mammogram breast density (BI-RADS a-d)",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "study_uid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mammo_image",
+        "type": "image",
+        "role": "feature",
+        "description": "CC and MLO views, 'for presentation' DICOM."
+      },
+      {
+        "name": "age_at_screen",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "density_class",
+        "type": "categorical",
+        "role": "target",
+        "description": "BI-RADS 5th ed density category a/b/c/d, consensus of two readers."
+      }
+    ],
+    "notes": "Four screening units, all on Hologic Selenia Dimensions with identical firmware and the same vendor processing. Density categories reasonably balanced (b and c dominate, a and d around 10-12% each)."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

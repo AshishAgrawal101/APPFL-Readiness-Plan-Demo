@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Time to first positive CAM-ICU",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "stay",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "apache_ii",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "benzodiazepine",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "rass_day1",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Sedation score; nursing documentation incomplete overnight"
+      },
+      {
+        "name": "sepsis",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "delirium",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "hours",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "~35% develop delirium. Some CAM-ICU screens were not performed when patients were deeply sedated."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

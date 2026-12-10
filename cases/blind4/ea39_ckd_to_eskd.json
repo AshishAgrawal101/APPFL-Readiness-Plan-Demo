@@ -1,0 +1,71 @@
+{
+  "description": {
+    "name": "Progression from CKD G3 to kidney failure",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "egfr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "uacr",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Lab-specific: Siemens Atellica vs Roche immunoturbidimetric albumin; some sites report mg/mmol, others mg/g"
+      },
+      {
+        "name": "bicarb",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Often not requested"
+      },
+      {
+        "name": "phosphate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "kf",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "years",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Only about three percent reach kidney failure."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

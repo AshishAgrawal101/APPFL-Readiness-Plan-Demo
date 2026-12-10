@@ -1,0 +1,57 @@
+{
+  "description": {
+    "name": "Cognitive stage from T1-weighted brain MRI",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "session",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "t1_mprage",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "scanner_site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "dx",
+        "type": "categorical",
+        "role": "target",
+        "description": "CN / MCI / AD"
+      }
+    ],
+    "notes": "Multi-centre memory study; scans from GE, Siemens and Philips at 1.5T and 3T with differing MPRAGE/IR-SPGR protocols."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

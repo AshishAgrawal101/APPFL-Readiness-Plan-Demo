@@ -1,0 +1,61 @@
+{
+  "description": {
+    "name": "Treatment-requiring retinopathy of prematurity from RetCam images",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "exam_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "retcam_img",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "gestational_age_wk",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "birth_weight_g",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "type1_rop",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "About one infant in twenty-five reaches type 1 ROP. All units image with the RetCam 3 under the same protocol."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

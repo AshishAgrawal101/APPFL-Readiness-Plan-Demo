@@ -1,0 +1,74 @@
+{
+  "description": {
+    "name": "Time to hip fracture in an endocrine bone clinic",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fn_tscore",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Femoral neck T-score"
+      },
+      {
+        "name": "glucocorticoids",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "prior_fracture",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "bisphosphonate",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hip_fx",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "years",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Hip fractures: 2.4% over follow-up. Densitometers are Hologic Horizon at two centres and GE Lunar iDXA at the third; T-scores not cross-calibrated."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

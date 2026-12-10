@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Portable chest x-ray - central line tip position",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "img_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cxr",
+        "type": "image",
+        "role": "feature",
+        "description": "AP portable radiograph"
+      },
+      {
+        "name": "line_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "unit",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "tip_position",
+        "type": "categorical",
+        "role": "target",
+        "description": "SVC/cavoatrial, RA, too proximal, malpositioned"
+      }
+    ],
+    "notes": "Portable units differ between ICUs (Carestream DRX-Revolution vs Fujifilm FDR Go vs older Philips CR plates), with different exposure processing and LUTs."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "description": {
+    "name": "Gut microbiome enterotype discovery",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "sample",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "bacteroides_rel",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prevotella_rel",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ruminococcus_rel",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "shannon",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fibre_g_day",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "16S V4 amplicons, same primers and extraction kit, all sequenced in one core facility on a single MiSeq. Complete abundance table."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

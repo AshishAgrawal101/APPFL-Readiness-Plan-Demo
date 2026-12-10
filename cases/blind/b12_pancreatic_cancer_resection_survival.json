@@ -1,0 +1,77 @@
+{
+  "description": {
+    "name": "Pancreatic adenocarcinoma after resection: national registry survival",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "reg_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "t_stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "n_positive_nodes",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "resection_margin",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "ca19_9_preop",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "adjuvant_chemo",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "region",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "survival_months",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "death",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Submission of preoperative CA19-9 and of adjuvant treatment details is voluntary for contributing hospitals; a good number of records leave these blank. All CA19-9 results were reported in U/mL."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

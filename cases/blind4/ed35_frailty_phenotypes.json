@@ -1,0 +1,65 @@
+{
+  "description": {
+    "name": "Frailty phenotypes in older primary care patients",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "efi_score",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "gait_speed",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "grip_kg",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "n_missing_teeth",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Count of missing teeth from dental record"
+      },
+      {
+        "name": "polypharmacy",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "falls_12m",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "Complete-case extract; grip measured with Jamar dynamometers to one protocol."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

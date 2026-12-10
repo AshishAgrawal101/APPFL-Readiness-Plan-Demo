@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Breast DCE-MRI: prediction of molecular subtype",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "case_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "dce_mri",
+        "type": "image",
+        "role": "feature",
+        "description": "First post-contrast subtraction volume."
+      },
+      {
+        "name": "age_at_dx",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "menopausal_status",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "centre",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "subtype",
+        "type": "categorical",
+        "role": "target",
+        "description": "Luminal A, luminal B, HER2-enriched or triple-negative; smallest class is 15%."
+      }
+    ],
+    "notes": "All four centres image on an identical 3T Siemens MAGNETOM Prisma with a jointly agreed sequence protocol and the same 16-channel breast coil. Every case has its full set of sequences and pathology."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

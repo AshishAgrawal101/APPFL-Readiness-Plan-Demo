@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Functional gain during inpatient stroke rehabilitation",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "episode_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "days_onset_to_rehab",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fim_motor_admit",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fim_cog_admit",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "nihss_admit",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "six_min_walk_m",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Six-minute walk distance; only attempted in patients able to walk at admission, otherwise left empty"
+      },
+      {
+        "name": "aphasia",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "fim_total_gain",
+        "type": "numeric",
+        "role": "target",
+        "description": "Discharge minus admission FIM total"
+      }
+    ],
+    "notes": "Rehab units in three regional networks."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

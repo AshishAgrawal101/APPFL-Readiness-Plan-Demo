@@ -1,0 +1,57 @@
+{
+  "description": {
+    "name": "CRRT patient clustering",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "fluid_balance",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dose_ml_kg_h",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "filter_life_h",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not logged when filter change was unplanned"
+      },
+      {
+        "name": "anticoag",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "urea_start",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "Exploratory clustering; incomplete charting in a few units."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

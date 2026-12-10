@@ -1,0 +1,72 @@
+{
+  "description": {
+    "name": "Framingham coronary heart disease",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "total_cholesterol",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "systolic_bp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "heart_rate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "glucose",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Has gaps for some participants"
+      },
+      {
+        "name": "smoker",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "chd_event",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "years_to_event",
+        "type": "numeric",
+        "role": "time"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

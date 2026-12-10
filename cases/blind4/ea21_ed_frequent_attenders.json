@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Clustering frequent ED attenders",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "person_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "visits_12m",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mental_health_dx",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "alcohol_related",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "deprivation_quintile",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "homeless",
+        "type": "binary",
+        "role": "feature"
+      }
+    ],
+    "notes": "Deprivation quintile gaps were filled by postcode-based multiple imputation before release, so the shared table has no empty cells."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

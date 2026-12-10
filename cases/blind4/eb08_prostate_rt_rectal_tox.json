@@ -1,0 +1,72 @@
+{
+  "description": {
+    "name": "Late grade 3+ rectal toxicity after prostate radiotherapy",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "rectum_v70_pct",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rectum_dmean_gy",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "anticoagulant",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "fractionation",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "g3_rectal_tox",
+        "type": "binary",
+        "role": "target",
+        "description": "CTCAE v5 grade >=3 late rectal toxicity within 5 years."
+      }
+    ],
+    "notes": "Eleven of 412 men developed grade 3 or worse late rectal toxicity. All plans re-exported and recalculated centrally in Eclipse (AAA) so DVH metrics are comparable."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

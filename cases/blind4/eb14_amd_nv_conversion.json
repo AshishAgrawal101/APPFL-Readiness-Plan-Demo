@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Time to neovascular conversion in intermediate AMD",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "eye_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "drusen_volume",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hyperreflective_foci",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "fellow_eye_nv",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "months_followup",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "converted_nv",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "19 conversions among 1,104 eyes. OCT on Heidelberg Spectralis everywhere, identical 49-line raster, graded at one reading centre."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "description": {
+    "name": "Bone marrow aspirate single-cell morphology classes",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "cell_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cell_crop",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "smear_id",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "cell_class",
+        "type": "categorical",
+        "role": "target",
+        "description": "12 morphological classes incl. blast, promyelocyte, myelocyte, erythroblast, lymphocyte."
+      }
+    ],
+    "notes": "Smears stained May-Grunwald-Giemsa in one central haematology lab and imaged with the same microscope and camera. Training set class-balanced by sampling."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "description": {
+    "name": "Brain tumour type from contrast-enhanced T1 MRI",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "scan_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "t1c_slice",
+        "type": "image",
+        "role": "feature",
+        "description": "Axial post-contrast T1 slice through the largest tumour diameter."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tumour_type",
+        "type": "categorical",
+        "role": "target",
+        "description": "Glioma, meningioma, pituitary adenoma, metastasis."
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Multi-site, but all scans were acquired on Siemens 3T Prisma scanners using one shared, centrally audited sequence protocol. No studies were excluded and every scan has a confirmed label."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

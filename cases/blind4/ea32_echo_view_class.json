@@ -1,0 +1,55 @@
+{
+  "description": {
+    "name": "Echocardiographic standard view classification",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "frame_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "echo_frame",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "view",
+        "type": "categorical",
+        "role": "target",
+        "description": "PLAX, PSAX, A4C, A2C, A3C, subcostal"
+      }
+    ],
+    "notes": "All studies acquired on Philips EPIQ 7 machines using one shared acquisition protocol and identical export settings. Classes roughly balanced."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

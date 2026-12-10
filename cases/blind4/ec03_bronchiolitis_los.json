@@ -1,0 +1,78 @@
+{
+  "description": {
+    "name": "Length of stay in infants admitted with bronchiolitis",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "admission_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_days",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "spo2_admit",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Admission oxygen saturation on air"
+      },
+      {
+        "name": "resp_rate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "feeding_lt50pct",
+        "type": "binary",
+        "role": "feature",
+        "description": "Feeding less than half of usual volume"
+      },
+      {
+        "name": "rsv_positive",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "prematurity",
+        "type": "binary",
+        "role": "feature",
+        "description": "Born < 37 weeks"
+      },
+      {
+        "name": "los_hours",
+        "type": "numeric",
+        "role": "target",
+        "description": "Hours from admission to discharge"
+      }
+    ],
+    "notes": "Prospective audit across four DGH paediatric wards, 2022/23 season. All fields were mandatory on the eCRF and the export has no blanks."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

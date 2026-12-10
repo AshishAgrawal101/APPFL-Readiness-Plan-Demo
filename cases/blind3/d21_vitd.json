@@ -1,0 +1,78 @@
+{
+  "description": {
+    "name": "Predicting serum 25-hydroxyvitamin D from lifestyle and demographics",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "participant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "skin_type",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Fitzpatrick type."
+      },
+      {
+        "name": "latitude",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "season",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "supplement_use",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cohort",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "vitd_25oh",
+        "type": "numeric",
+        "role": "target",
+        "description": "Serum 25(OH)D as reported by each cohort's laboratory."
+      }
+    ],
+    "notes": "The Scandinavian cohort used a Roche Elecsys assay reported in nmol/L; the US cohort used DiaSorin LIAISON reported in ng/mL; values were not converted or standardised to the NIST reference."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

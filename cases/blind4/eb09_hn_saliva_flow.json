@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Head and neck RT: predicted 12-month whole saliva flow",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "parotid_mean_dose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "submand_mean_dose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_flow",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Unstimulated whole saliva at baseline (mL/min). Not collected for about a fifth of patients who started RT urgently."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "chemo",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "flow_12m",
+        "type": "numeric",
+        "role": "target",
+        "description": "Unstimulated whole saliva at 12 months, mL/min."
+      }
+    ],
+    "notes": "Same spitting protocol (5 min, fasting, morning) at all participating centres."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

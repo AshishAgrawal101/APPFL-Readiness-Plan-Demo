@@ -1,0 +1,75 @@
+{
+  "description": {
+    "name": "Length of stay after elective hip arthroplasty",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "episode_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "asa_grade",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hemoglobin_preop",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hereditary_angioedema",
+        "type": "binary",
+        "role": "feature",
+        "description": "Hereditary angioedema; a rare comorbidity, present in only a handful of patients."
+      },
+      {
+        "name": "anaesthesia",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "los_days",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Pre-operative bloods for all hospitals are processed by a single central pathology service. Fields are mandatory in the theatre system."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "description": {
+    "name": "Diabetes 130-US hospitals readmission",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "encounter_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "race",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "gender",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "age_bracket",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "admission_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "time_in_hospital",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "num_lab_procedures",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "num_medications",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "insulin",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "metformin",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "a1c_result",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Often not measured"
+      },
+      {
+        "name": "readmitted",
+        "type": "categorical",
+        "role": "target",
+        "description": "NO, <30 days, or >30 days"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

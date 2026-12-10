@@ -1,0 +1,71 @@
+{
+  "description": {
+    "name": "DLBCL overall survival after R-CHOP",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ldh_ratio",
+        "type": "numeric",
+        "role": "feature",
+        "description": "LDH divided by the lab's upper limit of normal, so values are directly comparable."
+      },
+      {
+        "name": "ecog",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "extranodal_sites",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "stage",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "os_yrs",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "dead",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Around 30% deaths over median 5-year follow-up."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

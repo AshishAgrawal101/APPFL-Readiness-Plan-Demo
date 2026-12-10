@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "TOAST stroke aetiology classification",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "case_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "af_history",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "nihss_admission",
+        "type": "numeric",
+        "role": "feature",
+        "description": "NIH Stroke Scale at arrival. Not documented for a sizeable share of inter-hospital transfers, whose sending notes rarely include it."
+      },
+      {
+        "name": "ldl",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "carotid_stenosis_pct",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lacunar_on_mri",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "toast_class",
+        "type": "categorical",
+        "role": "target",
+        "description": "Large artery, cardioembolic, small vessel, other, undetermined."
+      }
+    ],
+    "notes": "Regional stroke network registry, 2016-2023."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

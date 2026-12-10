@@ -1,0 +1,72 @@
+{
+  "description": {
+    "name": "Peak high-sensitivity troponin after NSTEMI admission",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "adm_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "first_trop",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ecg_st_dep",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "grace",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "trop_assay",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "peak_trop",
+        "type": "numeric",
+        "role": "target",
+        "description": "ng/L"
+      }
+    ],
+    "notes": "Hospitals 1-2 run hs-cTnT (Roche), hospital 3 uses hs-cTnI (Abbott Architect) and hospital 4 Siemens hs-TnI; values are not interchangeable even though all are reported in ng/L."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

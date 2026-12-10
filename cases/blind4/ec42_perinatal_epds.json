@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Postnatal EPDS score at 8 weeks from antenatal factors",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "mother_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "epds_antenatal",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prior_depression",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "partner_support",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "unplanned_pregnancy",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "birth_mode",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "epds_8wk",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Questionnaires self-completed on the same tablet app everywhere. Complete responses for all enrolled mothers."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

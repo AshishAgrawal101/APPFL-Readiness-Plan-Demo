@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "12-hour chest drain output after cardiac surgery",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "preop_plt",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cpb_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fibtem_a5",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Viscoelastic fibrinogen measure; only taken in a subset"
+      },
+      {
+        "name": "redo",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "aspirin",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "drain_ml",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Centre 1 uses ROTEM delta, centre 2 TEG 6s - so viscoelastic results come from different devices with different reagents."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

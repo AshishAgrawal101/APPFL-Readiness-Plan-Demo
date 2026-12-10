@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Estimated intra-operative blood loss in open vascular surgery",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "case_no",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "procedure",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "preop_hb",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "antiplatelet",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "tranexamic_acid",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "cell_salvage_vol",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Filled in only where cell saver was set up; left blank otherwise"
+      },
+      {
+        "name": "duration_min",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ebl_ml",
+        "type": "numeric",
+        "role": "target",
+        "description": "Gravimetric + suction estimate"
+      }
+    ],
+    "notes": "Pre-op INR was recorded in some cases only and so was dropped. Several anaesthetic charts lack TXA documentation."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

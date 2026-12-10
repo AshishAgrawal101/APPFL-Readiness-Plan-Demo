@@ -1,0 +1,62 @@
+{
+  "description": {
+    "name": "Prostate RT: predicted interfraction setup displacement",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "fraction_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bladder_vol_cc",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rectal_diameter_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "immobilisation",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "vector_shift_mm",
+        "type": "numeric",
+        "role": "target",
+        "description": "3D shift from online image registration."
+      }
+    ],
+    "notes": "CBCT acquired on Varian TrueBeam at site 1 (auto-match, ARIA) and Elekta XVI at site 2 (grey-value registration) - registration algorithms and image quality differ."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

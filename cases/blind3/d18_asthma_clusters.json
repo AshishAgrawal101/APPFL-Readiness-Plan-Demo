@@ -1,0 +1,77 @@
+{
+  "description": {
+    "name": "Data-driven clustering of adult asthma",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subject_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "fev1_pct_pred",
+        "type": "numeric",
+        "role": "feature",
+        "description": "FEV1 percent predicted."
+      },
+      {
+        "name": "fev1_fvc",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "blood_eos",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "feno",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age_onset",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ics_dose",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "site",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Spirometry was performed on NDD EasyOne devices at the Dutch sites and on Vyaire Vyntus systems at the UK sites, and percent predicted was calculated with GLI-2012 equations at some centres but older ECSC equations at others."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

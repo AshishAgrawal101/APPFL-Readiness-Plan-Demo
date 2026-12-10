@@ -1,0 +1,62 @@
+{
+  "description": {
+    "name": "Drain-requiring pneumothorax after CT-guided lung biopsy (CXR)",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "procedure_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cxr_1h",
+        "type": "image",
+        "role": "feature",
+        "description": "Erect PA chest radiograph 1h post-procedure."
+      },
+      {
+        "name": "needle_gauge",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "emphysema",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "drain_required",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Small pneumothoraces are frequent but ones needing a chest drain are uncommon, under four per hundred procedures. Radiographs from the same Carestream DRX rooms."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

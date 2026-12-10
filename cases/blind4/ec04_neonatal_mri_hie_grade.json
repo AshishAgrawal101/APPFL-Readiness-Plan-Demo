@@ -1,0 +1,58 @@
+{
+  "description": {
+    "name": "Neonatal brain MRI injury pattern after hypoxic-ischaemic encephalopathy",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "scan_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "t2_axial",
+        "type": "image",
+        "role": "feature",
+        "description": "Axial T2-weighted slice stack, day 4-7 of life"
+      },
+      {
+        "name": "site_code",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "injury_pattern",
+        "type": "categorical",
+        "role": "target",
+        "description": "normal / watershed / basal ganglia-thalamus / near-total"
+      }
+    ],
+    "notes": "Cooling trial imaging substudy. Centres A and B scan on 3T Philips Ingenia, centre C on a 1.5T Siemens Aera with a neonatal coil, centre D on GE 3T; sequence parameters were set locally."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

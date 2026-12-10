@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Clustering acute psychiatric inpatients by symptom and service-use profiles",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "admission",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "honos_total",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bprs",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prior_admissions",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "detained",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "substance_misuse",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "los_days",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ],
+    "notes": "Data extracted from a validated research database with mandatory fields; zero missingness on these variables."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

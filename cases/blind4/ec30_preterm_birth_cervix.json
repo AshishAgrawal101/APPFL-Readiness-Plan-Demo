@@ -1,0 +1,70 @@
+{
+  "description": {
+    "name": "Spontaneous preterm birth before 34 weeks in asymptomatic women",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "woman_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cervical_length_mm",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Mid-trimester cervical length"
+      },
+      {
+        "name": "ffn_ng_ml",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Quantitative fetal fibronectin; tested only at hospitals that stock the kit"
+      },
+      {
+        "name": "prior_sptb",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "cone_biopsy",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sptb_lt34",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Outcome rate ~2.5%. Cervical length taken transvaginally on GE Voluson machines at most units, but two units used Samsung systems and occasionally the transabdominal route."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

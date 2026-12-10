@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Cancer overall survival (clinical)",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tumor_stage",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Stage is unknown for some patients"
+      },
+      {
+        "name": "histologic_grade",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "lymph_node_positive",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "prior_malignancy",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "radiation",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "death",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days_followed",
+        "type": "numeric",
+        "role": "time"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ]
+  }
+}

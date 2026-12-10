@@ -1,0 +1,56 @@
+{
+  "description": {
+    "name": "Adrenal incidentaloma CT characterisation",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "lesion_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "ct_slice",
+        "type": "image",
+        "role": "feature",
+        "description": "Unenhanced axial slice through lesion"
+      },
+      {
+        "name": "size_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lesion_type",
+        "type": "categorical",
+        "role": "target",
+        "description": "Adenoma / myelolipoma / phaeochromocytoma / other"
+      }
+    ],
+    "notes": "All scans acquired on Siemens SOMATOM Force with a shared adrenal protocol and reconstruction kernel."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

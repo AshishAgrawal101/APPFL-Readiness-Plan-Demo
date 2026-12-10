@@ -1,0 +1,56 @@
+{
+  "description": {
+    "name": "Bone age estimation from hand radiographs",
+    "task": "regression",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "image_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "hand_xray",
+        "type": "image",
+        "role": "feature",
+        "description": "Left hand-wrist PA radiograph."
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "bone_age_months",
+        "type": "numeric",
+        "role": "target",
+        "description": "Consensus reading by two paediatric radiologists."
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Both hospitals use the same Fujifilm FDR detector model and identical exposure settings for hand films."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "data_distribution_plot"
+    ]
+  }
+}

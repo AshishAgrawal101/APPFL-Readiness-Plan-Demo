@@ -1,0 +1,77 @@
+{
+  "description": {
+    "name": "Depressive symptom severity after internet-delivered CBT",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "participant_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "phq9_baseline",
+        "type": "numeric",
+        "role": "feature",
+        "description": "PHQ-9 total score at intake (0-27)."
+      },
+      {
+        "name": "gad7_baseline",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "antidepressant_use",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "missed_appointments",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Count of scheduled therapist check-ins the participant missed during the 12-week course."
+      },
+      {
+        "name": "modules_completed",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "phq9_week12",
+        "type": "numeric",
+        "role": "target",
+        "description": "PHQ-9 total score at week 12."
+      }
+    ],
+    "notes": "Week-12 questionnaires were a condition of course completion, and the released extract contains only completers, so every score is present. All clinics used the same self-report web form."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

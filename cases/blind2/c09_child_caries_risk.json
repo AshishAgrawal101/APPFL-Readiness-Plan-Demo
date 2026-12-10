@@ -1,0 +1,82 @@
+{
+  "description": {
+    "name": "Caries risk category in schoolchildren aged 6-12",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "child_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dmft",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Decayed, missing and filled primary teeth index."
+      },
+      {
+        "name": "teeth_missing_caries",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Number of teeth missing because of caries extraction."
+      },
+      {
+        "name": "plaque_index",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sugary_snacks_per_day",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fluoride_toothpaste",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "school",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "caries_risk",
+        "type": "categorical",
+        "role": "target",
+        "description": "Low, moderate or high per the CAMBRA protocol."
+      }
+    ],
+    "notes": "All examinations were done by calibrated dentists following one WHO oral health survey protocol at every school, and charts were completed in full at the visit with no blank items."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "Venous thromboembolism within 6 months of chemotherapy start",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subject_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "tumour_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "platelets",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "d_dimer",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Drawn only when clinically indicated; frequently not done. HemosIL D-Dimer HS (FEU) at two sites, STA-Liatest D-Di (DDU) at the third."
+      },
+      {
+        "name": "khorana_score",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "vte_6m",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "VTE occurred in 4.8% of patients."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

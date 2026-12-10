@@ -1,0 +1,64 @@
+{
+  "description": {
+    "name": "Plasma proteomics and eGFR decline",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "sid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "kim1",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tnfr1",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tnfr2",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_egfr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "uacr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "egfr_slope",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Olink Explore run centrally for all cohorts; after QC no proteins fell below LOD. eGFR from IDMS-traceable creatinine at one lab."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

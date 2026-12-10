@@ -1,0 +1,85 @@
+{
+  "description": {
+    "name": "ICU delirium within 7 days of admission",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "stay_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rass_admission",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "benzodiazepine_given",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "sedation_hours",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sofa",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mechanical_ventilation",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "sodium",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "icu",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "delirium",
+        "type": "binary",
+        "role": "target",
+        "description": "Any positive CAM-ICU assessment."
+      }
+    ],
+    "notes": "Gaps in laboratory values were filled by multiple imputation (MICE) before release, so the shared table contains no blank cells. Delirium affected 31% of patients."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "Classifying shock aetiology at ICU admission",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "adm",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "map",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "lactate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cvp",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Only when a CVC is in place"
+      },
+      {
+        "name": "cardiac_index",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Recorded only if PAC or PiCCO monitoring used"
+      },
+      {
+        "name": "scvo2",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "shock_class",
+        "type": "categorical",
+        "role": "target",
+        "description": "septic, cardiogenic, hypovolaemic, obstructive"
+      }
+    ],
+    "notes": "Invasive haemodynamics are unavailable for many admissions."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

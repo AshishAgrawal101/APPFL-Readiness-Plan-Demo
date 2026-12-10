@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Anterior cruciate ligament tear detection on knee MRI",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "sagittal_pd_stack",
+        "type": "image",
+        "role": "feature",
+        "description": "Sagittal proton-density sequence."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "sports_injury",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "centre",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "acl_tear",
+        "type": "binary",
+        "role": "target",
+        "description": "Arthroscopy-confirmed full or partial tear."
+      }
+    ],
+    "notes": "Studies were acquired on 1.5 T Siemens Aera scanners at two centres and 3 T GE Discovery scanners at the third, with different slice thickness and echo times. Every study has the full sagittal stack; no slices are missing. ACL tears make up 38% of studies."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

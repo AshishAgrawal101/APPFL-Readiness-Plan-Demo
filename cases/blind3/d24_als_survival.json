@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Survival in amyotrophic lateral sclerosis",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_onset",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bulbar_onset",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "alsfrs_r_slope",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fvc_pct",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Forced vital capacity. Skipped when patients could no longer seal around the mouthpiece, so later-stage patients often lack it."
+      },
+      {
+        "name": "riluzole",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "death_or_tracheostomy",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "months_from_onset",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Clinic-based registry from a single national referral service."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

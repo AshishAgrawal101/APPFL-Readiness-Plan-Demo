@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Melanoma detection in dermoscopic images from teledermatology clinics",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "lesion_image",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "anatomic_site",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "patient_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "clinic",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "melanoma",
+        "type": "binary",
+        "role": "target",
+        "description": "Histopathology-confirmed melanoma (in situ or invasive). Melanomas make up just 1.8% of lesions in the collection."
+      }
+    ],
+    "notes": "Clinics captured lesions on different dermatoscopes: polarised DermLite DL4 attached to phones at some, non-polarised Heine Delta 20 with contact fluid at others, at different resolutions and lighting."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

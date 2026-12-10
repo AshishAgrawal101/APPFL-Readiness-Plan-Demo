@@ -1,0 +1,62 @@
+{
+  "description": {
+    "name": "ICU lung ultrasound - B-line pattern detection",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "frame_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "lus_frame",
+        "type": "image",
+        "role": "feature",
+        "description": "Single frame from 6-zone protocol"
+      },
+      {
+        "name": "zone",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "icu",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "b_pattern",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Probes vary: Butterfly iQ+ handhelds at one ICU, Sonosite PX curvilinear at another, Mindray TE7 phased array at the third; depth and gain not fixed."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

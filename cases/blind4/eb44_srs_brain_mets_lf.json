@@ -1,0 +1,68 @@
+{
+  "description": {
+    "name": "Local failure of brain metastases after stereotactic radiosurgery",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "lesion_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "gtv_cc",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prescription_gy",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "histology",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "d98_gy",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "months",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "local_failure",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Local failure in 5% of treated lesions. Dose computed with Monte Carlo (Brainlab Elements) at one centre and collapsed-cone convolution (RayStation) at the other."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

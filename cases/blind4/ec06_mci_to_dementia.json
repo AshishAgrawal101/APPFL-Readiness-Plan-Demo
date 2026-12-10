@@ -1,0 +1,76 @@
+{
+  "description": {
+    "name": "Progression from mild cognitive impairment to dementia in memory clinics",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "subject",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "education_yrs",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mmse_baseline",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "moca_baseline",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Optional second screen; done if time allowed in clinic"
+      },
+      {
+        "name": "apoe4_carrier",
+        "type": "binary",
+        "role": "feature",
+        "description": "Genotyped in consenting patients only"
+      },
+      {
+        "name": "hippocampal_vol_rating",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Visual MTA score 0-4"
+      },
+      {
+        "name": "followup_months",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "dementia_dx",
+        "type": "binary",
+        "role": "event",
+        "description": "Clinical diagnosis of all-cause dementia"
+      }
+    ],
+    "notes": "About a third convert over the follow-up window."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Chlamydia NAAT positivity in community screening",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "test_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "new_partner_3m",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "condom_use",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "setting",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "ct_positive",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Around 4 in 100 tests come back positive. Labs use Hologic Aptima Combo 2 or Roche cobas CT/NG depending on region."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

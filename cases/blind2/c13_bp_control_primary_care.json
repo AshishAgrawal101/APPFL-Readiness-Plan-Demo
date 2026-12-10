@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "Hypertension control status in general practice",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_ref",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "n_antihypertensives",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "ckd",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sodium_intake_score",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "practice",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "bp_status",
+        "type": "categorical",
+        "role": "target",
+        "description": "Controlled, uncontrolled, or apparent treatment-resistant hypertension."
+      }
+    ],
+    "notes": "All 22 practices were issued the same validated Omron HEM-907 oscillometric monitor and followed one SOP: three seated readings one minute apart, in mmHg."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

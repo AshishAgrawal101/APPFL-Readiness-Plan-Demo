@@ -1,0 +1,85 @@
+{
+  "description": {
+    "name": "First-trimester screening for preterm preeclampsia in nulliparous women",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pregnancy_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "maternal_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi_booking",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mean_arterial_pressure",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Average of two automated readings at 11-13 weeks."
+      },
+      {
+        "name": "uterine_artery_pi",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Mean uterine artery pulsatility index."
+      },
+      {
+        "name": "plgf_mom",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Placental growth factor, multiple of the median."
+      },
+      {
+        "name": "chronic_hypertension",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "maternity_unit",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "preterm_pe",
+        "type": "binary",
+        "role": "target",
+        "description": "Preeclampsia requiring delivery before 34+0 weeks."
+      }
+    ],
+    "notes": "Singleton pregnancies only. Preterm preeclampsia developed in roughly one woman in forty. Booking bloods were all processed by a single central laboratory, and every field was completed at the booking visit."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

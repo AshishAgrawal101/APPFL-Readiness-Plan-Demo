@@ -1,0 +1,78 @@
+{
+  "description": {
+    "name": "Drug-susceptible tuberculosis treatment outcome from district registers",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "register_no",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "hiv_status",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Positive or negative; left blank when the patient declined testing or the result never came back."
+      },
+      {
+        "name": "smear_grade",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "cavitation",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "district",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "outcome",
+        "type": "categorical",
+        "role": "target",
+        "description": "Cured, completed, failed, died or lost to follow-up."
+      }
+    ],
+    "notes": "Nine district programmes. Sputum microscopy followed the national guideline with the same Ziehl-Neelsen method in every district lab."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

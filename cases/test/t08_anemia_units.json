@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Post-operative transfusion need",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "hemoglobin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "g/dL at most sites, g/L at one"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "surgery_minutes",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "estimated_blood_loss",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "anticoagulated",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "transfused",
+        "type": "binary",
+        "role": "target"
+      }
+    ]
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

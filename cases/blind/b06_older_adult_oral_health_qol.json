@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Community survey of adults 65+: oral-health-related quality of life (OHIP-14)",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "respondent_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "missing_teeth_count",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Number of missing teeth counted at the dental exam (0-32); edentulous participants score 32."
+      },
+      {
+        "name": "wears_denture",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "dental_visit_last_year",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "income_band",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "ohip14_score",
+        "type": "numeric",
+        "role": "target",
+        "description": "OHIP-14 total, 0-56, higher = worse."
+      }
+    ],
+    "notes": "Interviews were conducted face to face with tablet entry and in-app validation, so every item was answered. A single calibrated examiner performed all dental counts. Missing teeth were the strongest correlate of poor scores in the pilot."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

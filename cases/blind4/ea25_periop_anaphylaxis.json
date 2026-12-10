@@ -1,0 +1,72 @@
+{
+  "description": {
+    "name": "Perioperative anaphylaxis (grade III-V)",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "case_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "nmba",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "antibiotic",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "chlorhexidine",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "atopy",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_tryptase",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Assay differs: ImmunoCAP at UK sites, an in-house ELISA at the French centre"
+      },
+      {
+        "name": "anaphylaxis",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Severe reactions: around 1 in 10,000 anaesthetics."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

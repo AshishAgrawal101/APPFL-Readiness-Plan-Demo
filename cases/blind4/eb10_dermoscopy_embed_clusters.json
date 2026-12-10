@@ -1,0 +1,49 @@
+{
+  "description": {
+    "name": "Unsupervised grouping of dermoscopic lesion images",
+    "task": "unsupervised",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "img_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "dermoscopy_image",
+        "type": "image",
+        "role": "feature"
+      },
+      {
+        "name": "body_site",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "fitzpatrick",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Exploratory clustering of morphology. Metadata complete for every image (verified on export)."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "data_distribution_plot"
+    ]
+  }
+}

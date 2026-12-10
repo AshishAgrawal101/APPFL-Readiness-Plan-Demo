@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Time to AAA reaching 5.5 cm repair threshold",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "baseline_diam",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "smoker",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "statin",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "modality_site",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "reached_threshold",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "months",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Diameter is not measured the same way everywhere: centre 1 uses ultrasound inner-to-inner, centre 2 ultrasound leading-edge-to-leading-edge, centre 3 CT outer-to-outer."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "outlier_proportion",
+      "feature_statistics_plot"
+    ]
+  }
+}

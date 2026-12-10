@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Survival to death or permanent ventilation in amyotrophic lateral sclerosis",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pid",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "onset_site",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Bulbar / limb"
+      },
+      {
+        "name": "alsfrs_r",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "progression_rate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fvc_pct",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Forced vital capacity; not obtainable in patients with weak bulbar seal, recorded as not done"
+      },
+      {
+        "name": "c9orf72",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "age_onset",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "months_from_dx",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "death_or_niv24",
+        "type": "binary",
+        "role": "event"
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

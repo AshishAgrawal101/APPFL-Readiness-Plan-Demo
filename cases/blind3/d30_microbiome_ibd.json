@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Unsupervised structure of gut microbiome profiles in IBD",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "sample_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "shannon",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "faecalibacterium_rel",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bacteroides_rel",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "calprotectin",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Faecal calprotectin; not requested at every visit, so it is blank for a fair number of samples."
+      },
+      {
+        "name": "disease",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "on_biologic",
+        "type": "binary",
+        "role": "feature"
+      }
+    ],
+    "notes": "Centres differ in pipeline: one sequenced the 16S V4 region after MoBio PowerSoil extraction, the other the V3-V4 region with a Qiagen QIAamp kit."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "description": {
+    "name": "Current cigarette smoking in a regional adult health telephone survey",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "respondent_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_group",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "education",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "household_income",
+        "type": "categorical",
+        "role": "feature",
+        "description": "Income band. This item was optional and respondents who chose 'prefer not to say' are stored with no value."
+      },
+      {
+        "name": "employment",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "alcohol_days_month",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "state",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "current_smoker",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Random-digit-dial design with a shared questionnaire across states. Weighted current smoking prevalence was about 14%."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "outlier_proportion",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "description": {
+    "name": "Clinician burnout profiles",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "resp",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "emotional_exhaustion",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "depersonalisation",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "personal_accomplishment",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hours_week",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "specialty",
+        "type": "categorical",
+        "role": "feature"
+      }
+    ],
+    "notes": "MBI-HSS administered online with forced-response, so every item answered."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

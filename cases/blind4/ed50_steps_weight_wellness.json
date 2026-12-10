@@ -1,0 +1,59 @@
+{
+  "description": {
+    "name": "Workplace wellness - step count and weight change",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "employee",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "mean_steps_day",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_weight",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "desk_job",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "weight_change_kg",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Employers used different trackers originally, but the vendor harmonised everything to steps/day and kg before export; no gaps in the delivered file."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

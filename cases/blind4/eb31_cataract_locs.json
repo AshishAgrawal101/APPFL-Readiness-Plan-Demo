@@ -1,0 +1,54 @@
+{
+  "description": {
+    "name": "Nuclear cataract LOCS III grade from slit-lamp images",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "eye_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "slitlamp_img",
+        "type": "image",
+        "role": "feature",
+        "description": "Image path. Eyes with poor dilation have no retroillumination image and the path is empty."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "locs_nuclear",
+        "type": "categorical",
+        "role": "target",
+        "description": "Grouped NO/NC 1-2, 3-4, 5-6."
+      }
+    ],
+    "notes": "Single photographer team, Haag-Streit BQ900 throughout."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "Days to independent walking after hip fracture surgery",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "fracture_type",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "prefracture_mobility",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "amts",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "time_to_surgery_h",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "weight_bearing_day1",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "days_to_walk",
+        "type": "numeric",
+        "role": "target"
+      }
+    ],
+    "notes": "Orthogeriatric units; the outcome was captured for every patient - no dropouts or blank fields."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

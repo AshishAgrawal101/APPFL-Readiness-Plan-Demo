@@ -1,0 +1,62 @@
+{
+  "description": {
+    "name": "Multi-omics molecular subtyping of colorectal tumours",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "tumour_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "rna_pc1",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "rna_pc2",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "meth_pc1",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "prot_pc1",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Proteomics layer available only for the subset with frozen tissue"
+      },
+      {
+        "name": "tmb",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "msi_status",
+        "type": "categorical",
+        "role": "feature"
+      }
+    ],
+    "notes": "Integrative clustering; a sample lacking a layer is kept with that layer blank."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

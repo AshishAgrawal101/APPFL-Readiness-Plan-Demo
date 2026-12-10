@@ -1,0 +1,76 @@
+{
+  "description": {
+    "name": "Early graft loss after deceased-donor kidney transplantation",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "recipient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "donor_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cold_ischemia_h",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hla_mismatch",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dgf",
+        "type": "binary",
+        "role": "feature",
+        "description": "Delayed graft function."
+      },
+      {
+        "name": "tac_trough",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Tacrolimus trough at month one. Not every centre drew levels on a fixed schedule, so for some recipients no month-one value exists."
+      },
+      {
+        "name": "centre",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "graft_loss",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days_to_loss",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Graft loss within the first year affects fewer than three of every hundred recipients. Tacrolimus is measured by LC-MS/MS at two centres and by the Abbott Architect CMIA immunoassay at the other three, which reads systematically higher."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

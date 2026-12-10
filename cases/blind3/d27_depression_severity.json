@@ -1,0 +1,73 @@
+{
+  "description": {
+    "name": "Depression severity band from questionnaire and EHR data",
+    "task": "multiclass_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "respondent_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "gad7",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sleep_hours",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Self-reported; an optional question that many respondents skipped."
+      },
+      {
+        "name": "prior_episode",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "antidepressant",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "employment",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "phq9_band",
+        "type": "categorical",
+        "role": "target",
+        "description": "Minimal, mild, moderate, moderately severe, severe."
+      }
+    ],
+    "notes": "Collected through a primary-care web portal."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

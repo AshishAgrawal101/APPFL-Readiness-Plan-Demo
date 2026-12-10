@@ -1,0 +1,71 @@
+{
+  "description": {
+    "name": "Incident haemodialysis cohort - all-cause mortality",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_key",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_start",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "albumin_g_l",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "access_type",
+        "type": "categorical",
+        "role": "feature",
+        "description": "AVF, AVG or tunnelled catheter at first session"
+      },
+      {
+        "name": "charlson",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "diabetic_nephropathy",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "death",
+        "type": "binary",
+        "role": "event"
+      },
+      {
+        "name": "days_followed",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Extracted from the national renal registry; every field is mandatory at registration so the table is complete. Albumin is run by the regional reference laboratory for all units. About 38% died during follow-up."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Kellgren-Lawrence grading of knee radiographs",
+    "task": "multiclass_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "image_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "knee_xray",
+        "type": "image",
+        "role": "feature",
+        "description": "Posteroanterior knee radiograph, single knee crop."
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "kl_grade",
+        "type": "categorical",
+        "role": "target",
+        "description": "KL grade 0-4."
+      },
+      {
+        "name": "cohort",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "One cohort used a weight-bearing fixed-flexion protocol with a SynaFlexer positioning frame; the other took standing extended-knee views with varying beam angle, so joint space appearance is not comparable between them."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

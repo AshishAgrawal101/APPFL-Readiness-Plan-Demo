@@ -1,0 +1,69 @@
+{
+  "description": {
+    "name": "12-month glycaemic control in type 2 diabetes, UK and US primary care",
+    "task": "regression",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_key",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_hba1c",
+        "type": "numeric",
+        "role": "feature",
+        "description": "HbA1c at enrolment, same reporting convention as the outcome."
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Recorded at the clinician's discretion; about one fifth of rows have no BMI entered."
+      },
+      {
+        "name": "on_insulin",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "metformin_mg_day",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "practice",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "hba1c_12m",
+        "type": "numeric",
+        "role": "target",
+        "description": "HbA1c at 12 months. UK practices report IFCC mmol/mol while US clinics report NGSP percent; the two have not been harmonised."
+      }
+    ]
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

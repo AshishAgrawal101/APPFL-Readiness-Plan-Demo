@@ -1,0 +1,81 @@
+{
+  "description": {
+    "name": "Unsupervised molecular subtyping of primary breast tumours from three cohorts",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "sample_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "esr1_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "pgr_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "erbb2_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mki67_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "foxa1_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "krt5_expr",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "age_at_diagnosis",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tumour_size_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cohort",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Cohort A profiled tumours on Affymetrix HG-U133 Plus 2 arrays (RMA, log2), cohort B on Illumina RNA-seq (log2 TPM) and cohort C with a NanoString nCounter panel, so expression values sit on platform-specific scales."
+  },
+  "signals": {
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

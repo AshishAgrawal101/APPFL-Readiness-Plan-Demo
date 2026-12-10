@@ -1,0 +1,59 @@
+{
+  "description": {
+    "name": "Silicosis detection on chest radiographs of quarry workers",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "study_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cxr",
+        "type": "image",
+        "role": "feature",
+        "description": "PA chest radiograph"
+      },
+      {
+        "name": "tenure_years",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "silicosis",
+        "type": "binary",
+        "role": "target",
+        "description": "ILO profusion 1/0 or higher"
+      }
+    ],
+    "notes": "Positives are scarce - roughly 1.5% of films. Clinics use different DR vendors (Carestream, Fujifilm, Agfa) and one still digitises CR plates."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque",
+      "sharpness"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

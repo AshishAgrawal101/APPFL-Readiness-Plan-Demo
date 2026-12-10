@@ -1,0 +1,55 @@
+{
+  "description": {
+    "name": "Keratoconus detection from corneal tomography maps",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "eye",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "pentacam_map",
+        "type": "image",
+        "role": "feature",
+        "description": "Four-map refractive display."
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "keratoconus",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Case-control design, cases and controls 1:1. Oculus Pentacam HR at every site."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "num_classes",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

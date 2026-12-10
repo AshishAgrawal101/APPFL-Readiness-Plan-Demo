@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Grade 3-4 immune-related hepatitis on checkpoint inhibitors",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "regimen",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_alt",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_tsh",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Not always measured before cycle 1."
+      },
+      {
+        "name": "liver_mets",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "irae_hep_g34",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "21 of 950 patients developed grade 3-4 hepatitis."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "description": {
+    "name": "Time to delivery for early-onset pre-eclampsia using angiogenic markers",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "pt_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "ga_at_sampling",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Gestation at blood draw, weeks+days converted to decimal weeks"
+      },
+      {
+        "name": "sflt1_plgf_ratio",
+        "type": "numeric",
+        "role": "feature",
+        "description": "sFlt-1/PlGF ratio"
+      },
+      {
+        "name": "sbp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dbp",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "parity",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "proteinuria_pcr",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Urine protein:creatinine ratio, mg/mmol"
+      },
+      {
+        "name": "days_to_event",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "delivered_for_pe_lt34",
+        "type": "binary",
+        "role": "event",
+        "description": "Delivery for pre-eclampsia before 34+0 weeks"
+      }
+    ],
+    "notes": "Screening cohort of unselected singleton pregnancies. Delivery for PE before 34 weeks happened in well under one percent. Two hospitals ran the ratio on Roche Elecsys, the third on the Thermo Fisher BRAHMS Kryptor platform; cut-offs are not interchangeable."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

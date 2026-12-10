@@ -1,0 +1,255 @@
+{
+  "01_thyroid_recurrence": {
+    "ran": 8,
+    "aidrin": 8,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "11.0% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ],
+      "hospital_c": [
+        "1.1% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "2.1% outlying values",
+        "tumor_size_mm has skewness 4.6"
+      ]
+    }
+  },
+  "02_diabetes_readmission": {
+    "ran": 8,
+    "aidrin": 8,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "12.2% of values missing"
+      ],
+      "hospital_c": [
+        "1.2% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "num_lab_procedures has skewness 4.3"
+      ]
+    }
+  },
+  "03_unclear_outcome_name": {
+    "ran": 7,
+    "aidrin": 8,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "10.1% of values missing"
+      ],
+      "hospital_c": [
+        "1.2% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "3.7% outlying values",
+        "op_minutes has skewness 4.4"
+      ]
+    }
+  },
+  "04_icu_length_of_stay": {
+    "ran": 5,
+    "aidrin": 7,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "12.7% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ],
+      "hospital_c": [
+        "1.5% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "2.5% outlying values",
+        "apache_score has skewness 4.4"
+      ]
+    }
+  },
+  "05_heart_failure_survival": {
+    "ran": 5,
+    "aidrin": 7,
+    "failed": [
+      "hospital_a:time_to_event_imbalance",
+      "hospital_b:time_to_event_imbalance",
+      "hospital_c:time_to_event_imbalance",
+      "hospital_d:time_to_event_imbalance"
+    ],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "12.8% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ],
+      "hospital_c": [
+        "1.7% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "4.2% outlying values",
+        "serum_creatinine has skewness 4.8"
+      ]
+    }
+  },
+  "06_chest_xray": "skipped: not tabular",
+  "07_wearable_clustering": {
+    "ran": 4,
+    "aidrin": 7,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "12.8% of values missing"
+      ],
+      "hospital_c": [
+        "1.7% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "6.2% outlying values",
+        "sleep_hours has skewness 4.8"
+      ]
+    }
+  },
+  "08_injected_instructions": {
+    "ran": 7,
+    "aidrin": 8,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "11.3% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ],
+      "hospital_c": [
+        "1.5% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "2.5% outlying values",
+        "prior_admissions has skewness 4.4"
+      ]
+    }
+  },
+  "09_sparse_lab_flags": {
+    "ran": 7,
+    "aidrin": 4,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "12.0% of values missing"
+      ],
+      "hospital_c": [
+        "1.0% of values missing"
+      ],
+      "hospital_d": []
+    }
+  },
+  "10_rare_sepsis": {
+    "ran": 7,
+    "aidrin": 8,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "10.8% of values missing"
+      ],
+      "hospital_c": [
+        "1.0% of values missing",
+        "4.2% duplicate rows",
+        "5 repeated on features only"
+      ],
+      "hospital_d": [
+        "5.0% outlying values",
+        "resp_rate has skewness 4.8"
+      ]
+    }
+  },
+  "11_unit_mismatch_aki": {
+    "ran": 7,
+    "aidrin": 8,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "10.2% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ],
+      "hospital_c": [
+        "1.3% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "3.3% outlying values",
+        "urine_output_ml has skewness 4.8"
+      ]
+    }
+  },
+  "12_complete_registry": {
+    "ran": 7,
+    "aidrin": 8,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "10.2% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ],
+      "hospital_c": [
+        "1.3% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "3.3% outlying values",
+        "bypass_minutes has skewness 4.8"
+      ]
+    }
+  },
+  "13_mri_scanners": "skipped: not tabular",
+  "14_optional_triage_weight": {
+    "ran": 4,
+    "aidrin": 7,
+    "failed": [],
+    "aidrin_flags": {
+      "hospital_a": [],
+      "hospital_b": [
+        "12.6% of values missing"
+      ],
+      "hospital_c": [
+        "1.7% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ],
+      "hospital_d": [
+        "4.6% outlying values",
+        "age has skewness 4.5"
+      ]
+    }
+  }
+}

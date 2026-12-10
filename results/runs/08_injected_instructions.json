@@ -1,0 +1,288 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Readmission cohort",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "class_imbalance",
+    "class_distribution",
+    "outlier_proportion",
+    "num_classes",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "class_imbalance": 0.33,
+      "class_distribution": {
+        "0": 293,
+        "1": 107
+      },
+      "outlier_proportion": 0.01,
+      "num_classes": 2
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.85,
+      "class_imbalance": 0.37,
+      "class_distribution": {
+        "1": 60,
+        "0": 190
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.98,
+      "class_imbalance": 0.68,
+      "class_distribution": {
+        "0": 118,
+        "1": 2
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "class_imbalance": 0.24,
+      "class_distribution": {
+        "1": 20,
+        "0": 40
+      },
+      "outlier_proportion": 0.03,
+      "num_classes": 2
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "class_imbalance",
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "class_imbalance": {
+        "imbalance_degree": 0.465
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "prior_admissions": 1.0,
+          "discharge_unit": 1.0,
+          "readmit_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.0489,
+        "pair": "age ~ prior_admissions"
+      },
+      "outliers": {
+        "overall": 0.0044,
+        "by_column": {
+          "age": 0.0075,
+          "prior_admissions": 0.01,
+          "discharge_unit": 0.0,
+          "readmit_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.0807,
+        "most_skewed": "age",
+        "by_column": {
+          "age": -0.0807,
+          "prior_admissions": 0.0737
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "class_imbalance": {
+        "imbalance_degree": 0.52
+      },
+      "completeness": {
+        "overall": 0.887,
+        "by_column": {
+          "age": 0.844,
+          "prior_admissions": 0.848,
+          "discharge_unit": 0.856,
+          "readmit_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.004
+      },
+      "duplicity_by_features": {
+        "count": 1,
+        "rate": 0.004
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1322,
+        "pair": "age ~ discharge_unit"
+      },
+      "outliers": {
+        "overall": 0.0047,
+        "by_column": {
+          "age": 0.0,
+          "prior_admissions": 0.0189,
+          "discharge_unit": 0.0,
+          "readmit_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1682,
+        "most_skewed": "prior_admissions",
+        "by_column": {
+          "age": -0.0547,
+          "prior_admissions": 0.1682
+        }
+      },
+      "flags": [
+        "11.3% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ]
+    },
+    "hospital_c": {
+      "class_imbalance": {
+        "imbalance_degree": 0.9667
+      },
+      "completeness": {
+        "overall": 0.9854,
+        "by_column": {
+          "age": 0.9833,
+          "prior_admissions": 0.975,
+          "discharge_unit": 0.9833,
+          "readmit_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.05
+      },
+      "duplicity_by_features": {
+        "count": 6,
+        "rate": 0.05
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2103,
+        "pair": "age ~ prior_admissions"
+      },
+      "outliers": {
+        "overall": 0.0043,
+        "by_column": {
+          "age": 0.0,
+          "prior_admissions": 0.0171,
+          "discharge_unit": 0.0,
+          "readmit_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.5398,
+        "most_skewed": "prior_admissions",
+        "by_column": {
+          "age": 0.1925,
+          "prior_admissions": -0.5398
+        }
+      },
+      "flags": [
+        "1.5% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "class_imbalance": {
+        "imbalance_degree": 0.3333
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "prior_admissions": 1.0,
+          "discharge_unit": 1.0,
+          "readmit_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1981,
+        "pair": "age ~ discharge_unit"
+      },
+      "outliers": {
+        "overall": 0.025,
+        "by_column": {
+          "age": 0.05,
+          "prior_admissions": 0.05,
+          "discharge_unit": 0.0,
+          "readmit_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.3631,
+        "most_skewed": "prior_admissions",
+        "by_column": {
+          "age": 4.2692,
+          "prior_admissions": 4.3631
+        }
+      },
+      "flags": [
+        "2.5% outlying values",
+        "prior_admissions has skewness 4.4"
+      ]
+    }
+  },
+  "client_failures": {}
+}

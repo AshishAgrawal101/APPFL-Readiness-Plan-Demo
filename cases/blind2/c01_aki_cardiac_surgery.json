@@ -1,0 +1,82 @@
+{
+  "description": {
+    "name": "Acute kidney injury after cardiac surgery (five-hospital consortium)",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "patient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Age in years at surgery."
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "baseline_creatinine",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Pre-operative serum creatinine. European centres report it in umol/L, the two US centres in mg/dL; values were left in the local unit."
+      },
+      {
+        "name": "urine_output_6h",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Urine output summed over the first 6 post-op hours. Not charted for patients without a urinary catheter, so blank for roughly 15% of rows."
+      },
+      {
+        "name": "bypass_minutes",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Cardiopulmonary bypass duration."
+      },
+      {
+        "name": "diabetes",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "aki_48h",
+        "type": "binary",
+        "role": "target",
+        "description": "KDIGO stage 1 or higher within 48 hours of surgery."
+      }
+    ],
+    "notes": "Adult on-pump cardiac surgery, 2016-2022. AKI developed in about a quarter of patients across the consortium."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

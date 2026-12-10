@@ -1,0 +1,58 @@
+{
+  "description": {
+    "name": "Sleep apnea phenotypes",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "ahi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "oxygen_nadir",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sleep_efficiency",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "arousal_index",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "bmi",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "neck_circumference",
+        "type": "numeric",
+        "role": "feature"
+      }
+    ]
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

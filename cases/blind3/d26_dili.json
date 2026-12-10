@@ -1,0 +1,79 @@
+{
+  "description": {
+    "name": "Idiosyncratic drug-induced liver injury in new antibiotic users",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "rx_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "drug_class",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "alt_baseline",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Baseline ALT. Reported in U/L by most centres, but the Swedish and Finnish centres report in microkatal per litre."
+      },
+      {
+        "name": "alcohol_use",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "country",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "dili",
+        "type": "binary",
+        "role": "target",
+        "description": "Adjudicated DILI (RUCAM probable or higher)."
+      }
+    ],
+    "notes": "Idiosyncratic DILI is exceedingly uncommon, on the order of one case per ten thousand prescriptions."
+  },
+  "signals": {
+    "rare_outcome": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "outlier_proportion",
+      "overall_sparsity",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "class_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "Emergency department sepsis screening cohort",
+    "task": "binary_classification",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "encounter_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "age_years",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "heart_rate",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Triage heart rate, beats per minute."
+      },
+      {
+        "name": "resp_rate",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "temp_c",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "wbc",
+        "type": "numeric",
+        "role": "feature",
+        "description": "White cell count from first CBC."
+      },
+      {
+        "name": "lactate",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Serum lactate. Drawn only when the treating physician already suspected infection, so most low-risk patients never had one sent."
+      },
+      {
+        "name": "sex",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "sepsis_72h",
+        "type": "binary",
+        "role": "target",
+        "description": "Sepsis-3 criteria met within 72 hours of arrival."
+      }
+    ],
+    "notes": "Four urban emergency departments, 2019-2022. Roughly one in six visits met the sepsis definition. All sites run lactate and CBC through the same hospital-network core laboratory."
+  },
+  "signals": {
+    "missing_values": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "num_classes",
+      "data_shape",
+      "overall_sparsity",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}

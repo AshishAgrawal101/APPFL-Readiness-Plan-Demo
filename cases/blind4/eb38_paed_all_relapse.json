@@ -1,0 +1,66 @@
+{
+  "description": {
+    "name": "Paediatric ALL relapse-free survival",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "child_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "wbc_dx",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "mrd_d29",
+        "type": "numeric",
+        "role": "feature",
+        "description": "End-of-induction MRD. Gaps were multiply imputed (MICE) by the registry before release."
+      },
+      {
+        "name": "cns_status",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "immunophenotype",
+        "type": "categorical",
+        "role": "feature"
+      },
+      {
+        "name": "rfs_years",
+        "type": "numeric",
+        "role": "time"
+      },
+      {
+        "name": "relapse",
+        "type": "binary",
+        "role": "event"
+      }
+    ],
+    "notes": "Relapse in 12%."
+  },
+  "signals": {},
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion",
+      "overall_sparsity"
+    ],
+    "acceptable": [
+      "data_shape",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "data_distribution_plot",
+      "feature_correlation_plot",
+      "feature_statistics_plot"
+    ]
+  }
+}

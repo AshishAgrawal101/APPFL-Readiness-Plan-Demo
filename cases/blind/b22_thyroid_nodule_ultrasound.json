@@ -1,0 +1,67 @@
+{
+  "description": {
+    "name": "Thyroid nodule ultrasound images: malignancy on cytology or histology",
+    "task": "binary_classification",
+    "modality": "image",
+    "columns": [
+      {
+        "name": "nodule_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "us_image",
+        "type": "image",
+        "role": "feature",
+        "description": "Transverse B-mode image through the nodule's largest diameter."
+      },
+      {
+        "name": "nodule_size_mm",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "tirads_points",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hospital",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "malignant",
+        "type": "binary",
+        "role": "target"
+      }
+    ],
+    "notes": "Malignancy was confirmed in just four percent of nodules. All participating hospitals scan on the same GE LOGIQ E10 model with a shared thyroid preset and the same linear probe."
+  },
+  "signals": {
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "class_imbalance",
+      "class_distribution",
+      "num_classes",
+      "data_shape",
+      "brisque"
+    ],
+    "acceptable": [
+      "overall_sparsity",
+      "variance",
+      "skewness",
+      "entropy",
+      "kurtosis",
+      "total_variation",
+      "sharpness",
+      "class_distribution_plot",
+      "data_distribution_plot",
+      "class_variance_plot"
+    ]
+  }
+}

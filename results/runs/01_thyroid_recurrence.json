@@ -1,0 +1,317 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Thyroid cancer recurrence",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "class_imbalance",
+    "class_distribution",
+    "outlier_proportion",
+    "overall_sparsity",
+    "num_classes",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "class_imbalance": 0.27,
+      "class_distribution": {
+        "0": 275,
+        "1": 125
+      },
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.31,
+      "num_classes": 2
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.87,
+      "class_imbalance": 0.35,
+      "class_distribution": {
+        "0": 187,
+        "1": 63
+      },
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.28,
+      "num_classes": 2
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.99,
+      "class_imbalance": 0.65,
+      "class_distribution": {
+        "0": 115,
+        "1": 5
+      },
+      "outlier_proportion": 0.0,
+      "overall_sparsity": 0.34,
+      "num_classes": 2
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "class_imbalance": 0.31,
+      "class_distribution": {
+        "1": 17,
+        "0": 43
+      },
+      "outlier_proportion": 0.06,
+      "overall_sparsity": 0.32,
+      "num_classes": 2
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "class_imbalance",
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "class_imbalance": {
+        "imbalance_degree": 0.375
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "sex": 1.0,
+          "stage": 1.0,
+          "risk": 1.0,
+          "tumor_size_mm": 1.0,
+          "lymph_node_involvement": 1.0,
+          "recurred": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.102,
+        "pair": "risk ~ recurred"
+      },
+      "outliers": {
+        "overall": 0.0011,
+        "by_column": {
+          "age": 0.0075,
+          "sex": 0.0,
+          "stage": 0.0,
+          "risk": 0.0,
+          "tumor_size_mm": 0.0,
+          "lymph_node_involvement": 0.0,
+          "recurred": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.0906,
+        "most_skewed": "tumor_size_mm",
+        "by_column": {
+          "age": -0.0807,
+          "tumor_size_mm": 0.0906
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "class_imbalance": {
+        "imbalance_degree": 0.496
+      },
+      "completeness": {
+        "overall": 0.8903,
+        "by_column": {
+          "age": 0.872,
+          "sex": 0.892,
+          "stage": 0.872,
+          "risk": 0.852,
+          "tumor_size_mm": 0.904,
+          "lymph_node_involvement": 0.84,
+          "recurred": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.004
+      },
+      "duplicity_by_features": {
+        "count": 1,
+        "rate": 0.004
+      },
+      "max_pairwise_correlation": {
+        "value": 0.173,
+        "pair": "risk ~ recurred"
+      },
+      "outliers": {
+        "overall": 0.0057,
+        "by_column": {
+          "age": 0.0046,
+          "sex": 0.0,
+          "stage": 0.0,
+          "risk": 0.0,
+          "tumor_size_mm": 0.0354,
+          "lymph_node_involvement": 0.0,
+          "recurred": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.0991,
+        "most_skewed": "age",
+        "by_column": {
+          "age": -0.0991,
+          "tumor_size_mm": -0.033
+        }
+      },
+      "flags": [
+        "11.0% of values missing",
+        "0.4% duplicate rows",
+        "1 repeated on features only"
+      ]
+    },
+    "hospital_c": {
+      "class_imbalance": {
+        "imbalance_degree": 0.9167
+      },
+      "completeness": {
+        "overall": 0.9893,
+        "by_column": {
+          "age": 0.9917,
+          "sex": 0.9667,
+          "stage": 0.9833,
+          "risk": 1.0,
+          "tumor_size_mm": 0.9917,
+          "lymph_node_involvement": 0.9917,
+          "recurred": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.05
+      },
+      "duplicity_by_features": {
+        "count": 6,
+        "rate": 0.05
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2266,
+        "pair": "sex ~ risk"
+      },
+      "outliers": {
+        "overall": 0.0,
+        "by_column": {
+          "age": 0.0,
+          "sex": 0.0,
+          "stage": 0.0,
+          "risk": 0.0,
+          "tumor_size_mm": 0.0,
+          "lymph_node_involvement": 0.0,
+          "recurred": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.2635,
+        "most_skewed": "age",
+        "by_column": {
+          "age": 0.2635,
+          "tumor_size_mm": 0.086
+        }
+      },
+      "flags": [
+        "1.1% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "class_imbalance": {
+        "imbalance_degree": 0.4333
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "age": 1.0,
+          "sex": 1.0,
+          "stage": 1.0,
+          "risk": 1.0,
+          "tumor_size_mm": 1.0,
+          "lymph_node_involvement": 1.0,
+          "recurred": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.3149,
+        "pair": "risk ~ recurred"
+      },
+      "outliers": {
+        "overall": 0.0214,
+        "by_column": {
+          "age": 0.05,
+          "sex": 0.0,
+          "stage": 0.0,
+          "risk": 0.0,
+          "tumor_size_mm": 0.1,
+          "lymph_node_involvement": 0.0,
+          "recurred": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.6182,
+        "most_skewed": "tumor_size_mm",
+        "by_column": {
+          "age": 4.2692,
+          "tumor_size_mm": 4.6182
+        }
+      },
+      "flags": [
+        "2.1% outlying values",
+        "tumor_size_mm has skewness 4.6"
+      ]
+    }
+  },
+  "client_failures": {}
+}

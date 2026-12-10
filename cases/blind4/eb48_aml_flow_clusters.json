@@ -1,0 +1,63 @@
+{
+  "description": {
+    "name": "Unsupervised clustering of AML flow cytometry populations",
+    "task": "unsupervised",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "event_batch",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "cd34",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cd117",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cd33",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cd13",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hla_dr",
+        "type": "numeric",
+        "role": "feature",
+        "description": "Some tubes were not run, so this marker is missing for a portion of samples."
+      },
+      {
+        "name": "lab",
+        "type": "categorical",
+        "role": "subgroup"
+      }
+    ],
+    "notes": "Acquired on BD FACSCanto II at two labs and Beckman Coulter Navios at the third; antibody panels/fluorochromes differ."
+  },
+  "signals": {
+    "missing_values": true,
+    "site_measurement_diff": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "outlier_proportion",
+      "data_distribution_plot"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "feature_correlation_plot"
+    ]
+  }
+}

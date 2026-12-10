@@ -1,0 +1,298 @@
+{
+  "mode": "serial_synthetic",
+  "appfl_version": "1.12.0",
+  "python_version": "3.12.10",
+  "dataset": "Post-surgery cohort",
+  "approved_checks": [
+    "sample_size",
+    "completeness",
+    "class_imbalance",
+    "class_distribution",
+    "outlier_proportion",
+    "num_classes",
+    "data_distribution_plot"
+  ],
+  "client_results": {
+    "hospital_a": {
+      "sample_size": 400,
+      "completeness": 1.0,
+      "class_imbalance": 0.24,
+      "class_distribution": {
+        "0": 269,
+        "1": 131
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_b": {
+      "sample_size": 250,
+      "completeness": 0.87,
+      "class_imbalance": 0.37,
+      "class_distribution": {
+        "0": 191,
+        "1": 59
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_c": {
+      "sample_size": 120,
+      "completeness": 0.99,
+      "class_imbalance": 0.66,
+      "class_distribution": {
+        "0": 116,
+        "1": 4
+      },
+      "outlier_proportion": 0.0,
+      "num_classes": 2
+    },
+    "hospital_d": {
+      "sample_size": 60,
+      "completeness": 1.0,
+      "class_imbalance": 0.21,
+      "class_distribution": {
+        "0": 39,
+        "1": 21
+      },
+      "outlier_proportion": 0.05,
+      "num_classes": 2
+    }
+  },
+  "plots_made": {
+    "hospital_a": [
+      "data_distribution_plot"
+    ],
+    "hospital_b": [
+      "data_distribution_plot"
+    ],
+    "hospital_c": [
+      "data_distribution_plot"
+    ],
+    "hospital_d": [
+      "data_distribution_plot"
+    ]
+  },
+  "aidrin_version": "2026.11.1",
+  "aidrin_checks": [
+    "class_imbalance",
+    "completeness",
+    "duplicity",
+    "duplicity_by_features",
+    "max_pairwise_correlation",
+    "outliers",
+    "constant_feature_count",
+    "skewness"
+  ],
+  "aidrin_results": {
+    "hospital_a": {
+      "class_imbalance": {
+        "imbalance_degree": 0.345
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "pt_age": 1.0,
+          "asa_class": 1.0,
+          "op_minutes": 1.0,
+          "creat_preop": 1.0,
+          "flag_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.0625,
+        "pair": "op_minutes ~ flag_30d"
+      },
+      "outliers": {
+        "overall": 0.003,
+        "by_column": {
+          "pt_age": 0.0075,
+          "asa_class": 0.0,
+          "op_minutes": 0.0025,
+          "creat_preop": 0.005,
+          "flag_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.0954,
+        "most_skewed": "creat_preop",
+        "by_column": {
+          "pt_age": -0.0807,
+          "op_minutes": 0.0294,
+          "creat_preop": 0.0954
+        }
+      },
+      "flags": []
+    },
+    "hospital_b": {
+      "class_imbalance": {
+        "imbalance_degree": 0.528
+      },
+      "completeness": {
+        "overall": 0.8992,
+        "by_column": {
+          "pt_age": 0.896,
+          "asa_class": 0.868,
+          "op_minutes": 0.868,
+          "creat_preop": 0.864,
+          "flag_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.1174,
+        "pair": "asa_class ~ flag_30d"
+      },
+      "outliers": {
+        "overall": 0.0092,
+        "by_column": {
+          "pt_age": 0.0045,
+          "asa_class": 0.0,
+          "op_minutes": 0.0092,
+          "creat_preop": 0.0324,
+          "flag_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.1648,
+        "most_skewed": "creat_preop",
+        "by_column": {
+          "pt_age": -0.0738,
+          "op_minutes": -0.1576,
+          "creat_preop": 0.1648
+        }
+      },
+      "flags": [
+        "10.1% of values missing"
+      ]
+    },
+    "hospital_c": {
+      "class_imbalance": {
+        "imbalance_degree": 0.9333
+      },
+      "completeness": {
+        "overall": 0.9883,
+        "by_column": {
+          "pt_age": 0.9917,
+          "asa_class": 0.975,
+          "op_minutes": 0.9833,
+          "creat_preop": 0.9917,
+          "flag_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.05
+      },
+      "duplicity_by_features": {
+        "count": 6,
+        "rate": 0.05
+      },
+      "max_pairwise_correlation": {
+        "value": 0.2382,
+        "pair": "op_minutes ~ flag_30d"
+      },
+      "outliers": {
+        "overall": 0.0,
+        "by_column": {
+          "pt_age": 0.0,
+          "asa_class": 0.0,
+          "op_minutes": 0.0,
+          "creat_preop": 0.0,
+          "flag_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 0.5249,
+        "most_skewed": "op_minutes",
+        "by_column": {
+          "pt_age": 0.1849,
+          "op_minutes": -0.5249,
+          "creat_preop": 0.0445
+        }
+      },
+      "flags": [
+        "1.2% of values missing",
+        "5.0% duplicate rows",
+        "6 repeated on features only"
+      ]
+    },
+    "hospital_d": {
+      "class_imbalance": {
+        "imbalance_degree": 0.3
+      },
+      "completeness": {
+        "overall": 1.0,
+        "by_column": {
+          "pt_age": 1.0,
+          "asa_class": 1.0,
+          "op_minutes": 1.0,
+          "creat_preop": 1.0,
+          "flag_30d": 1.0
+        }
+      },
+      "duplicity": {
+        "rate": 0.0
+      },
+      "duplicity_by_features": {
+        "count": 0,
+        "rate": 0.0
+      },
+      "max_pairwise_correlation": {
+        "value": 0.284,
+        "pair": "pt_age ~ creat_preop"
+      },
+      "outliers": {
+        "overall": 0.0367,
+        "by_column": {
+          "pt_age": 0.05,
+          "asa_class": 0.0,
+          "op_minutes": 0.05,
+          "creat_preop": 0.0833,
+          "flag_30d": 0.0
+        }
+      },
+      "constant_feature_count": {
+        "count": 0,
+        "columns": []
+      },
+      "skewness": {
+        "max_abs": 4.3646,
+        "most_skewed": "op_minutes",
+        "by_column": {
+          "pt_age": 4.2692,
+          "op_minutes": 4.3646,
+          "creat_preop": 4.2388
+        }
+      },
+      "flags": [
+        "3.7% outlying values",
+        "op_minutes has skewness 4.4"
+      ]
+    }
+  },
+  "client_failures": {}
+}

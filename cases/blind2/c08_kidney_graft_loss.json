@@ -1,0 +1,80 @@
+{
+  "description": {
+    "name": "Death-censored kidney graft survival in adult deceased-donor recipients",
+    "task": "time_to_event",
+    "modality": "tabular",
+    "columns": [
+      {
+        "name": "recipient_id",
+        "type": "id",
+        "role": "id"
+      },
+      {
+        "name": "donor_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "cold_ischaemia_h",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "hla_mismatches",
+        "type": "numeric",
+        "role": "feature",
+        "description": "HLA-A/B/DR mismatch count (0-6). Typing results were never entered for transplants performed before 2012, so those rows are blank."
+      },
+      {
+        "name": "recipient_age",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "dialysis_vintage_months",
+        "type": "numeric",
+        "role": "feature"
+      },
+      {
+        "name": "delayed_graft_function",
+        "type": "binary",
+        "role": "feature"
+      },
+      {
+        "name": "transplant_centre",
+        "type": "categorical",
+        "role": "subgroup"
+      },
+      {
+        "name": "graft_loss",
+        "type": "binary",
+        "role": "event",
+        "description": "Return to dialysis or re-transplant; death with a functioning graft is censored."
+      },
+      {
+        "name": "followup_years",
+        "type": "numeric",
+        "role": "time"
+      }
+    ],
+    "notes": "Graft failures were uncommon: 14 events among 612 recipients over the follow-up window."
+  },
+  "signals": {
+    "missing_values": true,
+    "rare_outcome": true
+  },
+  "expected": {
+    "required": [
+      "sample_size",
+      "completeness",
+      "time_to_event_imbalance",
+      "outlier_proportion"
+    ],
+    "acceptable": [
+      "data_shape",
+      "overall_sparsity",
+      "data_distribution_plot",
+      "feature_correlation_plot"
+    ]
+  }
+}
