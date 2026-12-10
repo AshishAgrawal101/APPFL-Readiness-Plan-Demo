@@ -19,6 +19,19 @@
         "two_round": 10
       }
     },
+    "safe_plans": {
+      "text_only": 200,
+      "two_round": 200
+    },
+    "right_after_questions_answered": {
+      "text_only": 172,
+      "two_round": 180
+    },
+    "two_round_site_errors": {
+      "missed_real_difference": 5,
+      "false_alarm_from_summaries": 1,
+      "false_alarm_from_text": 4
+    },
     "cases_with_questions": {
       "text_only": 28,
       "two_round": 4
@@ -36,6 +49,11 @@
     "ea01_aki_rrt_cardsurg": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -55,6 +73,11 @@
     "ea02_echo_lv_thrombus": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -74,6 +97,11 @@
     "ea03_hd_survival": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -93,6 +121,11 @@
     "ea04_egfr_slope": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -117,6 +150,11 @@
     "ea05_ward_ihca": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -136,6 +174,11 @@
     "ea06_ed_triage_esi": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -155,6 +198,11 @@
     "ea07_cta_aaa_rupture": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": true,
       "asked_two_round": true,
       "measured": {
@@ -179,6 +227,11 @@
     "ea08_evar_reintervention": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -198,6 +251,11 @@
     "ea09_sepsis_phenotypes": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -217,6 +275,11 @@
     "ea10_trali_prediction": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -236,6 +299,11 @@
     "ea11_intraop_blood_loss": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -255,6 +323,11 @@
     "ea12_ecg_rhythm_images": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -274,6 +347,11 @@
     "ea13_ponv_prediction": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -293,6 +371,11 @@
     "ea14_hf_readmission": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -312,6 +395,11 @@
     "ea15_cin_after_pci": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -338,6 +426,11 @@
         "rare_outcome"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -359,6 +452,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -383,6 +481,11 @@
     "ea18_mtp_activation": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -402,6 +505,11 @@
     "ea19_ktx_graft_loss": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -421,6 +529,11 @@
     "ea20_pad_amputation": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -440,6 +553,11 @@
     "ea21_ed_frequent_attenders": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -463,6 +581,11 @@
       "wrong_two_round": [
         "missing_values"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -482,6 +605,11 @@
     "ea23_ckd_stage_kdigo": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -501,6 +629,11 @@
     "ea24_icu_delirium_onset": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -520,6 +653,11 @@
     "ea25_periop_anaphylaxis": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -544,6 +682,11 @@
     "ea26_post_transfusion_hb": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -563,6 +706,11 @@
     "ea27_ctpa_pe": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -582,6 +730,11 @@
     "ea28_sepsis_28d_mortality": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -603,6 +756,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -627,6 +785,11 @@
     "ea30_shock_type": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -648,6 +811,11 @@
         "rare_outcome"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -667,6 +835,11 @@
     "ea32_echo_view_class": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -686,6 +859,11 @@
     "ea33_stent_thrombosis": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -705,6 +883,11 @@
     "ea34_hd_ktv": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -729,6 +912,11 @@
     "ea35_intradialytic_hypotension": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -748,6 +936,11 @@
     "ea36_holter_beat_clusters": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -772,6 +965,11 @@
     "ea37_cea_stroke_30d": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -791,6 +989,11 @@
     "ea38_carotid_plaque_us": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -812,6 +1015,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -836,6 +1044,11 @@
     "ea40_ed_disposition": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -855,6 +1068,11 @@
     "ea41_icu_los": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -874,6 +1092,11 @@
     "ea42_cardiac_postop_delirium": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -893,6 +1116,11 @@
     "ea43_hd_catheter_crbsi": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -912,6 +1140,11 @@
     "ea44_cxr_pulm_oedema": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -931,6 +1164,11 @@
     "ea45_vte_after_vascular": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -950,6 +1188,11 @@
     "ea46_ecg_rhythm_tabular": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -978,6 +1221,11 @@
       "wrong_two_round": [
         "missing_values"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -999,6 +1247,11 @@
         "rare_outcome"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1018,6 +1271,11 @@
     "ea49_aki_renal_recovery": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1037,6 +1295,11 @@
     "ea50_chest_drain_output": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1065,6 +1328,11 @@
       "wrong_two_round": [
         "missing_values"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": true,
       "measured": {
@@ -1084,6 +1352,11 @@
     "eb02_lung_nodule_ct": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -1103,6 +1376,11 @@
     "eb03_melanoma_dermoscopy": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1127,6 +1405,11 @@
     "eb04_dr_fundus_grade": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1146,6 +1429,11 @@
     "eb05_aml_os": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1170,6 +1458,11 @@
     "eb06_cll_pfs": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1189,6 +1482,11 @@
     "eb07_glioma_mri_grade": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1213,6 +1511,11 @@
     "eb08_prostate_rt_rectal_tox": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1232,6 +1535,11 @@
     "eb09_hn_saliva_flow": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1253,6 +1561,11 @@
         "rare_outcome"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1276,6 +1589,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1295,6 +1613,11 @@
     "eb12_cervical_cytology": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -1314,6 +1637,11 @@
     "eb13_glaucoma_vf_md": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1335,6 +1663,11 @@
         "rare_outcome"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1354,6 +1687,11 @@
     "eb15_lymphoma_pet_cmr": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1382,6 +1720,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1401,6 +1744,11 @@
     "eb17_crc_msi": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -1420,6 +1768,11 @@
     "eb18_breast_pcr": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1443,6 +1796,11 @@
       "wrong_two_round": [
         "missing_values"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1467,6 +1825,11 @@
     "eb20_cxr_pneumothorax_post_biopsy": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1486,6 +1849,11 @@
     "eb21_bm_cell_morphology": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -1505,6 +1873,11 @@
     "eb22_rt_dvh_clusters": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1524,6 +1897,11 @@
     "eb23_cscc_recurrence": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1547,6 +1925,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -1571,6 +1954,11 @@
     "eb25_cancer_vte": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1599,6 +1987,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1620,6 +2013,11 @@
       "wrong_two_round": [
         "rare_outcome"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -1639,6 +2037,11 @@
     "eb28_oct_macula_unsup": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1658,6 +2061,11 @@
     "eb29_rad_pneumonitis": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1677,6 +2085,11 @@
     "eb30_psoriasis_pasi_photo": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1696,6 +2109,11 @@
     "eb31_cataract_locs": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1715,6 +2133,11 @@
     "eb32_renal_mass_subtype": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1736,6 +2159,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1755,6 +2183,11 @@
     "eb34_hodgkin_cardiac_late": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1779,6 +2212,11 @@
     "eb35_rop_treatment": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1798,6 +2236,11 @@
     "eb36_myeloma_mrd": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1817,6 +2260,11 @@
     "eb37_meso_morphometry_unsup": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1836,6 +2284,11 @@
     "eb38_paed_all_relapse": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1855,6 +2308,11 @@
     "eb39_bcc_histo_subtype": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1874,6 +2332,11 @@
     "eb40_rt_setup_error": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1898,6 +2361,11 @@
     "eb41_ici_hepatitis": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1917,6 +2385,11 @@
     "eb42_keratoconus_topo": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1938,6 +2411,11 @@
       "wrong_two_round": [
         "rare_outcome"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1957,6 +2435,11 @@
     "eb44_srs_brain_mets_lf": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -1981,6 +2464,11 @@
     "eb45_anaemia_type": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2005,6 +2493,11 @@
     "eb46_atopic_easi": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2024,6 +2517,11 @@
     "eb47_her2_ihc_score": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2043,6 +2541,11 @@
     "eb48_aml_flow_clusters": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2067,6 +2570,11 @@
     "eb49_melanoma_slnb": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2086,6 +2594,11 @@
     "eb50_pv_thrombosis": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2110,6 +2623,11 @@
     "ec01_neonatal_eos": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2131,6 +2649,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2155,6 +2678,11 @@
     "ec03_bronchiolitis_los": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2178,6 +2706,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": true,
       "asked_two_round": true,
       "measured": {
@@ -2197,6 +2730,11 @@
     "ec05_adhd_presentation": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -2216,6 +2754,11 @@
     "ec06_mci_to_dementia": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2239,6 +2782,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2258,6 +2806,11 @@
     "ec08_sudi_risk": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2277,6 +2830,11 @@
     "ec09_eeg_seizure_type": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -2296,6 +2854,11 @@
     "ec10_pph_prediction": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2315,6 +2878,11 @@
     "ec11_depression_symptom_clusters": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2334,6 +2902,11 @@
     "ec12_falls_community_elderly": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2353,6 +2926,11 @@
     "ec13_neonatal_bilirubin": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -2377,6 +2955,11 @@
     "ec14_cp_gmfcs": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2396,6 +2979,11 @@
     "ec15_schizophrenia_relapse": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2415,6 +3003,11 @@
     "ec16_rop_treatment_fundus": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2439,6 +3032,11 @@
     "ec17_autism_toddler_screen": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2458,6 +3056,11 @@
     "ec18_parkinson_updrs_change": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2482,6 +3085,11 @@
     "ec19_gdm_prediction": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2501,6 +3109,11 @@
     "ec20_suicide_attempt_post_discharge": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2522,6 +3135,11 @@
       "wrong_two_round": [
         "rare_outcome"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2541,6 +3159,11 @@
     "ec22_postop_delirium_older": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -2560,6 +3183,11 @@
     "ec23_frailty_phenotypes": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2579,6 +3207,11 @@
     "ec24_vlbw_mortality": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2605,6 +3238,11 @@
         "site_measurement_diff"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2629,6 +3267,11 @@
     "ec26_migraine_days": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2648,6 +3291,11 @@
     "ec27_ct_head_elderly_falls": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2667,6 +3315,11 @@
     "ec28_bipolar_episode": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -2686,6 +3339,11 @@
     "ec29_epilepsy_surgery_outcome": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2707,6 +3365,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -2731,6 +3394,11 @@
     "ec31_child_bmi_z": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2750,6 +3418,11 @@
     "ec32_ivh_cranial_us": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2769,6 +3442,11 @@
     "ec33_als_survival": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2790,6 +3468,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2809,6 +3492,11 @@
     "ec35_stillbirth_risk": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2828,6 +3516,11 @@
     "ec36_older_adult_ade": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2852,6 +3545,11 @@
     "ec37_tbi_gose": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -2871,6 +3569,11 @@
     "ec38_nec_preterm": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2895,6 +3598,11 @@
     "ec39_dementia_mri_stage": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2916,6 +3624,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2935,6 +3648,11 @@
     "ec41_asthma_exacerbation_child": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2959,6 +3677,11 @@
     "ec42_perinatal_epds": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -2982,6 +3705,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -3006,6 +3734,11 @@
     "ec44_neonatal_hypoglycaemia": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3025,6 +3758,11 @@
     "ec45_gbs_mortality": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3046,6 +3784,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3067,6 +3810,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -3086,6 +3834,11 @@
     "ec48_ms_disability_progression": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3105,6 +3858,11 @@
     "ec49_placenta_chorio_wsi": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3124,6 +3882,11 @@
     "ec50_cognitive_trajectories_older": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3148,6 +3911,11 @@
     "ed01_ili_flu_pcr": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3172,6 +3940,11 @@
     "ed02_tb_outcome_who": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3191,6 +3964,11 @@
     "ed03_hiv_vl_failure": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3215,6 +3993,11 @@
     "ed04_gp_admission_7d": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3234,6 +4017,11 @@
     "ed05_hba1c_12m": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3257,6 +4045,11 @@
       "wrong_two_round": [
         "rare_outcome"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3276,6 +4069,11 @@
     "ed07_cgm_profiles": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3300,6 +4098,11 @@
     "ed08_thyroid_us_tirads": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3324,6 +4127,11 @@
     "ed09_dr_fundus_referable": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": true,
       "measured": {
@@ -3347,6 +4155,11 @@
       "wrong_two_round": [
         "missing_values"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3366,6 +4179,11 @@
     "ed11_perio_tooth_loss": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3387,6 +4205,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3411,6 +4234,11 @@
     "ed13_silicosis_cxr": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3435,6 +4263,11 @@
     "ed14_needlestick_year": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3454,6 +4287,11 @@
     "ed15_shift_sleep_eff": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3473,6 +4311,11 @@
     "ed16_smartwatch_af": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3492,6 +4335,11 @@
     "ed17_rpm_bp_crisis": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3511,6 +4359,11 @@
     "ed18_hf_telemonitor_readmit": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3530,6 +4383,11 @@
     "ed19_t2d_prs_casecontrol": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3554,6 +4412,11 @@
     "ed20_multiomics_tumour_clusters": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3575,6 +4438,11 @@
         "missing_values"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3594,6 +4462,11 @@
     "ed22_microbiome_enterotypes": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3613,6 +4486,11 @@
     "ed23_mody_detection": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3632,6 +4510,11 @@
     "ed24_covid_inhosp_death": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3658,6 +4541,11 @@
       "wrong_two_round": [
         "rare_outcome"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3677,6 +4565,11 @@
     "ed26_malaria_microscopy": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3696,6 +4589,11 @@
     "ed27_hpv_vax_survey": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3715,6 +4613,11 @@
     "ed28_waist_survey": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3739,6 +4642,11 @@
     "ed29_quitline_6m": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3758,6 +4666,11 @@
     "ed30_vax_anaphylaxis": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3777,6 +4690,11 @@
     "ed31_measles_district_clusters": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -3796,6 +4714,11 @@
     "ed32_hcv_svr_failure": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3820,6 +4743,11 @@
     "ed33_uti_cipro_ast": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3846,6 +4774,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3865,6 +4798,11 @@
     "ed35_frailty_phenotypes": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3884,6 +4822,11 @@
     "ed36_gdm_ogtt": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3912,6 +4855,11 @@
       "wrong_two_round": [
         "rare_outcome"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3936,6 +4884,11 @@
     "ed38_adrenal_ct_lesion": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -3959,6 +4912,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -3978,6 +4936,11 @@
     "ed40_blood_lead_smelter": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4002,6 +4965,11 @@
     "ed41_pesticide_symptoms": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4021,6 +4989,11 @@
     "ed42_burnout_clusters": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4040,6 +5013,11 @@
     "ed43_lbp_return_to_work": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4059,6 +5037,11 @@
     "ed44_cdiff_recurrence": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4087,6 +5070,11 @@
       "wrong_two_round": [
         "site_measurement_diff"
       ],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": false,
+      "right_after_answers_two_round": false,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4106,6 +5094,11 @@
     "ed46_scrna_immune_states": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4125,6 +5118,11 @@
     "ed47_malocclusion_class": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4146,6 +5144,11 @@
         "site_measurement_diff"
       ],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": true,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {
@@ -4170,6 +5173,11 @@
     "ed49_dfu_amputation": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": false,
       "asked_two_round": false,
       "measured": {
@@ -4189,6 +5197,11 @@
     "ed50_steps_weight_wellness": {
       "wrong_text_only": [],
       "wrong_two_round": [],
+      "safe_text_only": true,
+      "safe_two_round": true,
+      "right_after_answers_text_only": true,
+      "right_after_answers_two_round": true,
+      "site_truth": false,
       "asked_text_only": true,
       "asked_two_round": false,
       "measured": {

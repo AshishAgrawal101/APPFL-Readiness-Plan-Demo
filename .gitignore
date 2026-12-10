@@ -10,15 +10,13 @@ training/openml_corpus.json
 training/fetch.log
 __pycache__/
 
-# Kept locally, not published: the OpenML experiment (a negative result, see
-# WRITEUP.md) and results from earlier test rounds the write-up summarizes.
+# Kept locally, not published: the OpenML experiment code (a negative result,
+# see WRITEUP.md; its scores are in results/) and stale early results.
 autoplan/openml_model.json
 training/fetch_openml.py
 training/train_model.py
-results/training_openml.json
-results/blind/
-results/blind2/
-results/blind3/
 results/eval_*.json
 results/_unused_empty_index.json
-results/blind4/eval_rules+openml.json
+
+# Answers saved by --answer / --ask-ai stay on your computer.
+autoplan/label_index.json

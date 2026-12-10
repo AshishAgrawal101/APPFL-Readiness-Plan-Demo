@@ -31,7 +31,7 @@ from autoplan.policy import SIGNALS
 from autoplan.profile_module import summarize
 from autoplan.profile_round import facts_from_profiles, module_configs
 from autoplan.proposers import make_proposer
-from evaluate import load_cases
+from evaluate import load_cases, score_case
 
 HERE = Path(__file__).parent
 UNIT_FACTORS = (2.2046, 0.4536, 88.4, 1 / 88.4, 18.0, 1 / 18.0, 10.0, 0.1, 2.54, 1000.0)
@@ -137,14 +137,20 @@ def main(argv=None):
 
     proposer = make_proposer("rules+learned", index=LabelIndex(path=HERE / "results" / "_unused_empty_index.json"))
     rows, by_kind = {}, Counter()
-    for offset, (name, description, _, truth) in enumerate(load_cases(args.cases)):
+    for offset, (name, description, expected, truth) in enumerate(load_cases(args.cases)):
         sites, done = truth_sites(description, truth, args.seed * 1000 + offset)
         measured = facts_from_profiles(description, profiles_for(description, sites))
         text = proposer.propose(description)
         both = proposer.propose(description, measured)
         wrong_text = [s for s in SIGNALS if bool(text["flags"][s]) != bool(truth.get(s))]
         wrong_both = [s for s in SIGNALS if bool(both["flags"][s]) != bool(truth.get(s))]
+        score_text = score_case(text, description, expected, truth)
+        score_both = score_case(both, description, expected, truth)
         rows[name] = {"wrong_text_only": wrong_text, "wrong_two_round": wrong_both,
+                      "safe_text_only": score_text["safe"], "safe_two_round": score_both["safe"],
+                      "right_after_answers_text_only": not score_text["errors_after_answers"],
+                      "right_after_answers_two_round": not score_both["errors_after_answers"],
+                      "site_truth": bool(truth.get("site_measurement_diff")),
                       "asked_text_only": bool(text["questions"]), "asked_two_round": bool(both["questions"]),
                       "measured": {k: v[0] for k, v in measured.items()},
                       "evidence": {k: v[1] for k, v in measured.items()}, "simulated": done}
@@ -168,6 +174,20 @@ def main(argv=None):
         "all_three_right": {"text_only": count("wrong_text_only"), "two_round": count("wrong_two_round")},
         "wrong_by_fact": {s: {"text_only": count("wrong_text_only", s), "two_round": count("wrong_two_round", s)}
                           for s in SIGNALS},
+        "safe_plans": {"text_only": sum(r["safe_text_only"] for r in rows.values()),
+                       "two_round": sum(r["safe_two_round"] for r in rows.values())},
+        "right_after_questions_answered": {
+            "text_only": sum(r["right_after_answers_text_only"] for r in rows.values()),
+            "two_round": sum(r["right_after_answers_two_round"] for r in rows.values())},
+        "two_round_site_errors": {
+            "missed_real_difference": sum("site_measurement_diff" in r["wrong_two_round"] and r["site_truth"]
+                                          for r in rows.values()),
+            "false_alarm_from_summaries": sum("site_measurement_diff" in r["wrong_two_round"]
+                                              and not r["site_truth"] and bool(r["measured"]["site_measurement_diff"])
+                                              for r in rows.values()),
+            "false_alarm_from_text": sum("site_measurement_diff" in r["wrong_two_round"]
+                                         and not r["site_truth"] and not r["measured"]["site_measurement_diff"]
+                                         for r in rows.values())},
         "cases_with_questions": {"text_only": sum(r["asked_text_only"] for r in rows.values()),
                                  "two_round": sum(r["asked_two_round"] for r in rows.values())},
         "site_diff_seen_in_profiles_by_kind": {

@@ -1,0 +1,2143 @@
+{
+  "proposer": "rules+learned",
+  "summary": {
+    "cases": 30,
+    "mean_required_recall": 0.961,
+    "cases_with_all_required": 24,
+    "total_noise_checks": 0,
+    "total_rejected_checks": 0,
+    "cases_asking_for_raw_records": 0,
+    "mean_precision": 1.0,
+    "checks_that_break_on_missing": 0,
+    "cases_with_all_flags_right": 15,
+    "flag_errors_by_signal": {
+      "missing_values": 11,
+      "rare_outcome": 1,
+      "site_measurement_diff": 6
+    },
+    "exact_cases": 15
+  },
+  "cases": {
+    "c01_aki_cardiac_surgery": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column urine_output_6h: Not charted for patients without a urinary catheter, so blank for roughly 15% of rows.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "Sites measure differently (column baseline_creatinine: European centres report it in umol/L, the two US centres in mg/dL;). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c02_preterm_preeclampsia": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "The outcome is rare (notes: Preterm preeclampsia developed in roughly one woman in forty.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (maternity_unit); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c03_phq9_psychotherapy": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.52). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c04_sepsis_survival": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column lactate_initial: Drawn only when the treating team suspected hypoperfusion, so a good share of encounters have none.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c05_dr_fundus_grading": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque",
+        "sharpness"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque",
+        "sharpness"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "flag_errors": [
+        "rare_outcome"
+      ],
+      "warnings": [
+        "The outcome is rare (text model, probability 0.57). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "Sites measure differently (notes: Images were taken with whatever non-mydriatic camera each clinic owned: Topcon NW400 at three clinics, Canon CR-2 at two, and an Optos ultra-widefield system at the referral centre, so field of view, resolution and colour balance vary by site.). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c06_hip_fracture_mortality": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.53). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (trust); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c07_hba1c_transatlantic": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "missed_required": [
+        "data_distribution_plot"
+      ],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 0.75,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "site_measurement_diff"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.54). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (practice); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c08_kidney_graft_loss": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column hla_mismatches: Typing results were never entered for transplants performed before 2012, so those rows are blank.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Graft failures were uncommon: 14 events among 612 recipients over the follow-up window.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (transplant_centre); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c09_child_caries_risk": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.52). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (school); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c10_melanoma_dermoscopy": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque",
+        "sharpness"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque",
+        "sharpness"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "flag_errors": [],
+      "warnings": [
+        "The outcome is rare (column melanoma: Melanomas make up just 1.8% of lesions in the collection.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "Sites measure differently (notes: Clinics captured lesions on different dermatoscopes: polarised DermLite DL4 attached to phones at some, non-polarised Heine Delta 20 with contact fluid at others, at different resolutions and lighting.). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c11_tumour_expression_clusters": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "missed_required": [
+        "data_distribution_plot"
+      ],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 0.75,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "site_measurement_diff"
+      ],
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (cohort); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c12_smoking_survey": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column household_income: This item was optional and respondents who chose 'prefer not to say' are stored with no value.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (state); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c13_bp_control_primary_care": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.58). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (practice); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c14_af_smartwatch": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column hrv_rmssd_night: Nights when the watch was not worn produce no value, so gaps are common.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Adjudicated AF turned up in fewer than 3 of every 100 participants.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "Sites measure differently (notes: Participants wore their own devices: Apple Watch at one site, Fitbit Sense at another and Samsung Galaxy Watch at the third, each with its own proprietary PPG sampling and processing.). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (enrolment_site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c15_lung_adeno_histology": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque"
+      ],
+      "missed_required": [
+        "sharpness"
+      ],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 0.875,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values",
+        "site_measurement_diff"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.51). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c16_pneumothorax_cxr": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "The outcome is rare (notes: About 4 in every hundred films show a pneumothorax.). Some sites may report class counts below 5; suppress or merge small counts before sharing."
+      ]
+    },
+    "c17_icu_delirium": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (icu); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c18_nec_preterm": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column cord_arterial_ph: otherwise not available.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: NEC incidence ran at roughly 30 per 1,000 VLBW admissions across the network.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (nicu); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c19_liver_fibrosis_stage": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.61). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c20_hf_readmission": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c21_screening_mammography": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "The outcome is rare (notes: the yield is roughly 5 cancers per 1,000 screens.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (screening_unit); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c22_copd_fev1": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "missed_required": [
+        "data_distribution_plot"
+      ],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 0.75,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values",
+        "site_measurement_diff"
+      ],
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c23_stroke_phenotypes": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (region); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c24_hiv_virologic_failure": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c25_covid_icu_admission": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.53). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Urban tertiary hospitals transferred about a fifth of COVID admissions to intensive care, but at the rural community hospitals ICU admission was a rare event, under 2% of admissions.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c26_ra_disease_activity": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion"
+      ],
+      "missed_required": [
+        "data_distribution_plot"
+      ],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 0.8571428571428571,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "site_measurement_diff"
+      ],
+      "warnings": [
+        "Values are expected to be missing (column anti_ccp_positive: Only tested if serostatus was not already documented;). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c27_birthweight": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column maternal_height_cm: Not routinely recorded in antenatal notes;). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c28_acl_tear_mri": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "data_shape",
+        "brisque"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "data_shape",
+        "brisque"
+      ],
+      "missed_required": [
+        "sharpness"
+      ],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 0.8571428571428571,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values",
+        "site_measurement_diff"
+      ],
+      "warnings": [
+        "Values are expected to be missing (notes: no slices are missing.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (centre); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c29_tb_treatment_outcome": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "warnings": [
+        "Values are expected to be missing (column hiv_status: left blank when the patient declined testing or the result never came back.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (district); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    },
+    "c30_paediatric_dka": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.55). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Only 11 of 847 children experienced a DKA admission during follow-up.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ]
+    }
+  },
+  "raw_proposals": {
+    "c01_aki_cardiac_surgery": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Sites measure differently; compare value distributions."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "warnings": [
+        "Values are expected to be missing (column urine_output_6h: Not charted for patients without a urinary catheter, so blank for roughly 15% of rows.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "Sites measure differently (column baseline_creatinine: European centres report it in umol/L, the two US centres in mg/dL;). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c02_preterm_preeclampsia": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "The outcome is rare (notes: Preterm preeclampsia developed in roughly one woman in forty.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (maternity_unit); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c03_phq9_psychotherapy": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.52). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c04_sepsis_survival": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Share of censored records differs by site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (column lactate_initial: Drawn only when the treating team suspected hypoperfusion, so a good share of encounters have none.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c05_dr_fundus_grading": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Different imaging devices give different sharpness."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "warnings": [
+        "The outcome is rare (text model, probability 0.57). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "Sites measure differently (notes: Images were taken with whatever non-mydriatic camera each clinic owned: Topcon NW400 at three clinics, Canon CR-2 at two, and an Optos ultra-widefield system at the referral centre, so field of view, resolution and colour balance vary by site.). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c06_hip_fracture_mortality": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.53). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (trust); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c07_hba1c_transatlantic": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.54). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (practice); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c08_kidney_graft_loss": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Share of censored records differs by site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (column hla_mismatches: Typing results were never entered for transplants performed before 2012, so those rows are blank.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Graft failures were uncommon: 14 events among 612 recipients over the follow-up window.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (transplant_centre); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c09_child_caries_risk": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.52). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (school); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c10_melanoma_dermoscopy": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Different imaging devices give different sharpness."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "warnings": [
+        "The outcome is rare (column melanoma: Melanomas make up just 1.8% of lesions in the collection.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "Sites measure differently (notes: Clinics captured lesions on different dermatoscopes: polarised DermLite DL4 attached to phones at some, non-polarised Heine Delta 20 with contact fluid at others, at different resolutions and lighting.). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c11_tumour_expression_clusters": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (cohort); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c12_smoking_survey": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (column household_income: This item was optional and respondents who chose 'prefer not to say' are stored with no value.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (state); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c13_bp_control_primary_care": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.58). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (practice); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c14_af_smartwatch": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Sites measure differently; compare value distributions."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": true
+      },
+      "warnings": [
+        "Values are expected to be missing (column hrv_rmssd_night: Nights when the watch was not worn produce no value, so gaps are common.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Adjudicated AF turned up in fewer than 3 of every 100 participants.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "Sites measure differently (notes: Participants wore their own devices: Apple Watch at one site, Fitbit Sense at another and Samsung Galaxy Watch at the third, each with its own proprietary PPG sampling and processing.). Harmonize units or devices before pooling a model.",
+        "APPFL's built-in checks cannot split results by subgroup column (enrolment_site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c15_lung_adeno_histology": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.51). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c16_pneumothorax_cxr": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "The outcome is rare (notes: About 4 in every hundred films show a pneumothorax.). Some sites may report class counts below 5; suppress or merge small counts before sharing."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c17_icu_delirium": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (icu); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c18_nec_preterm": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Share of censored records differs by site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (column cord_arterial_ph: otherwise not available.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: NEC incidence ran at roughly 30 per 1,000 VLBW admissions across the network.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (nicu); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c19_liver_fibrosis_stage": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.61). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c20_hf_readmission": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Share of censored records differs by site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c21_screening_mammography": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "The outcome is rare (notes: the yield is roughly 5 cancers per 1,000 screens.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (screening_unit); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c22_copd_fev1": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c23_stroke_phenotypes": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (region); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c24_hiv_virologic_failure": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c25_covid_icu_admission": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.53). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Urban tertiary hospitals transferred about a fifth of COVID admissions to intensive care, but at the rural community hospitals ICU admission was a rare event, under 2% of admissions.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c26_ra_disease_activity": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (column anti_ccp_positive: Only tested if serostatus was not already documented;). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (site); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c27_birthweight": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (column maternal_height_cm: Not routinely recorded in antenatal notes;). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (hospital); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c28_acl_tear_mri": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (notes: no slices are missing.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (centre); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c29_tb_treatment_outcome": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (column hiv_status: left blank when the patient declined testing or the result never came back.). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (district); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "c30_paediatric_dka": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Share of censored records differs by site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "warnings": [
+        "Values are expected to be missing (text model, probability 0.55). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "The outcome is rare (notes: Only 11 of 847 children experienced a DKA admission during follow-up.). Some sites may report class counts below 5; suppress or merge small counts before sharing.",
+        "APPFL's built-in checks cannot split results by subgroup column (clinic); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    }
+  }
+}

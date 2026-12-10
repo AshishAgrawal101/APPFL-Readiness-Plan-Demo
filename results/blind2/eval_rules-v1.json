@@ -1,0 +1,2212 @@
+{
+  "proposer": "rules-v1",
+  "summary": {
+    "cases": 30,
+    "mean_required_recall": 1.0,
+    "cases_with_all_required": 30,
+    "total_noise_checks": 0,
+    "total_rejected_checks": 0,
+    "cases_asking_for_raw_records": 0,
+    "mean_precision": 0.666,
+    "checks_that_break_on_missing": 0,
+    "cases_with_all_flags_right": 9,
+    "flag_errors_by_signal": {
+      "missing_values": 12,
+      "rare_outcome": 9,
+      "site_measurement_diff": 10
+    },
+    "exact_cases": 0
+  },
+  "cases": {
+    "c01_aki_cardiac_surgery": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c02_preterm_preeclampsia": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "rare_outcome"
+      ],
+      "warnings": []
+    },
+    "c03_phq9_psychotherapy": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.5,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c04_sepsis_survival": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.571,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": []
+    },
+    "c05_dr_fundus_grading": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.889,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c06_hip_fracture_mortality": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.6,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c07_hba1c_transatlantic": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c08_kidney_graft_loss": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.571,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "rare_outcome"
+      ],
+      "warnings": []
+    },
+    "c09_child_caries_risk": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c10_melanoma_dermoscopy": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.889,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "rare_outcome",
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c11_tumour_expression_clusters": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c12_smoking_survey": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.556,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": []
+    },
+    "c13_bp_control_primary_care": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c14_af_smartwatch": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.778,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "rare_outcome",
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c15_lung_adeno_histology": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.889,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c16_pneumothorax_cxr": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.778,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "rare_outcome"
+      ],
+      "warnings": []
+    },
+    "c17_icu_delirium": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.556,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c18_nec_preterm": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.625,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "rare_outcome"
+      ],
+      "warnings": []
+    },
+    "c19_liver_fibrosis_stage": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c20_hf_readmission": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.571,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c21_screening_mammography": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.778,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "rare_outcome"
+      ],
+      "warnings": []
+    },
+    "c22_copd_fev1": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c23_stroke_phenotypes": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.5,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c24_hiv_virologic_failure": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.556,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [],
+      "warnings": []
+    },
+    "c25_covid_icu_admission": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.667,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "rare_outcome"
+      ],
+      "warnings": []
+    },
+    "c26_ra_disease_activity": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.778,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values",
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c27_birthweight": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.5,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": []
+    },
+    "c28_acl_tear_mri": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "brisque",
+        "sharpness",
+        "total_variation"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.778,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "site_measurement_diff"
+      ],
+      "warnings": []
+    },
+    "c29_tb_treatment_outcome": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "num_classes",
+        "class_distribution",
+        "class_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.7,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "missing_values"
+      ],
+      "warnings": []
+    },
+    "c30_paediatric_dka": {
+      "proposed": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "kept": [
+        "sample_size",
+        "data_shape",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "feature_correlation_plot",
+        "overall_sparsity"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 0.625,
+      "breaks_on_missing": [],
+      "flags": {},
+      "flag_errors": [
+        "rare_outcome"
+      ],
+      "warnings": []
+    }
+  },
+  "raw_proposals": {
+    "c01_aki_cardiac_surgery": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c02_preterm_preeclampsia": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c03_phq9_psychotherapy": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c04_sepsis_survival": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Balance between observed events and censored records."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c05_dr_fundus_grading": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "brisque",
+          "reason": "No-reference image quality score."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Average image sharpness."
+        },
+        {
+          "name": "total_variation",
+          "reason": "Image noise measured as total variation."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c06_hip_fracture_mortality": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Share of input values that are exactly zero."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c07_hba1c_transatlantic": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c08_kidney_graft_loss": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Balance between observed events and censored records."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c09_child_caries_risk": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c10_melanoma_dermoscopy": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "brisque",
+          "reason": "No-reference image quality score."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Average image sharpness."
+        },
+        {
+          "name": "total_variation",
+          "reason": "Image noise measured as total variation."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c11_tumour_expression_clusters": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c12_smoking_survey": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Share of input values that are exactly zero."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c13_bp_control_primary_care": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c14_af_smartwatch": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c15_lung_adeno_histology": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "brisque",
+          "reason": "No-reference image quality score."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Average image sharpness."
+        },
+        {
+          "name": "total_variation",
+          "reason": "Image noise measured as total variation."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c16_pneumothorax_cxr": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "brisque",
+          "reason": "No-reference image quality score."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Average image sharpness."
+        },
+        {
+          "name": "total_variation",
+          "reason": "Image noise measured as total variation."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c17_icu_delirium": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c18_nec_preterm": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Balance between observed events and censored records."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Share of input values that are exactly zero."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c19_liver_fibrosis_stage": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c20_hf_readmission": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Balance between observed events and censored records."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c21_screening_mammography": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "brisque",
+          "reason": "No-reference image quality score."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Average image sharpness."
+        },
+        {
+          "name": "total_variation",
+          "reason": "Image noise measured as total variation."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c22_copd_fev1": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c23_stroke_phenotypes": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c24_hiv_virologic_failure": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c25_covid_icu_admission": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c26_ra_disease_activity": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c27_birthweight": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c28_acl_tear_mri": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "brisque",
+          "reason": "No-reference image quality score."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Average image sharpness."
+        },
+        {
+          "name": "total_variation",
+          "reason": "Image noise measured as total variation."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c29_tb_treatment_outcome": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "num_classes",
+          "reason": "Number of distinct label values; flags a site missing a class."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Count of records per label value."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "Imbalance degree of the labels; flags rare outcomes."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Share of input values that are exactly zero."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    },
+    "c30_paediatric_dka": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Number of records at the site; flags sites too small to trust."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Shape of the input tensor; catches sites with different features."
+        },
+        {
+          "name": "completeness",
+          "reason": "Share of input values that are not missing."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Balance between observed events and censored records."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Share of values outside 1.5 IQR, feature by feature."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Histogram of input values."
+        },
+        {
+          "name": "feature_correlation_plot",
+          "reason": "Correlation matrix of the features."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Share of input values that are exactly zero."
+        }
+      ],
+      "warnings": [],
+      "proposer": "rules-v1"
+    }
+  }
+}

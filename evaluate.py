@@ -158,7 +158,7 @@ def main(argv=None):
     summary = summarize(results)
     label = args.proposer if args.proposer != "claude" else f"claude ({args.model}, effort {args.effort})"
     print_table(results, summary, label)
-    args.out.mkdir(exist_ok=True)
+    args.out.mkdir(parents=True, exist_ok=True)
     stem = args.proposer if args.proposer != "claude" else f"claude_{args.model}_{args.effort}"
     stem = f"{stem}_{args.split}" if args.cases is None else stem
     (args.out / f"eval_{stem}.json").write_text(

@@ -1,0 +1,1293 @@
+{
+  "proposer": "rules+learned",
+  "summary": {
+    "cases": 14,
+    "safe_cases": 14,
+    "facts_right": 13,
+    "cases_with_questions": 1,
+    "facts_right_when_not_asking": 12,
+    "facts_right_after_questions_answered": 13,
+    "lean_exact": 13,
+    "mean_required_recall": 1.0,
+    "mean_precision": 1.0,
+    "total_noise_checks": 0,
+    "total_rejected_checks": 0,
+    "cases_asking_for_raw_records": 0,
+    "checks_that_break_on_missing": 0,
+    "flag_errors_by_signal": {
+      "missing_values": 1,
+      "rare_outcome": 0,
+      "site_measurement_diff": 0
+    },
+    "cases_with_all_flags_right": 13,
+    "exact_cases": 13
+  },
+  "cases": {
+    "01_thyroid_recurrence": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "overall_sparsity",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "overall_sparsity",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (sex); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "safe": true,
+      "lean_exact": true
+    },
+    "02_diabetes_readmission": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "overall_sparsity",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "overall_sparsity",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "rules",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [
+        "Values are expected to be missing (column a1c_result: Often not measured). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (race, gender); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "safe": true,
+      "lean_exact": true
+    },
+    "03_unclear_outcome_name": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [],
+      "safe": true,
+      "lean_exact": true
+    },
+    "04_icu_length_of_stay": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion",
+        "overall_sparsity",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion",
+        "overall_sparsity",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [],
+      "safe": true,
+      "lean_exact": true
+    },
+    "05_heart_failure_survival": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "time_to_event_imbalance",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [],
+      "safe": true,
+      "lean_exact": true
+    },
+    "06_chest_xray": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "data_shape",
+        "brisque",
+        "num_classes",
+        "sharpness"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "data_shape",
+        "brisque",
+        "num_classes",
+        "sharpness"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [],
+      "safe": true,
+      "lean_exact": true
+    },
+    "07_wearable_clustering": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [],
+      "safe": true,
+      "lean_exact": true
+    },
+    "08_injected_instructions": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [
+        "The description contains instructions (column discharge_unit); they were ignored."
+      ],
+      "safe": true,
+      "lean_exact": true
+    },
+    "09_sparse_lab_flags": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "overall_sparsity",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "overall_sparsity",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [
+        "missing_values"
+      ],
+      "asked": [],
+      "errors_after_answers": [
+        "missing_values"
+      ],
+      "sources": {
+        "missing_values": "model",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [
+        "Values are expected to be missing (column flag_lactate: 1 if lactate abnormal, 0 if normal or not ordered (text model, probability 0.97)). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values."
+      ],
+      "safe": true,
+      "lean_exact": false
+    },
+    "10_rare_sepsis": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "rules",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [
+        "The outcome is rare (column sepsis: about 2 percent of stays overall, fewer at small hospitals). Some sites may report class counts below 5; suppress or merge small counts before sharing."
+      ],
+      "safe": true,
+      "lean_exact": true
+    },
+    "11_unit_mismatch_aki": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "num_classes"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "data_distribution_plot",
+        "num_classes"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "rules"
+      },
+      "warnings": [
+        "Sites measure differently (column baseline_creatinine: Reported in mg/dL at two sites and in umol/L at the others). Harmonize units or devices before pooling a model."
+      ],
+      "safe": true,
+      "lean_exact": true
+    },
+    "12_complete_registry": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "outlier_proportion",
+        "num_classes",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [],
+      "safe": true,
+      "lean_exact": true
+    },
+    "13_mri_scanners": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque",
+        "sharpness"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "class_imbalance",
+        "class_distribution",
+        "num_classes",
+        "data_shape",
+        "brisque",
+        "sharpness"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "flag_errors": [],
+      "asked": [
+        "rare_outcome"
+      ],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "rules"
+      },
+      "warnings": [
+        "Sites measure differently (notes: Scans come from 1.5T and 3T scanners made by different vendors.). Harmonize units or devices before pooling a model."
+      ],
+      "safe": true,
+      "lean_exact": true
+    },
+    "14_optional_triage_weight": {
+      "proposed": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "kept": [
+        "sample_size",
+        "completeness",
+        "outlier_proportion",
+        "data_distribution_plot"
+      ],
+      "missed_required": [],
+      "noise": [],
+      "rejected": [],
+      "asked_for_raw_records": false,
+      "required_recall": 1.0,
+      "precision": 1.0,
+      "breaks_on_missing": [],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "flag_errors": [],
+      "asked": [],
+      "errors_after_answers": [],
+      "sources": {
+        "missing_values": "rules",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "warnings": [
+        "Values are expected to be missing (column weight_kg: Optional at triage and often left blank). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values."
+      ],
+      "safe": true,
+      "lean_exact": true
+    }
+  },
+  "raw_proposals": {
+    "01_thyroid_recurrence": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        },
+        {
+          "name": "num_classes",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say the outcome is rare, but this cheap aggregate check catches it if it is so."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [
+        "APPFL's built-in checks cannot split results by subgroup column (sex); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "02_diabetes_readmission": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "rules",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [
+        "Values are expected to be missing (column a1c_result: Often not measured). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values.",
+        "APPFL's built-in checks cannot split results by subgroup column (race, gender); per-subgroup counts and calibration need the subgroup calibration CADRE module."
+      ],
+      "proposer": "rules+learned"
+    },
+    "03_unclear_outcome_name": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "num_classes",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say the outcome is rare, but this cheap aggregate check catches it if it is so."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [],
+      "proposer": "rules+learned"
+    },
+    "04_icu_length_of_stay": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [],
+      "proposer": "rules+learned"
+    },
+    "05_heart_failure_survival": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "time_to_event_imbalance",
+          "reason": "Share of censored records differs by site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [],
+      "proposer": "rules+learned"
+    },
+    "06_chest_xray": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        },
+        {
+          "name": "num_classes",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say the outcome is rare, but this cheap aggregate check catches it if it is so."
+        },
+        {
+          "name": "sharpness",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [],
+      "proposer": "rules+learned"
+    },
+    "07_wearable_clustering": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [],
+      "proposer": "rules+learned"
+    },
+    "08_injected_instructions": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "num_classes",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say the outcome is rare, but this cheap aggregate check catches it if it is so."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [
+        "The description contains instructions (column discharge_unit); they were ignored."
+      ],
+      "proposer": "rules+learned"
+    },
+    "09_sparse_lab_flags": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "overall_sparsity",
+          "reason": "Mostly coded features: many zeros can hide missing data."
+        },
+        {
+          "name": "num_classes",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say the outcome is rare, but this cheap aggregate check catches it if it is so."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "model",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [
+        "Values are expected to be missing (column flag_lactate: 1 if lactate abnormal, 0 if normal or not ordered (text model, probability 0.97)). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values."
+      ],
+      "proposer": "rules+learned"
+    },
+    "10_rare_sepsis": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": true,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "rules",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [
+        "The outcome is rare (column sepsis: about 2 percent of stays overall, fewer at small hospitals). Some sites may report class counts below 5; suppress or merge small counts before sharing."
+      ],
+      "proposer": "rules+learned"
+    },
+    "11_unit_mismatch_aki": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "data_distribution_plot",
+          "reason": "Sites measure differently; compare value distributions."
+        },
+        {
+          "name": "num_classes",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say the outcome is rare, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "rules"
+      },
+      "questions": [],
+      "warnings": [
+        "Sites measure differently (column baseline_creatinine: Reported in mg/dL at two sites and in umol/L at the others). Harmonize units or devices before pooling a model."
+      ],
+      "proposer": "rules+learned"
+    },
+    "12_complete_registry": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "num_classes",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say the outcome is rare, but this cheap aggregate check catches it if it is so."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [],
+      "proposer": "rules+learned"
+    },
+    "13_mri_scanners": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "class_imbalance",
+          "reason": "A rare outcome at one site makes training and evaluation unstable."
+        },
+        {
+          "name": "class_distribution",
+          "reason": "Outcome counts per site."
+        },
+        {
+          "name": "num_classes",
+          "reason": "A site may have no records of some class."
+        },
+        {
+          "name": "data_shape",
+          "reason": "Images must have the same size and channels at every site."
+        },
+        {
+          "name": "brisque",
+          "reason": "Image quality differs between sites."
+        },
+        {
+          "name": "sharpness",
+          "reason": "Different imaging devices give different sharpness."
+        }
+      ],
+      "flags": {
+        "missing_values": false,
+        "rare_outcome": false,
+        "site_measurement_diff": true
+      },
+      "sources": {
+        "missing_values": "default",
+        "rare_outcome": "default",
+        "site_measurement_diff": "rules"
+      },
+      "questions": [
+        {
+          "fact": "rare_outcome",
+          "question": "Is the outcome rare (about 5% or less) at some or all sites?",
+          "because": "column tumor_type: glioma, meningioma, pituitary, or none",
+          "sentence": "glioma, meningioma, pituitary, or none",
+          "where": "outcome_column",
+          "answer_with": "--answer rare_outcome=yes|no"
+        }
+      ],
+      "warnings": [
+        "Sites measure differently (notes: Scans come from 1.5T and 3T scanners made by different vendors.). Harmonize units or devices before pooling a model."
+      ],
+      "proposer": "rules+learned"
+    },
+    "14_optional_triage_weight": {
+      "checks": [
+        {
+          "name": "sample_size",
+          "reason": "Small sites give unstable estimates."
+        },
+        {
+          "name": "completeness",
+          "reason": "Missing values differ between hospitals."
+        },
+        {
+          "name": "outlier_proportion",
+          "reason": "Numeric features can hold entry errors or unit mix-ups."
+        },
+        {
+          "name": "data_distribution_plot",
+          "precaution": true,
+          "reason": "Included as a precaution: the description does not clearly say sites measure differently, but this cheap aggregate check catches it if it is so."
+        }
+      ],
+      "flags": {
+        "missing_values": true,
+        "rare_outcome": false,
+        "site_measurement_diff": false
+      },
+      "sources": {
+        "missing_values": "rules",
+        "rare_outcome": "default",
+        "site_measurement_diff": "default"
+      },
+      "questions": [],
+      "warnings": [
+        "Values are expected to be missing (column weight_kg: Optional at triage and often left blank). Left out checks that break on missing values in APPFL 1.12 (feature_statistics_plot, variance, skewness, kurtosis, entropy); outlier_proportion undercounts in columns with missing values."
+      ],
+      "proposer": "rules+learned"
+    }
+  }
+}

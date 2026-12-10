@@ -1,0 +1,93 @@
+{
+  "corpus_size": 3289,
+  "missing_values": {
+    "train_size": 2625,
+    "rules_only": {
+      "name": "rules",
+      "n": 664,
+      "positives": 195,
+      "precision": 0.293,
+      "recall": 0.185,
+      "f1": 0.226
+    },
+    "model_only_at_0.5": {
+      "name": "model",
+      "n": 664,
+      "positives": 195,
+      "precision": 0.659,
+      "recall": 0.841,
+      "f1": 0.739
+    },
+    "rules_or_model": {
+      "name": "rules OR model",
+      "n": 664,
+      "positives": 195,
+      "precision": 0.53,
+      "recall": 0.867,
+      "f1": 0.658
+    },
+    "threshold": 0.5,
+    "strongest_words": [
+      "vivienda",
+      "us",
+      "content",
+      "de la",
+      "published",
+      "arriendo",
+      "vivienda en",
+      "kaggle",
+      "name",
+      "date",
+      "inspiration",
+      "context",
+      "have",
+      "acknowledgements",
+      "country"
+    ]
+  },
+  "rare_outcome": {
+    "train_size": 891,
+    "rules_only": {
+      "name": "rules",
+      "n": 224,
+      "positives": 53,
+      "precision": 0.25,
+      "recall": 0.057,
+      "f1": 0.092
+    },
+    "model_only_at_0.5": {
+      "name": "model",
+      "n": 224,
+      "positives": 53,
+      "precision": 0.692,
+      "recall": 0.679,
+      "f1": 0.686
+    },
+    "rules_or_model": {
+      "name": "rules OR model",
+      "n": 224,
+      "positives": 53,
+      "precision": 0.613,
+      "recall": 0.717,
+      "f1": 0.661
+    },
+    "threshold": 0.5,
+    "strongest_words": [
+      "images",
+      "identification",
+      "be",
+      "from to",
+      "meta album",
+      "predicting",
+      "expert",
+      "album",
+      "can be",
+      "usage",
+      "meta",
+      "reviews",
+      "multi",
+      "past",
+      "fraud"
+    ]
+  }
+}
