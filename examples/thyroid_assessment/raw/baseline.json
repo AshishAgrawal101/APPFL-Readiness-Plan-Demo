@@ -1,0 +1,113 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "data_quality",
+  "sites": {
+    "hospital_a": {
+      "completeness": {
+        "Completeness scores": {
+          "Age": 1.0,
+          "Gender": 1.0,
+          "Smoking": 1.0,
+          "Hx Smoking": 1.0,
+          "Hx Radiothreapy": 1.0,
+          "Thyroid Function": 1.0,
+          "Physical Examination": 1.0,
+          "Adenopathy": 1.0,
+          "Pathology": 1.0,
+          "Focality": 1.0,
+          "Risk": 1.0,
+          "T": 1.0,
+          "N": 1.0,
+          "M": 1.0,
+          "Stage": 1.0,
+          "Response": 1.0,
+          "Recurred": 1.0
+        },
+        "Overall Completeness": 1.0
+      },
+      "duplicity": {
+        "Duplicity scores": {
+          "Overall duplicity of the dataset": 0.022222222222222223
+        }
+      },
+      "outliers": {
+        "Outlier scores": {
+          "Age": 0.0,
+          "Overall outlier score": 0.0
+        }
+      }
+    },
+    "hospital_b": {
+      "completeness": {
+        "Completeness scores": {
+          "Age": 1.0,
+          "Gender": 1.0,
+          "Smoking": 0.7166666666666667,
+          "Hx Smoking": 0.925,
+          "Hx Radiothreapy": 1.0,
+          "Thyroid Function": 1.0,
+          "Physical Examination": 1.0,
+          "Adenopathy": 1.0,
+          "Pathology": 1.0,
+          "Focality": 1.0,
+          "Risk": 1.0,
+          "T": 1.0,
+          "N": 1.0,
+          "M": 1.0,
+          "Stage": 1.0,
+          "Response": 1.0,
+          "Recurred": 1.0
+        },
+        "Overall Completeness": 0.9789215686274509
+      },
+      "duplicity": {
+        "Duplicity scores": {
+          "Overall duplicity of the dataset": 0.008333333333333333
+        }
+      },
+      "outliers": {
+        "Outlier scores": {
+          "Age": 0.008333333333333333,
+          "Overall outlier score": 0.008333333333333333
+        }
+      }
+    },
+    "hospital_c": {
+      "completeness": {
+        "Completeness scores": {
+          "Age": 1.0,
+          "Gender": 1.0,
+          "Smoking": 1.0,
+          "Hx Smoking": 1.0,
+          "Hx Radiothreapy": 1.0,
+          "Thyroid Function": 1.0,
+          "Physical Examination": 1.0,
+          "Adenopathy": 1.0,
+          "Pathology": 1.0,
+          "Focality": 1.0,
+          "Risk": 1.0,
+          "T": 1.0,
+          "N": 1.0,
+          "M": 1.0,
+          "Stage": 1.0,
+          "Response": 1.0,
+          "Recurred": 1.0
+        },
+        "Overall Completeness": 1.0
+      },
+      "duplicity": {
+        "Duplicity scores": {
+          "Overall duplicity of the dataset": 0.0
+        }
+      },
+      "outliers": {
+        "Outlier scores": {
+          "Age": 0.0,
+          "Overall outlier score": 0.0
+        }
+      }
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals."
+}

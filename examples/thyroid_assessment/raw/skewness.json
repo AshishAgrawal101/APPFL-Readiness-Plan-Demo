@@ -1,0 +1,35 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "run_metric:skewness",
+  "sites": {
+    "hospital_a": {
+      "Skewness": {
+        "Age": 0.8260566421764183
+      },
+      "Most Skewed Feature": "Age",
+      "Max Absolute Skewness": 0.8260566421764183,
+      "Numeric Features Considered": 1,
+      "Description": "Most skewed feature is 'Age' (skewness 0.83); values far from 0 indicate asymmetric distributions."
+    },
+    "hospital_b": {
+      "Skewness": {
+        "Age": 0.6042131364777842
+      },
+      "Most Skewed Feature": "Age",
+      "Max Absolute Skewness": 0.6042131364777842,
+      "Numeric Features Considered": 1,
+      "Description": "Most skewed feature is 'Age' (skewness 0.60); values far from 0 indicate asymmetric distributions."
+    },
+    "hospital_c": {
+      "Skewness": {
+        "Age": 0.6870841106315175
+      },
+      "Most Skewed Feature": "Age",
+      "Max Absolute Skewness": 0.6870841106315175,
+      "Numeric Features Considered": 1,
+      "Description": "Most skewed feature is 'Age' (skewness 0.69); values far from 0 indicate asymmetric distributions."
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals."
+}

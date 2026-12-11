@@ -1,0 +1,26 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "run_metric:class-imbalance",
+  "sites": {
+    "hospital_a": {
+      "Imbalance degree": {
+        "Imbalance Degree score": 0.3777777777777777,
+        "Description": "The Imbalance Degree (ID) is a ratio that quantifies class imbalance by comparing the observed distribution to both uniform and perfectly skewed distributions. A value of 0 indicates perfect balance, while higher values indicate greater imbalance relative to the worst possible scenario for that numb"
+      }
+    },
+    "hospital_b": {
+      "Imbalance degree": {
+        "Imbalance Degree score": 0.5499999999999999,
+        "Description": "The Imbalance Degree (ID) is a ratio that quantifies class imbalance by comparing the observed distribution to both uniform and perfectly skewed distributions. A value of 0 indicates perfect balance, while higher values indicate greater imbalance relative to the worst possible scenario for that numb"
+      }
+    },
+    "hospital_c": {
+      "Imbalance degree": {
+        "Imbalance Degree score": 0.3975903614457831,
+        "Description": "The Imbalance Degree (ID) is a ratio that quantifies class imbalance by comparing the observed distribution to both uniform and perfectly skewed distributions. A value of 0 indicates perfect balance, while higher values indicate greater imbalance relative to the worst possible scenario for that numb"
+      }
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals."
+}

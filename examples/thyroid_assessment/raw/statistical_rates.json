@@ -1,0 +1,59 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "run_metric:statistical-rates",
+  "sites": {
+    "hospital_a": {
+      "Statistical Rates": {
+        "M": {
+          "Yes": 0.6153846153846154,
+          "No": 0.38461538461538464
+        },
+        "F": {
+          "Yes": 0.22695035460992907,
+          "No": 0.7730496453900709
+        }
+      },
+      "TSD scores": {
+        "Yes": 0.19421713038734317,
+        "No": 0.19421713038734315
+      },
+      "Description": "The result illustrates the statistical rates of various classes across different sensitive attributes. Each group in the result represents a specific sensitive attribute, and within each group, each key corresponds to a class, with the value indicating the proportion of that sensitive attribute with"
+    },
+    "hospital_b": {
+      "Statistical Rates": {
+        "M": {
+          "No": 0.55,
+          "Yes": 0.45
+        },
+        "F": {
+          "No": 0.82,
+          "Yes": 0.18
+        }
+      },
+      "TSD scores": {
+        "No": 0.13499999999999995,
+        "Yes": 0.135
+      },
+      "Description": "The result illustrates the statistical rates of various classes across different sensitive attributes. Each group in the result represents a specific sensitive attribute, and within each group, each key corresponds to a class, with the value indicating the proportion of that sensitive attribute with"
+    },
+    "hospital_c": {
+      "Statistical Rates": {
+        "F": {
+          "No": 0.7746478873239436,
+          "Yes": 0.22535211267605634
+        },
+        "M": {
+          "No": 0.25,
+          "Yes": 0.75
+        }
+      },
+      "TSD scores": {
+        "No": 0.2623239436619718,
+        "Yes": 0.2623239436619718
+      },
+      "Description": "The result illustrates the statistical rates of various classes across different sensitive attributes. Each group in the result represents a specific sensitive attribute, and within each group, each key corresponds to a class, with the value indicating the proportion of that sensitive attribute with"
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals."
+}

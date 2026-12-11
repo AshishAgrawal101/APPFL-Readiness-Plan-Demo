@@ -1,0 +1,35 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "run_metric:kurtosis",
+  "sites": {
+    "hospital_a": {
+      "Kurtosis": {
+        "Age": -0.070402935330011
+      },
+      "Most Extreme Kurtosis Feature": "Age",
+      "Max Absolute Excess Kurtosis": 0.070402935330011,
+      "Numeric Features Considered": 1,
+      "Description": "Most extreme feature is 'Age' (excess kurtosis -0.07); positive values mean heavier tails than normal."
+    },
+    "hospital_b": {
+      "Kurtosis": {
+        "Age": -0.43682589093104784
+      },
+      "Most Extreme Kurtosis Feature": "Age",
+      "Max Absolute Excess Kurtosis": 0.43682589093104784,
+      "Numeric Features Considered": 1,
+      "Description": "Most extreme feature is 'Age' (excess kurtosis -0.44); positive values mean heavier tails than normal."
+    },
+    "hospital_c": {
+      "Kurtosis": {
+        "Age": -0.3229843890466494
+      },
+      "Most Extreme Kurtosis Feature": "Age",
+      "Max Absolute Excess Kurtosis": 0.3229843890466494,
+      "Numeric Features Considered": 1,
+      "Description": "Most extreme feature is 'Age' (excess kurtosis -0.32); positive values mean heavier tails than normal."
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals."
+}

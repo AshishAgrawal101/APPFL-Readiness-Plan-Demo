@@ -1,0 +1,77 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "run_metric:correlations",
+  "sites": {
+    "hospital_a": {
+      "Correlations Analysis Categorical": {
+        "Description": "Categorical correlations are calculated using Theil's U, with values ranging from 0 to 1. A value of 1 indicates a perfect correlation, while a value of 0 indicates no correlation"
+      },
+      "Correlations Analysis Numerical": {
+        "Description": "Numerical correlations are calculated using Spearman's correlation coefficient, with values ranging from -1 to 1. A value of 1 indicates a perfect positive correlation, -1 indicates a perfect negative correlation, and 0 indicates no correlation",
+        "Method": "Spearman"
+      },
+      "Correlation Scores": {
+        "Gender vs Stage": 0.04274343725796745,
+        "Gender vs Risk": 0.05842868587584708,
+        "Gender vs Response": 0.11539630257730361,
+        "Stage vs Gender": 0.04445482960227361,
+        "Stage vs Risk": 0.40414994887157674,
+        "Stage vs Response": 0.1970541827803351,
+        "Risk vs Gender": 0.035692901112541815,
+        "Risk vs Stage": 0.23738252871909882,
+        "Risk vs Response": 0.3324344085049921,
+        "Response vs Gender": 0.050769657871067214,
+        "Response vs Stage": 0.08335823192654548,
+        "Response vs Risk": 0.2394211882223722
+      }
+    },
+    "hospital_b": {
+      "Correlations Analysis Categorical": {
+        "Description": "Categorical correlations are calculated using Theil's U, with values ranging from 0 to 1. A value of 1 indicates a perfect correlation, while a value of 0 indicates no correlation"
+      },
+      "Correlations Analysis Numerical": {
+        "Description": "Numerical correlations are calculated using Spearman's correlation coefficient, with values ranging from -1 to 1. A value of 1 indicates a perfect positive correlation, -1 indicates a perfect negative correlation, and 0 indicates no correlation",
+        "Method": "Spearman"
+      },
+      "Correlation Scores": {
+        "Gender vs Stage": 0.08357650691002047,
+        "Gender vs Risk": 0.08908358252176632,
+        "Gender vs Response": 0.051627730520469636,
+        "Stage vs Gender": 0.07217778280997623,
+        "Stage vs Risk": 0.5360081863174199,
+        "Stage vs Response": 0.3557090190553488,
+        "Risk vs Gender": 0.05088305057880379,
+        "Risk vs Stage": 0.3545092471118293,
+        "Risk vs Response": 0.3692810996313798,
+        "Response vs Gender": 0.022204588651524203,
+        "Response vs Stage": 0.17714759199376529,
+        "Response vs Risk": 0.278061788216334
+      }
+    },
+    "hospital_c": {
+      "Correlations Analysis Categorical": {
+        "Description": "Categorical correlations are calculated using Theil's U, with values ranging from 0 to 1. A value of 1 indicates a perfect correlation, while a value of 0 indicates no correlation"
+      },
+      "Correlations Analysis Numerical": {
+        "Description": "Numerical correlations are calculated using Spearman's correlation coefficient, with values ranging from -1 to 1. A value of 1 indicates a perfect positive correlation, -1 indicates a perfect negative correlation, and 0 indicates no correlation",
+        "Method": "Spearman"
+      },
+      "Correlation Scores": {
+        "Gender vs Stage": 0.20305308702207583,
+        "Gender vs Risk": 0.18232631017138873,
+        "Gender vs Response": 0.31260215084071624,
+        "Stage vs Gender": 0.17058525309794634,
+        "Stage vs Risk": 0.4178853916604631,
+        "Stage vs Response": 0.29809263170497086,
+        "Risk vs Gender": 0.08666718014009032,
+        "Risk vs Stage": 0.2364452669869991,
+        "Risk vs Response": 0.4624835170314989,
+        "Response vs Gender": 0.11520394415886144,
+        "Response vs Stage": 0.13076596999190002,
+        "Response vs Risk": 0.35856370102547874
+      }
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals."
+}

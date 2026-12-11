@@ -1,0 +1,26 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "run_metric:representation-rate",
+  "sites": {
+    "hospital_a": {
+      "Probability ratios": {
+        "Column: 'Gender', Probability ratio for 'F' to 'M'": 3.6153846153846154
+      },
+      "Description": "Represent probability ratios that quantify the relative representation of different categories within the sensitive features, highlighting differences in representation rates between various groups. Higher values imply overrepresentation relative to another"
+    },
+    "hospital_b": {
+      "Probability ratios": {
+        "Column: 'Gender', Probability ratio for 'F' to 'M'": 5.000000000000001
+      },
+      "Description": "Represent probability ratios that quantify the relative representation of different categories within the sensitive features, highlighting differences in representation rates between various groups. Higher values imply overrepresentation relative to another"
+    },
+    "hospital_c": {
+      "Probability ratios": {
+        "Column: 'Gender', Probability ratio for 'F' to 'M'": 5.916666666666667
+      },
+      "Description": "Represent probability ratios that quantify the relative representation of different categories within the sensitive features, highlighting differences in representation rates between various groups. Higher values imply overrepresentation relative to another"
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals."
+}

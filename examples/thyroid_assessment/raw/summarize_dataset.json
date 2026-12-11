@@ -1,0 +1,505 @@
+{
+  "federated": true,
+  "federation": "appfl:thyroid",
+  "command": "summarize",
+  "sites": {
+    "hospital_a": {
+      "shape": {
+        "rows": 180,
+        "columns": 17
+      },
+      "columns": [
+        "Age",
+        "Gender",
+        "Smoking",
+        "Hx Smoking",
+        "Hx Radiothreapy",
+        "Thyroid Function",
+        "Physical Examination",
+        "Adenopathy",
+        "Pathology",
+        "Focality",
+        "Risk",
+        "T",
+        "N",
+        "M",
+        "Stage",
+        "Response",
+        "Recurred"
+      ],
+      "numerical": {
+        "Age": {
+          "count": 180,
+          "mean": 40.5,
+          "std": 15.273118752389147,
+          "25%": 29.75,
+          "50%": 36.0,
+          "75%": 51.0,
+          "missing": 0
+        }
+      },
+      "categorical": {
+        "Gender": {
+          "count": 180,
+          "unique": 2,
+          "top": "F",
+          "freq": 141,
+          "missing": 0
+        },
+        "Smoking": {
+          "count": 180,
+          "unique": 2,
+          "top": "No",
+          "freq": 155,
+          "missing": 0
+        },
+        "Hx Smoking": {
+          "count": 180,
+          "unique": 2,
+          "top": "No",
+          "freq": 170,
+          "missing": 0
+        },
+        "Hx Radiothreapy": {
+          "count": 180,
+          "unique": 2,
+          "top": "No",
+          "freq": 175,
+          "missing": 0
+        },
+        "Thyroid Function": {
+          "count": 180,
+          "unique": 5,
+          "top": "Euthyroid",
+          "freq": 160,
+          "missing": 0
+        },
+        "Physical Examination": {
+          "count": 180,
+          "unique": 5,
+          "top": "Multinodular goiter",
+          "freq": 71,
+          "missing": 0
+        },
+        "Adenopathy": {
+          "count": 180,
+          "unique": 6,
+          "top": "No",
+          "freq": 131,
+          "missing": 0
+        },
+        "Pathology": {
+          "count": 180,
+          "unique": 4,
+          "top": "Papillary",
+          "freq": 138,
+          "missing": 0
+        },
+        "Focality": {
+          "count": 180,
+          "unique": 2,
+          "top": "Uni-Focal",
+          "freq": 106,
+          "missing": 0
+        },
+        "Risk": {
+          "count": 180,
+          "unique": 3,
+          "top": "Low",
+          "freq": 115,
+          "missing": 0
+        },
+        "T": {
+          "count": 180,
+          "unique": 7,
+          "top": "T2",
+          "freq": 70,
+          "missing": 0
+        },
+        "N": {
+          "count": 180,
+          "unique": 3,
+          "top": "N0",
+          "freq": 127,
+          "missing": 0
+        },
+        "M": {
+          "count": 180,
+          "unique": 2,
+          "top": "M0",
+          "freq": 171,
+          "missing": 0
+        },
+        "Stage": {
+          "count": 180,
+          "unique": 4,
+          "top": "I",
+          "freq": 156,
+          "missing": 0
+        },
+        "Response": {
+          "count": 180,
+          "unique": 4,
+          "top": "Excellent",
+          "freq": 90,
+          "missing": 0
+        },
+        "Recurred": {
+          "count": 180,
+          "unique": 2,
+          "top": "No",
+          "freq": 124,
+          "missing": 0
+        }
+      },
+      "truncated": false,
+      "max_features": null
+    },
+    "hospital_b": {
+      "shape": {
+        "rows": 120,
+        "columns": 17
+      },
+      "columns": [
+        "Age",
+        "Gender",
+        "Smoking",
+        "Hx Smoking",
+        "Hx Radiothreapy",
+        "Thyroid Function",
+        "Physical Examination",
+        "Adenopathy",
+        "Pathology",
+        "Focality",
+        "Risk",
+        "T",
+        "N",
+        "M",
+        "Stage",
+        "Response",
+        "Recurred"
+      ],
+      "numerical": {
+        "Age": {
+          "count": 120,
+          "mean": 41.88333333333333,
+          "std": 15.01214261091028,
+          "25%": 30.75,
+          "50%": 39.0,
+          "75%": 51.0,
+          "missing": 0
+        }
+      },
+      "categorical": {
+        "Gender": {
+          "count": 120,
+          "unique": 2,
+          "top": "F",
+          "freq": 100,
+          "missing": 0
+        },
+        "Smoking": {
+          "count": 86,
+          "unique": 2,
+          "top": "No",
+          "freq": 77,
+          "missing": 34
+        },
+        "Hx Smoking": {
+          "count": 111,
+          "unique": 2,
+          "top": "No",
+          "freq": 100,
+          "missing": 9
+        },
+        "Hx Radiothreapy": {
+          "count": 120,
+          "unique": 2,
+          "top": "No",
+          "freq": 119,
+          "missing": 0
+        },
+        "Thyroid Function": {
+          "count": 120,
+          "unique": 5,
+          "top": "Euthyroid",
+          "freq": 98,
+          "missing": 0
+        },
+        "Physical Examination": {
+          "count": 120,
+          "unique": 5,
+          "top": "Single nodular goiter-right",
+          "freq": 50,
+          "missing": 0
+        },
+        "Adenopathy": {
+          "count": 120,
+          "unique": 6,
+          "top": "No",
+          "freq": 88,
+          "missing": 0
+        },
+        "Pathology": {
+          "count": 120,
+          "unique": 4,
+          "top": "Papillary",
+          "freq": 84,
+          "missing": 0
+        },
+        "Focality": {
+          "count": 120,
+          "unique": 2,
+          "top": "Uni-Focal",
+          "freq": 86,
+          "missing": 0
+        },
+        "Risk": {
+          "count": 120,
+          "unique": 3,
+          "top": "Low",
+          "freq": 83,
+          "missing": 0
+        },
+        "T": {
+          "count": 120,
+          "unique": 7,
+          "top": "T2",
+          "freq": 51,
+          "missing": 0
+        },
+        "N": {
+          "count": 120,
+          "unique": 3,
+          "top": "N0",
+          "freq": 86,
+          "missing": 0
+        },
+        "M": {
+          "count": 120,
+          "unique": 2,
+          "top": "M0",
+          "freq": 114,
+          "missing": 0
+        },
+        "Stage": {
+          "count": 120,
+          "unique": 5,
+          "top": "I",
+          "freq": 105,
+          "missing": 0
+        },
+        "Response": {
+          "count": 120,
+          "unique": 4,
+          "top": "Excellent",
+          "freq": 73,
+          "missing": 0
+        },
+        "Recurred": {
+          "count": 120,
+          "unique": 2,
+          "top": "No",
+          "freq": 93,
+          "missing": 0
+        }
+      },
+      "truncated": false,
+      "max_features": null
+    },
+    "hospital_c": {
+      "shape": {
+        "rows": 83,
+        "columns": 17
+      },
+      "columns": [
+        "Age",
+        "Gender",
+        "Smoking",
+        "Hx Smoking",
+        "Hx Radiothreapy",
+        "Thyroid Function",
+        "Physical Examination",
+        "Adenopathy",
+        "Pathology",
+        "Focality",
+        "Risk",
+        "T",
+        "N",
+        "M",
+        "Stage",
+        "Response",
+        "Recurred"
+      ],
+      "numerical": {
+        "Age": {
+          "count": 83,
+          "mean": 482.31325301204816,
+          "std": 181.40387010895986,
+          "25%": 336.0,
+          "50%": 432.0,
+          "75%": 612.0,
+          "missing": 0
+        }
+      },
+      "categorical": {
+        "Gender": {
+          "count": 83,
+          "unique": 2,
+          "top": "F",
+          "freq": 71,
+          "missing": 0
+        },
+        "Smoking": {
+          "count": 83,
+          "unique": 2,
+          "top": "No",
+          "freq": 73,
+          "missing": 0
+        },
+        "Hx Smoking": {
+          "count": 83,
+          "unique": 2,
+          "top": "No",
+          "freq": 76,
+          "missing": 0
+        },
+        "Hx Radiothreapy": {
+          "count": 83,
+          "unique": 2,
+          "top": "No",
+          "freq": 82,
+          "missing": 0
+        },
+        "Thyroid Function": {
+          "count": 83,
+          "unique": 5,
+          "top": "Euthyroid",
+          "freq": 74,
+          "missing": 0
+        },
+        "Physical Examination": {
+          "count": 83,
+          "unique": 4,
+          "top": "Single nodular goiter-right",
+          "freq": 35,
+          "missing": 0
+        },
+        "Adenopathy": {
+          "count": 83,
+          "unique": 5,
+          "top": "No",
+          "freq": 58,
+          "missing": 0
+        },
+        "Pathology": {
+          "count": 83,
+          "unique": 4,
+          "top": "Papillary",
+          "freq": 65,
+          "missing": 0
+        },
+        "Focality": {
+          "count": 83,
+          "unique": 2,
+          "top": "Uni-Focal",
+          "freq": 55,
+          "missing": 0
+        },
+        "Risk": {
+          "count": 83,
+          "unique": 3,
+          "top": "Low",
+          "freq": 51,
+          "missing": 0
+        },
+        "T": {
+          "count": 83,
+          "unique": 6,
+          "top": "T2",
+          "freq": 30,
+          "missing": 0
+        },
+        "N": {
+          "count": 83,
+          "unique": 3,
+          "top": "N0",
+          "freq": 55,
+          "missing": 0
+        },
+        "M": {
+          "count": 83,
+          "unique": 2,
+          "top": "M0",
+          "freq": 80,
+          "missing": 0
+        },
+        "Stage": {
+          "count": 83,
+          "unique": 4,
+          "top": "I",
+          "freq": 72,
+          "missing": 0
+        },
+        "Response": {
+          "count": 83,
+          "unique": 4,
+          "top": "Excellent",
+          "freq": 45,
+          "missing": 0
+        },
+        "Recurred": {
+          "count": 83,
+          "unique": 2,
+          "top": "No",
+          "freq": 58,
+          "missing": 0
+        }
+      },
+      "truncated": false,
+      "max_features": null
+    }
+  },
+  "note": "Each hospital ran AIDRIN on its own data inside its APPFL client; only these released results left the hospitals.",
+  "cross_site": {
+    "records": {
+      "hospital_a": 180,
+      "hospital_b": 120,
+      "hospital_c": 83
+    },
+    "missing_anywhere": {
+      "Smoking": {
+        "hospital_b": 34
+      },
+      "Hx Smoking": {
+        "hospital_b": 9
+      }
+    },
+    "possible_measurement_differences": [
+      {
+        "column": "Age",
+        "sites": [
+          "hospital_a",
+          "hospital_c"
+        ],
+        "medians": [
+          36.0,
+          432.0
+        ],
+        "median_ratio": 12.0
+      },
+      {
+        "column": "Age",
+        "sites": [
+          "hospital_b",
+          "hospital_c"
+        ],
+        "medians": [
+          39.0,
+          432.0
+        ],
+        "median_ratio": 11.08
+      }
+    ]
+  }
+}

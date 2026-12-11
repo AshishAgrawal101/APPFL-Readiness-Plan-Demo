@@ -1,0 +1,9 @@
+{
+  "name": "thyroid",
+  "about": "Differentiated thyroid cancer recurrence (UCI, 383 patients, CC BY 4.0), split across three hospitals. Outcome column: Recurred.",
+  "sites": {
+    "hospital_a": "hospital_a.csv",
+    "hospital_b": "hospital_b.csv",
+    "hospital_c": "hospital_c.csv"
+  }
+}
