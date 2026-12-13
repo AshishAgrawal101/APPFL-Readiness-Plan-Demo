@@ -1,35 +1,27 @@
-# AIDRIN's agent skill across APPFL hospitals
+# AIDRIN across APPFL hospitals
 
-AIDRIN has an agent skill: an AI like Claude asks how you'll use your data, plans readiness checks, waits for your OK, runs them and writes a report. Normally it reads one file. This project lets it check data spread across APPFL hospitals, without the data leaving them.
+AIDRIN has an agent skill that checks whether a dataset is ready for AI. It asks how you'll use the data, plans the checks, waits for your OK, runs them and writes a report. This project lets it check data spread across APPFL hospitals, without the data ever leaving them.
 
 ## How it works
 
-Pass `profile="appfl:<federation>"` to any AIDRIN tool. The command then runs at every hospital, inside its APPFL client, on that hospital's own data. Before sending anything back, the hospital strips out anything tied to one patient (names, IDs, exact ages, min/max values, images). Checks that look at single records, like the HIPAA scan, are refused.
-
-AIDRIN's skill is used as is. A short add-on ([`skills/aidrin-appfl/SKILL.md`](skills/aidrin-appfl/SKILL.md)) tells it to report each hospital separately.
+Give any AIDRIN tool `profile="appfl:<federation>"`. Each check then runs at every hospital on its own data, and only summary results come back. Anything tied to one patient (names, IDs, exact ages, min/max values) is removed first.
 
 ## Try it
 
-Needs Python 3.11+ and `pip install appfl "aidrin[mcp]" anthropic`. The demo is the public UCI thyroid dataset split across three hospitals ([`federations/thyroid/`](federations/thyroid/)).
+Needs Python 3.11+ and `pip install appfl "aidrin[mcp]" anthropic`.
 
 ```bash
-# Claude runs the whole assessment (needs ANTHROPIC_API_KEY). Add --auto to skip the questions.
+# Full assessment by Claude (needs ANTHROPIC_API_KEY; --auto skips the questions)
 python -X utf8 assess.py appfl:thyroid --report output/thyroid_report.md
 
-# Or call one tool yourself, no API key needed
+# One check, no API key needed
 python -X utf8 assess.py --call summarize_dataset '{"file_path": "thyroid", "profile": "appfl:thyroid"}'
 ```
 
-## Results
+## Example
 
-The real Claude API ran the full assessment on its own ([`claude_api_report.md`](examples/thyroid_assessment/claude_api_report.md)). It found:
-- both problems I planted: blank smoking history at one hospital, and ages in months at another;
-- two real ones: the `Response` column nearly gives away the outcome, and each hospital has very few men.
+The public UCI thyroid dataset, split across three hospitals with two planted problems ([`federations/thyroid/`](federations/thyroid/)). The assessment ([report](examples/thyroid_assessment/claude_api_report.md)) found both planted problems, plus two real ones: a column that nearly gives away the outcome, and very few men at each hospital.
 
-[`report.md`](examples/thyroid_assessment/report.md) is an earlier run where Claude Code was the agent and I answered its questions.
+More detail, an earlier rule-based version and four APPFL bugs are in [WRITEUP.md](WRITEUP.md).
 
-## Also here
-
-`propose.py` is an earlier planner that uses rules instead of AI. [WRITEUP.md](WRITEUP.md) covers both, plus four bugs I found in APPFL.
-
-Tests: `python -X utf8 -m unittest` (138 tests, no API key needed).
+Tests: `python -X utf8 -m unittest`

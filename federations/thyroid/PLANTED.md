@@ -1,12 +1,8 @@
-# What was changed in this demo federation
+# What I changed in this demo
 
-The data is the public UCI "Differentiated Thyroid Cancer Recurrence" dataset
-(383 patients, CC BY 4.0, https://archive.ics.uci.edu/dataset/915), split at
-random into three hospitals (180 / 120 / 83). Two problems were planted so the
-assessment has something to find:
+The data is the public UCI thyroid cancer recurrence dataset (383 patients, CC BY 4.0, https://archive.ics.uci.edu/dataset/915), split at random into three hospitals of 180, 120 and 83 patients. I planted two problems:
 
-- hospital_b: 34 of 120 `Smoking` values (28%) and 9 of 120 `Hx Smoking` values (7.5%) are blank.
-- hospital_c: `Age` is stored in months instead of years.
+- hospital_b: 34 of 120 `Smoking` values and 9 of 120 `Hx Smoking` values are blank.
+- hospital_c: `Age` is in months instead of years.
 
-The original data also has some identical rows already (about 5% overall).
-This file is for people checking the demo; the assessment never reads it.
+The assessment never reads this file.
